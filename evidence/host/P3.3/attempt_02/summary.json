@@ -1,0 +1,14 @@
+{
+  "build_ok": true,
+  "attempted": 6,
+  "completed": 6,
+  "pass_count": 5,
+  "expected_pass_count": 5,
+  "warm_sink_error_reduction_fraction": 0.97896873828348185,
+  "warm_sink_comparison_screen": true,
+  "refinement_SH_K": 9.8492537290439941E-5,
+  "refinement_capacity_W": 0.00011083371555287158,
+  "refinement_screen": true,
+  "candidate_appliance_gate": true,
+  "scope": "Hot-running virtual appliance capacity and outlet water temperature control, fixed boundaries; full warning audit required; no physical startup/shutdown or experimental validation"
+}

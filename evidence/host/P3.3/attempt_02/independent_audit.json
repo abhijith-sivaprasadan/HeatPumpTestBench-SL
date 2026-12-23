@@ -1,0 +1,13 @@
+{
+  "cases": 6,
+  "passes": 5,
+  "references": 1,
+  "warning_scan": "no warning/assertion matches in console",
+  "warm_sink_error_reduction_fraction": 0.9789687382834901,
+  "refinement_SH_K": 9.849253694937943e-05,
+  "refinement_capacity_W": 0.00011083371464337688,
+  "min_SH_K_all": 3.268324305359954,
+  "min_SC_K_all": 1.3112169298896674,
+  "trace_rows_total": 199111,
+  "scope": "Independent recalculation from exported native simulation trace CSVs, not an independent physics simulation or experimental validation."
+}

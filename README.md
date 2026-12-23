@@ -3,7 +3,7 @@
  
 Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MATLAB R2024b Update 9, Simulink, Stateflow and Simscape Fluids to explore a synthetic nominal ~8 kW water-to-water vapor-compression heat pump. It is not a Bosch model, certified safety controller, experimental dataset, or production-ready appliance. AI-assisted implementation and documentation; host simulations executed on the author's MATLAB installation.
  
-## Current milestone — P3 implementation freeze (verification candidate)
+## Current milestone — P3 closed within tested simulation scope
  
 | Phase | Evidence-backed outcome |
 |---|---|
@@ -12,9 +12,9 @@ Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MAT
 | P3.1 | Six native inner-loop trials executed; nominal/speed-change and gain-loss feedback screens passed, feedforward-only gain-loss screen did not |
 | P3.2a | 53/53 standalone differential tests; 1,250/1,250 direct classifier cases; supervisor decision 33/33; MC/DC 15/29 |
 | P3.2b–d | Native model integrated with supervisory commands and coordinated valve map; 6/9 P3.2d screens passed; three boundary scenarios flagged |
-| P3.3 | Outer capacity and condenser water outlet temperature control implemented; 8/8 standalone assertion groups passed; first six plant runs blocked by reference-source configuration; corrected rerun **pending** |
+| P3.3 | Outer capacity and condenser water outlet temperature control implemented; 8/8 standalone assertions; corrected native campaign 6/6 complete, 5/5 acceptance tests plus one reference; all preregistered screens passed |
  
-See [P3 qualification record](docs/P3_CLOSEOUT.md), [limitations](docs/LIMITATIONS.md), [evidence index](evidence/README.md), and [P4 test plan](docs/P4_PLAN.md).
+See [P3.3 executed results](evidence/host/P3.3/attempt_02/README.md), [P3 qualification record](docs/P3_CLOSEOUT.md), [limitations](docs/LIMITATIONS.md), [evidence index](evidence/README.md), and [P4 test plan](docs/P4_PLAN.md).
  
 ## Architecture
  
@@ -46,10 +46,12 @@ run('RUN_P33.m')
  
 The runner creates a new local results directory containing model, traces, plots, and ZIP. See [P3.3 runner README](P3/3.3/README.md). To repeat the executed supervisory and boundary campaigns, use `P3/3.2a/RUN_P32A.m` and `P3/3.2d/RUN_P32D.m` after changing into the corresponding folder. Each phase retains its own reference files and source, rather than a silently modified shared model.
  
-No MATLAB installation exists in the packaging environment. A Python evidence audit (not a simulator) can be run at repository root:
+MATLAB execution was on the author’s R2024b host. A Python evidence audit (not a simulator) can be run at repository root:
  
 ```sh
 python tools/audit_p3.py
+# Optional, with the original full host archive and pandas/NumPy installed:
+# python tools/audit_p33_archive.py PATH_TO_ORIGINAL_ARCHIVE.zip
 ```
  
 ## Repository structure
@@ -59,4 +61,4 @@ python tools/audit_p3.py
 - `evidence/host/`: selected original host results, including unsuccessful cases and archive hashes.
 - `docs/`: milestone status, open risks and planned tests.
  
-Full raw MATLAB host archives, large traces and nested packages are kept separately, not copied into public Git. See omission/redaction manifests. Model containers are recompressed with anonymized author metadata; all other model archive entries are preserved byte-for-byte. Runtime verification of the repackaged copies is pending. No license has been assigned yet.
+Full raw MATLAB host archives, large traces and nested packages are kept separately, not copied into public Git. See omission/redaction manifests. Model containers are recompressed with anonymized author metadata; all other model archive entries are preserved byte-for-byte. The repackaged P3.3 source was used in the successful host campaign; other repackaged copies and the newly published generated-model copy have not all been independently rerun. No license has been assigned yet.

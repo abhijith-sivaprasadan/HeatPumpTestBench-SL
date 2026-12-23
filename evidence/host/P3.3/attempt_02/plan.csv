@@ -1,0 +1,7 @@
+case_id,kind,feedback,ref1,ref2,sink_delta_K,RelTol,MaxStep_s
+capacity_nominal,0,1,7550,7800,0,1e-06,0.05
+temperature_nominal,1,1,307.85,308.05,0,1e-06,0.05
+warm_sink_open_loop,0,0,7550,7700,2,1e-06,0.05
+warm_sink_feedback,0,1,7550,7700,2,1e-06,0.05
+capacity_unreachable,0,1,7200,7200,0,1e-06,0.05
+capacity_refined,0,1,7550,7800,0,1e-08,0.01

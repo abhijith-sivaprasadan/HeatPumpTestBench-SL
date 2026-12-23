@@ -1,6 +1,6 @@
-# P3 implementation milestone — 2026-12-23
+# P3 verified simulation milestone — 2026-12-23
  
-The purpose is model development and reproducible test methodology, not proof of appliance safety. P3.1 and P3.2 are closed for further feature expansion with scoped results. P3.3's implementation is frozen and ready for host verification; P3 as an overall verification milestone is not closed yet.
+The purpose is model development and reproducible test methodology, not proof of appliance safety. P3.1 and P3.2 are closed for further feature expansion with scoped results. P3.3's predefined virtual appliance controls campaign passed after correcting the initial reference source configuration. P3 is closed within the tested hot-running simulation scope; hardware validation and physical shutdown remain open.
  
 ## Executed on R2024b
 - P3.1: six runs completed. Five control screens passed; gain-loss feedforward baseline flagged (hold MAE 4.61191 K vs 0.01502 K with PI). Lowest SH in nominal gain-loss feedback trial 3.79741 K.
@@ -25,8 +25,26 @@ The purpose is model development and reproducible test methodology, not proof of
  
 ![Cold source warning case](../evidence/host/P3.2d/source_colder.png)
  
-## P3.3 gate (prospective)
-Six native cases; five passing screens plus open-loop reference. Exact hold windows, rate/physical checks, MAE, comparison and refinement tolerances are in the runner README. First P3.3 host archive: 8/8 standalone controller assertion groups passed and the model built; 0/6 plant runs completed (identical ApplianceReference configuration error). The source is corrected; rerun pending. [Evidence](../evidence/host/P3.3/attempt_01/README.md). No performance conclusion can be drawn. The MATLAB model cannot be signed off based on repository integrity or static checks.
+## P3.3 gate — passed within scope
+First attempt: 8/8 standalone assertion groups passed; model built; 0/6 plant runs completed (reference source configuration error). The correction set final-value hold with interpolation off; no acceptance criteria or gains changed.
+Second attempt: all six completed, five requirement passes and one open-loop comparator. Independent recomputation from 199,111 trace rows confirms reported results; no warning/assertion matches in full console. All six physical and digital screens passed.
+ 
+| Case | First-window MAE | Second-window MAE | Result |
+|---|---:|---:|---|
+| capacity_nominal | 0.375901 W | 0.064470 W | PASS |
+| temperature_nominal | 0.00024165 K | 0.00005433 K | PASS |
+| warm_sink_open_loop | 119.187518 W | 121.301251 W | REFERENCE |
+| warm_sink_feedback | 5.045107 W | 0.012675 W | PASS |
+| capacity_unreachable | 169.527060 W | 169.526612 W | PASS (expected saturation) |
+| capacity_refined | 0.374667 W | 0.064359 W | PASS |
+ 
+Warm-sink average MAE reduction 97.896874% (required >=50%). Refinement difference 0.000098493 K min SH and 0.000110834 W final-window capacity (limits 0.2 K and 20 W). Minimum SH across campaign 3.268324 K, minimum SC 1.311217 K. Unreachable 7200 W reference settles at 2700 rpm and 7369.5266 W, integral bounded. These are simulation metrics within fixed conditions, not measured appliance accuracy.
+ 
+![Capacity control](../evidence/host/P3.3/attempt_02/capacity_nominal.png)
+ 
+![Warm-sink feedback](../evidence/host/P3.3/attempt_02/warm_sink_feedback.png)
+ 
+[Executed evidence and provenance](../evidence/host/P3.3/attempt_02/README.md).
  
 ## Project management decision
-Do not add further P3.2 suffix phases. Preserve evidence and scope limitations; nonblocking limitations move to P4/P5 or independent research backlog. If P3.3 has blocking runtime defects, fix those without changing thresholds or reporting unexecuted tests as passed. If tests fail physically, report and narrow claims. P4 will formalize existing requirements, harnesses and fault regression.
+Do not add further P3.2 suffix phases. Preserve evidence and scope limitations; nonblocking limitations move to P4/P5 or independent research backlog. P3.3 has passed its scope; do not extend P3. P4 will formalize existing requirements, harnesses and fault regression.
