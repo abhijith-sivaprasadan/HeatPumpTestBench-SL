@@ -26,7 +26,7 @@ The purpose is model development and reproducible test methodology, not proof of
 ![Cold source warning case](../evidence/host/P3.2d/source_colder.png)
  
 ## P3.3 gate (prospective)
-Six native cases; five passing screens plus open-loop reference. Exact hold windows, rate/physical checks, MAE, comparison and refinement tolerances are in the runner README. No P3.3 host archive was available at publication. The 8 standalone controller assertion groups are prepared but not executed here. The MATLAB model cannot be signed off based on repository integrity or static checks.
+Six native cases; five passing screens plus open-loop reference. Exact hold windows, rate/physical checks, MAE, comparison and refinement tolerances are in the runner README. First P3.3 host archive: 8/8 standalone controller assertion groups passed and the model built; 0/6 plant runs completed (identical ApplianceReference configuration error). The source is corrected; rerun pending. [Evidence](../evidence/host/P3.3/attempt_01/README.md). No performance conclusion can be drawn. The MATLAB model cannot be signed off based on repository integrity or static checks.
  
 ## Project management decision
 Do not add further P3.2 suffix phases. Preserve evidence and scope limitations; nonblocking limitations move to P4/P5 or independent research backlog. If P3.3 has blocking runtime defects, fix those without changing thresholds or reporting unexecuted tests as passed. If tests fail physically, report and narrow claims. P4 will formalize existing requirements, harnesses and fault regression.

@@ -12,7 +12,7 @@ Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MAT
 | P3.1 | Six native inner-loop trials executed; nominal/speed-change and gain-loss feedback screens passed, feedforward-only gain-loss screen did not |
 | P3.2a | 53/53 standalone differential tests; 1,250/1,250 direct classifier cases; supervisor decision 33/33; MC/DC 15/29 |
 | P3.2b–d | Native model integrated with supervisory commands and coordinated valve map; 6/9 P3.2d screens passed; three boundary scenarios flagged |
-| P3.3 | Outer capacity and condenser water outlet temperature control implemented; six-run MATLAB verification **pending** |
+| P3.3 | Outer capacity and condenser water outlet temperature control implemented; 8/8 standalone assertion groups passed; first six plant runs blocked by reference-source configuration; corrected rerun **pending** |
  
 See [P3 qualification record](docs/P3_CLOSEOUT.md), [limitations](docs/LIMITATIONS.md), [evidence index](evidence/README.md), and [P4 test plan](docs/P4_PLAN.md).
  

@@ -1,5 +1,5 @@
 # HeatPumpTestBench — P3.3 Appliance-level control
-**Status: implementation prepared; host execution pending.** Requires MATLAB R2024b with Simulink, Stateflow, Simscape and Simscape Fluids. No additional downloads, data sources, CAD or third-party refrigerant libraries needed. Source model is the user's executed P3.2d SLX, not a reconstruction or a MathWorks demo.
+**Status: first host attempt built successfully and passed 8/8 controller assertion groups; all six plant cases blocked by one reference-source configuration error. Fix applied, rerun pending.** Requires MATLAB R2024b with Simulink, Stateflow, Simscape and Simscape Fluids. No additional downloads, data sources, CAD or third-party refrigerant libraries needed. Source model is the user's executed P3.2d SLX, not a reconstruction or a MathWorks demo.
 
 ## Run
 Extract into a new folder. In MATLAB set Current Folder to the extracted HeatPumpTestBench-P3.3 directory. Save/close unrelated models if necessary. Run:
@@ -28,3 +28,6 @@ Each normal closed-loop case requires mean absolute tracking error <=75 W (capac
 
 ## P3.2 closeout and future work
 See evidence/ supplied run output. Nine completed, six passed, two of five altered boundaries passed. The nominal 2700 rpm refinement changed minimum post-derate SH by 0.0001995 K. Low evaporator flow flagged at 2.889 K, cold source and combined boundary had actual wet-inlet warnings. Do not claim a robust environmental operating envelope. P3.2 closed at restricted nominal conditions. Native startup/shutdown, charge and dynamic stored-energy reconstruction, wet compression, defrost, experimental validation, dynamic water boundary actuators, and remaining supervisor MC/DC are open. P3.3 uses only nominal and previously passing warm sink, but new controller still requires tests. Shaft COP excludes auxiliaries/electrical losses and is not appliance COP. No claim of compliance or safety certification. Move to P4 test harness/requirements and fault regression after audit, unless the model cannot run.
+
+## Host attempt 01 (2026-12-23)
+See [archived results](../../evidence/host/P3.3/attempt_01/README.md). Set the new From Workspace block to hold its final value; this preserves the original sampled step reference. All six errors retained; no numerical acceptance criteria or gains changed.

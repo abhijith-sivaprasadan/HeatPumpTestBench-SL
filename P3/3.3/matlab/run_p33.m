@@ -98,10 +98,11 @@ add_block('simulink/Sources/Constant',[m '/ApplianceKind'],'Value','0','Position
 add_block('simulink/Sources/Constant',[m '/ApplianceFeedback'],'Value','1','Position',[4200 650 4240 680]);
 wire(m,'PS_CTo/1','ApplianceMeasurement/1');wire(m,'ApplianceKind/1','ApplianceMeasurement/2');wire(m,'ApplianceHeat/1','ApplianceMeasurement/3');
 add_block('simulink/Discrete/Zero-Order Hold',[m '/ApplianceSample'],'SampleTime','1','Position',[4430 510 4490 550]);wire(m,'ApplianceMeasurement/1','ApplianceSample/1');
-add_block('simulink/Sources/From Workspace',[m '/ApplianceReference'],'VariableName','appliance_ref','Interpolate','off','SampleTime','1','Position',[4340 400 4410 440]);
+add_block('simulink/Sources/From Workspace',[m '/ApplianceReference'],'VariableName','appliance_ref','Interpolate','off','OutputAfterFinalValue','Holding final value','SampleTime','1','Position',[4340 400 4410 440]);
 add_block('simulink/User-Defined Functions/MATLAB Function',[m '/ApplianceController'],'Position',[4620 460 4780 690]);
 r=sfroot;c=r.find('-isa','Stateflow.EMChart','Path',[m '/ApplianceController']);assert(numel(c)==1);c.Script=fileread(fullfile(root,'matlab','appliance_controller.m'));
 add_block('simulink/Discrete/Unit Delay',[m '/ApplianceIntegrator'],'InitialCondition','0','SampleTime','1','Position',[4860 690 4920 730]);
+assert(strcmp(get_param([m '/ApplianceReference'],'OutputAfterFinalValue'),'Holding final value') && strcmp(get_param([m '/ApplianceReference'],'Interpolate'),'off'),'Reference block must use zero-order hold with final-value hold');
 wire(m,'ApplianceReference/1','ApplianceController/1');wire(m,'ApplianceSample/1','ApplianceController/2');
 wire(m,'SVSpeedState/1','ApplianceController/3');wire(m,'ApplianceIntegrator/1','ApplianceController/4');wire(m,'Supervisor/2','ApplianceController/5');wire(m,'SVTime/1','ApplianceController/6');wire(m,'ApplianceKind/1','ApplianceController/7');wire(m,'ApplianceFeedback/1','ApplianceController/8');
 wire(m,'ApplianceController/2','ApplianceIntegrator/1');

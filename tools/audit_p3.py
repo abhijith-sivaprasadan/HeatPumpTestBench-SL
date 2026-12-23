@@ -21,4 +21,10 @@ check(len(r)==9 and sum(x['status']=='PASS' for x in r)==6 and a['boundary_passe
 diff=abs(float(d['edge_2700_slow']['min_post_SH_K'])-float(d['edge_2700_tight']['min_post_SH_K']))
 check(math.isclose(diff,a['post_fault_min_SH_refinement_difference_K'],abs_tol=1e-12),'P3.2d refinement summary matches case rows')
 check(all(float(d[k]['min_active_SH_K'])<3 and d[k]['status']=='FLAGGED' for k in ('evaporator_flow_low','source_colder','combined_boundary')),'P3.2d physical flags preserved')
-print('P3.3: PENDING host execution; no overall qualification claim.')
+attempt=R/'P3.3'/'attempt_01'
+a=json.loads((attempt/'summary.json').read_text())
+with (attempt/'cases.csv').open() as f:r=list(csv.DictReader(f))
+check(a['build_ok'] and a['attempted']==len(r)==6 and a['completed']==0 and not a['candidate_appliance_gate'],'P3.3 attempt 01 blocked, not qualified')
+check(all(x['status']=='ERROR' and 'Unable to extrapolate output values' in x['message'] for x in r),'P3.3 common configuration defect preserved')
+check('8/8 standalone assertion groups passed' in (attempt/'console.txt').read_text(),'P3.3 standalone controller assertions reported by host')
+print('P3.3: corrected rerun PENDING; no overall qualification claim.')

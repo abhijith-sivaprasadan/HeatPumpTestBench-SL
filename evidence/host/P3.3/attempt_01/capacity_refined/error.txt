@@ -1,0 +1,13 @@
+Error using run_p33 (line 37)
+Invalid configuration for block '<a href="matlab:open_and_hilite_hyperlink ('HP_Appliance_8eba1443/ApplianceReference','error')">HP_Appliance_8eba1443/ApplianceReference</a>'. Unable to
+extrapolate output values after final workspace data value because interpolation is
+not enabled.
+
+Error in RUN_P33 (line 3)
+run_p33(root);
+^^^^^^^^^^^^^^
+Error in run (line 112)
+evalin('caller', strcat(scriptStem, ';'));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Suggested Actions:
+    • Enable interpolation. - <a href="matlab:set_param_action('HP_Appliance_8eba1443/ApplianceReference', 'Interpolate', 'on');">Fix</a>
