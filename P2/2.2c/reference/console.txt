@@ -1,0 +1,12 @@
+P2.2b evidence: <USER_HOME>\Downloads\HeatPumpTestBench_SL_P2.2b_Native_Compressor\HeatPumpTestBench-P2.2b\results\run_43a7c14c_8b44_4b58_89f3_48e349a3410d
+24.2.0.3212159 (R2024b) Update 9
+case_01: FAIL | flow 0.02123 kg/s, shaft 760.73 W, discharge 334.47 K
+case_02: PASS | flow 0.04249 kg/s, shaft 1521.31 W, discharge 332.72 K
+case_03: PASS | flow 0.06375 kg/s, shaft 2281.95 W, discharge 332.34 K
+case_04: FAIL | flow 0.02801 kg/s, shaft 1288.85 W, discharge 337.78 K
+case_05: PASS | flow 0.05225 kg/s, shaft 1591.01 W, discharge 330.30 K
+case_06: PASS | flow 0.04513 kg/s, shaft 1229.81 W, discharge 319.99 K
+case_07: PASS | flow 0.03924 kg/s, shaft 1717.84 W, discharge 344.88 K
+case_08: FAIL | flow 0.02484 kg/s, shaft 1343.36 W, discharge 349.61 K
+case_09: PASS | flow 0.05491 kg/s, shaft 1204.58 W, discharge 317.49 K
+PASS 6/9; qualified=0

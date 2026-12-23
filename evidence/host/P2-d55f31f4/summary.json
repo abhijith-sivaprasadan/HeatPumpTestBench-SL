@@ -1,0 +1,10 @@
+{
+  "expected_runs": 102,
+  "attempted": 102,
+  "errors": 0,
+  "fine_reference_pass": 34,
+  "converged": 34,
+  "negative_tests_pass": 3,
+  "steady_rating_gate": true,
+  "note": "Fixed-pressure software verification only; not native dynamic model or experimental validation"
+}

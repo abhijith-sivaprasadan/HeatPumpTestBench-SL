@@ -1,0 +1,7 @@
+case_id,target_rpm,feedback_enable,gain_target,RelTol,MaxStep_s
+nominal_feedback,3000,1,1,1e-06,0.05
+down_feedback,2850,1,1,1e-06,0.05
+up_feedback,3150,1,1,1e-06,0.05
+gain_loss_ff,3000,0,0.98,1e-06,0.05
+gain_loss_feedback,3000,1,0.98,1e-06,0.05
+gain_loss_feedback_tight,3000,1,0.98,1e-08,0.01

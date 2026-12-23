@@ -1,0 +1,8 @@
+case_id,ramp_rpm_s,floor_rpm,mapped,RelTol,MaxStep_s
+derate_fixed_fast,75,2850,0,1e-06,0.05
+derate_mapped_fast,75,2850,1,1e-06,0.05
+derate_fixed_slow,15,2850,0,1e-06,0.05
+derate_mapped_slow,15,2850,1,1e-06,0.05
+derate_mapped_slow_tight,15,2850,1,1e-08,0.01
+zero_fixed_fast,300,0,0,1e-06,0.05
+zero_mapped_slow,75,0,1,1e-06,0.05

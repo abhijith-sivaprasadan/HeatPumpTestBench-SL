@@ -1,0 +1,9 @@
+{
+  "build_ok": true,
+  "attempted": 6,
+  "completed": 6,
+  "internal_log_exports": 6,
+  "charge_qualification": false,
+  "transient_energy_qualification": false,
+  "scope": "Sampled PI trim experiment; no appliance qualification"
+}

@@ -1,0 +1,14 @@
+nominal PASS  7999.999419514076 1
+rpm_2700 REJECTED root 7440.635599594504 0
+rpm_3300 REJECTED pinch 8402.038879085583 0
+area_scale_0.9 REJECTED pinch 7536.064370492243 0
+area_scale_1.1 REJECTED root 8021.839571272586 0
+tw_c_301.15 PASS  8016.25244848015 1
+tw_c_305.15 REJECTED root 7911.95478280628 0
+tw_e_283.15 REJECTED root 7598.148172600853 0
+tw_e_287.15 REJECTED pinch 8238.727463714657 0
+mw_c_0.3445 PASS  7984.376565536213 1
+mw_c_0.42105 PASS  8010.646902360603 1
+mw_e_0.27895 PASS  7924.3613174687 1
+mw_e_0.34094 PASS  8054.508160287517 1
+{'attempted': 13, 'physical_roots': 6, 'converged': 6, 'nominal_pass': True, 'scope': 'steady synthetic subcooling closure, not refrigerant-charge or dynamic model'}

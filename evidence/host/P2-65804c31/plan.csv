@@ -1,0 +1,6 @@
+case_id,target_rpm,RelTol,MaxStep_s
+nominal,3000,1e-06,0.05
+down,2850,1e-06,0.05
+up,3150,1e-06,0.05
+down_tight,2850,1e-08,0.01
+up_tight,3150,1e-08,0.01

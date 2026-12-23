@@ -1,0 +1,14 @@
+P2.5b: <USER_HOME>\Downloads\HeatPumpTestBench_SL_P2.5b_Native_Closed_Loop\HeatPumpTestBench-P2.5b\results\run_e21a8a3d_ffa6_45b7_865f_2847dd07eaef
+24.2.0.3212159 (R2024b) Update 9
+1 FEASIBLE | Qc 7994.3 W Qe 6473.9 W shaft 1520.4 W SH 5.45 K SC 2.96 K | nominal checks passed; not qualification
+2 FEASIBLE | Qc 7994.3 W Qe 6473.9 W shaft 1520.4 W SH 5.45 K SC 2.96 K | nominal checks passed; not qualification
+3 FEASIBLE | Qc 7994.3 W Qe 6473.9 W shaft 1520.4 W SH 5.45 K SC 2.96 K | nominal checks passed; not qualification
+4 FEASIBLE | Qc 7994.3 W Qe 6473.9 W shaft 1520.4 W SH 5.45 K SC 2.96 K | nominal checks passed; not qualification
+                              build_ok: 1
+            internal_logging_requested: 1
+                             attempted: 4
+    nominal_feasibility_and_refinement: 1
+                 dynamic_qualification: 0
+                  charge_qualification: 0
+                                 scope: '300 s native closed refrigerant nominal feasibility only; no charge, startup, fault, or hardware validation'
+

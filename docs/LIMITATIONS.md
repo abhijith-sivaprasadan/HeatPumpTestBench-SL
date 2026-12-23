@@ -1,0 +1,9 @@
+# Open qualification and validation items
+- Startup/shutdown: no valid dynamic zero-speed refrigeration model; commissioning bypass and positive-speed fault derate not appliance safety logic.
+- Envelope: cold-source and combined boundaries produce wet inlet; low evaporator flow consumes superheat margin. No extrapolation to winter operation, air-source frost/defrost, or different refrigerant.
+- HX: fixed-pressure 102-run rating verification is separate from native dynamic HX model-form discrepancies; no hardware calibration.
+- Inventory: modeled refrigerant mass consistency only; no physical charge or omitted volumes. Independent stored energy not reconstructed.
+- Control: P3.3 provisional gains, fixed water boundaries, no actuator lag, no physical measurements; host run pending.
+- Coverage: supervisor MC/DC 15/29; unmet conditions must be assessed, not waived. No claim of safety certification or comprehensive Simulink Design Verifier.
+- COP: shaft-only ratio where stated; no motor/auxiliary/system efficiency claim.
+- No Bosch data, specifications or affiliation. Experimental lab campaign still required with appropriate supervision and safety procedures.

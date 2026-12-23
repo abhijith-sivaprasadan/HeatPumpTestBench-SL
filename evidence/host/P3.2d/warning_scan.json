@@ -1,0 +1,10 @@
+[
+  {
+    "case": "source_colder",
+    "message": "[Warning: At time 1.583935, one or more assertions are triggered. Fluid at port A must"
+  },
+  {
+    "case": "combined_boundary",
+    "message": "[Warning: At time 0.477383, one or more assertions are triggered. Fluid at port A must"
+  }
+]

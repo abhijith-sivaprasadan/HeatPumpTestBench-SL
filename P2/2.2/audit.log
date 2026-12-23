@@ -1,0 +1,4 @@
+PASS: 57 unique expected runs, 57 raw MAT archive entries, ZIP integrity.
+PASS: all exported status decisions independently recomputed; counts {'FAIL': 8, 'PASS': 49}
+PASS: 9/9 fixed original limits at finest smoothing; all 9 baseline and convergence gates; all applicable sink gates.
+LIMITATION: final-window steadiness flag used as exported; raw SimulationOutput MAT objects not independently decoded here.

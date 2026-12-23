@@ -1,0 +1,10 @@
+[
+  {
+    "case": "zero_fixed_fast",
+    "message": "[Warning: At time 181.418558, one or more assertions are triggered. Fluid at port A"
+  },
+  {
+    "case": "zero_mapped_slow",
+    "message": "[Warning: At time 199.533149, one or more assertions are triggered. Fluid at port A"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "backend": "CoolProp HEOS",
+  "version": "7.2.0",
+  "source_sha256": "7e4f6e55a1b1332b7c30ad23af379025593752c6a4a9ab1e403772230941e3fb",
+  "points": 6,
+  "passed": 6,
+  "limits": {
+    "temperature_K": 0.1,
+    "specific_volume_rel": 0.005,
+    "latent_heat_rel": 0.005,
+    "entropy_jump_rel": 0.005,
+    "relative_h_offset_Jkg": 500.0,
+    "relative_s_offset_JkgK": 2.0,
+    "identity_Jkg": 1e-05,
+    "temperature_phase_gap_K": 1e-08
+  },
+  "maxima": {
+    "temperature_K": 5.8916378520734725e-05,
+    "specific_volume_rel": 1.6498373788019944e-06,
+    "latent_heat_rel": 2.0235331260628e-06,
+    "entropy_jump_rel": 2.197219338294082e-06,
+    "relative_h_offset_Jkg": 0.3567496611212846,
+    "relative_s_offset_JkgK": 0.0012475409369017143,
+    "identity_Jkg": 1.359148882329464e-08,
+    "temperature_phase_gap_K": 0.0
+  },
+  "enthalpy_reference_anchor_Jkg": 0.07394794214633293,
+  "entropy_reference_anchor_JkgK": 0.00019798932635239908,
+  "scope": "six saturation nodes only; common EOS lineage possible; not independent experimental validation"
+}

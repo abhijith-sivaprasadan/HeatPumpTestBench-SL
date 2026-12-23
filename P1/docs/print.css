@@ -1,0 +1,24 @@
+@page {size:A4; margin:19mm 19mm 18mm; @top-left{content:"HEATPUMPTESTBENCH-SL  /  RESEARCH PLAN"; font:8pt sans-serif;color:#667085} @bottom-right{content:"Page " counter(page) " of " counter(pages);font:8pt sans-serif;color:#667085}}
+body {font:10.1pt "DejaVu Sans",sans-serif;line-height:1.43;color:#243145}
+header {border-bottom:3px solid #087c78;margin-top:40mm;padding-bottom:12mm;page-break-after:always}
+header h1 {font-size:29pt;line-height:1.1;color:#102b47}
+header .subtitle {font-size:16pt;color:#425870}
+header .author,header .date {font-size:10pt;color:#667085}
+h1 {color:#123955;font-size:19pt;line-height:1.16;border-bottom:1px solid #d5e0e9;padding-bottom:4pt;margin-top:16pt;break-after:avoid}
+h2 {font-size:13pt;color:#087c78;break-after:avoid}
+h3 {font-size:11pt;color:#284b63;break-after:avoid}
+p {margin:6pt 0 8pt;orphans:3;widows:3}
+nav#TOC {page-break-after:always}
+nav#TOC a {color:#123955;text-decoration:none}
+table {border-collapse:collapse;width:100%;margin:7pt 0 12pt;font-size:9pt;table-layout:auto}
+th {background:#143c57;color:white;text-align:left}
+td,th {border-bottom:1px solid #dfe5ec;padding:5pt;vertical-align:top}
+tr {break-inside:avoid}
+tbody tr:nth-child(even) {background:#f2f6f7}
+figure {break-inside:avoid;margin:9pt 0;text-align:center}
+img {max-width:100%;max-height:150mm;object-fit:contain}
+figcaption {font-size:8.5pt;color:#526477;text-align:left}
+pre {background:#edf4f5;padding:8pt;white-space:pre-wrap;font-size:8.5pt;break-inside:avoid}
+code {font-family:"DejaVu Sans Mono";font-size:.87em;overflow-wrap:anywhere}
+a {color:#0a667a;overflow-wrap:anywhere}
+.math.display {display:block;text-align:center;margin:8pt 0;font:10pt "DejaVu Serif"}

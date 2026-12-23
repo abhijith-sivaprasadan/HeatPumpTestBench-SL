@@ -1,0 +1,13 @@
+id,requirement,acceptance,verification,scope
+FR-001,Start only after precheck,Heating observed after precheck with demand,normal,L0
+FR-002,No heating without demand,No compressor command,no_demand,L0
+FR-003,Minimum normal compressor off time,At least 120 s between stop and next start,cycling,L0
+PR-001,Loss of circulation during heating,Fault 3 and compressor disabled after injection,low_flow,L0
+PR-002,Overtemperature inhibits heating,Fault 2 and no heating,overtemp,L0
+PR-003,Invalid temperature sensor,Fault 1 and compressor inhibited,invalid_sensor,L0
+PR-004,Precheck confirmation,No heat on missing flow and timeout fault,startup_no_flow,L0
+PR-005,Latched reset,Fault retained until reset then eventual heating,reset,L0
+DIAG-001,Investigate plausible sensor bias,No performance claim until independent criteria,bias,exploratory
+DIAG-002,Investigate stuck-at-30 signal,No performance claim until independent criteria,stuck,exploratory
+PHYS-001,Cold ambient sensitivity,Record response without calibration claim,cold,exploratory
+PHYS-002,Energy bookkeeping,Absolute discrete residual <= 1e-5 W,all,L0

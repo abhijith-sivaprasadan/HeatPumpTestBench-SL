@@ -1,0 +1,8 @@
+case_id,inject_fault,actuation_mode,speed_up,drop_demand
+shadow_nominal,0,0,0,0
+shadow_speed_up,0,0,1,0
+shadow_no_demand,0,0,0,1
+shadow_invalid,1,0,0,0
+shadow_flow,2,0,0,0
+derate_probe,1,1,0,0
+zero_speed_probe,1,2,0,0

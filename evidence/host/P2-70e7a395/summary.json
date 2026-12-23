@@ -1,0 +1,7 @@
+{
+  "matlab": "24.2.0.3212159 (R2024b) Update 9",
+  "expected_runs": 57,
+  "attempted": 57,
+  "all_nine_converged": true,
+  "note": "Numerical sensitivity only; no experimental validation. Final review required."
+}

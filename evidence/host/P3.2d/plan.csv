@@ -1,0 +1,10 @@
+case_id,ramp_rpm_s,floor_rpm,mapped,RelTol,MaxStep_s,cond_flow_factor,evap_flow_factor,sink_delta_K,source_delta_K
+nominal_2850,15,2850,1,1e-06,0.05,1,1,0,0
+edge_2700_fast,75,2700,1,1e-06,0.05,1,1,0,0
+edge_2700_slow,15,2700,1,1e-06,0.05,1,1,0,0
+edge_2700_tight,15,2700,1,1e-08,0.01,1,1,0,0
+condenser_flow_low,15,2850,1,1e-06,0.05,0.9,1,0,0
+evaporator_flow_low,15,2850,1,1e-06,0.05,1,0.9,0,0
+sink_warmer,15,2850,1,1e-06,0.05,1,1,2,0
+source_colder,15,2850,1,1e-06,0.05,1,1,0,-2
+combined_boundary,15,2850,1,1e-06,0.05,0.9,0.9,2,-2

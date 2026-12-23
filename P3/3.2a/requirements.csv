@@ -1,0 +1,54 @@
+case,requirement,expected_behavior
+nominal,R01,120s precheck entry and 150s heat
+no_demand,R02,no compressor permit
+cycling,R03,postrun and delayed restart
+precheck_timeout,R04,latch fault if flow below threshold at expiry
+flow_boundary,R04,accept exactly 0.30 kg/s
+flow_loss,R05,immediate active-flow trip
+over_temperature,R06,trip at equality
+over_pressure,R07,trip at equality
+low_superheat,R08,trip below 3 K
+superheat_boundary,R08,accept exactly 3 K
+sensor_invalid,R09,invalid signal trip
+sensor_nan,R09,nonfinite sensor trip
+simultaneous_priority,R10,invalid signal takes priority
+reset_latch,R11,unsafe reset rejected and safe edge restarts lockout
+held_reset_rejected,R11,held reset cannot clear when measurements recover
+cancel_precheck,R12,demand cancellation aborts precheck
+postrun_trip,R06,critical monitoring during postrun
+standby_trip,R09,critical monitoring during standby
+precheck_trip,R06,critical monitoring during precheck
+standby_hot,R06,standby overtemperature trip
+standby_pressure,R07,standby overpressure trip
+precheck_invalid,R09,precheck invalid trip
+precheck_pressure,R07,precheck overpressure trip
+postrun_invalid,R09,postrun invalid trip
+postrun_pressure,R07,postrun overpressure trip
+hot_over_pressure,R10,hot takes priority over pressure
+flow_over_superheat,R10,flow takes priority over low SH
+pressure_over_flow,R10,pressure takes priority over flow
+reset_invalid,R11,invalid sensor prevents reset
+reset_hot,R11,overtemperature prevents reset
+reset_low_SH,R11,low SH prevents reset
+reset_pressure,R11,overpressure prevents reset
+nan_standby_flow,R09,nonfinite flow trips in standby
+nan_standby_Tout,R09,nonfinite Tout trips in standby
+nan_standby_SH,R09,nonfinite SH trips in standby
+nan_standby_pressure,R09,nonfinite pressure trips in standby
+nan_precheck_flow,R09,nonfinite flow trips in precheck
+nan_precheck_Tout,R09,nonfinite Tout trips in precheck
+nan_precheck_SH,R09,nonfinite SH trips in precheck
+nan_precheck_pressure,R09,nonfinite pressure trips in precheck
+nan_heating_flow,R09,nonfinite flow trips in heating
+nan_heating_SH,R09,nonfinite SH trips in heating
+nan_heating_pressure,R09,nonfinite pressure trips in heating
+nan_postrun_flow,R09,nonfinite flow trips in postrun
+nan_postrun_Tout,R09,nonfinite Tout trips in postrun
+nan_postrun_SH,R09,nonfinite SH trips in postrun
+nan_postrun_pressure,R09,nonfinite pressure trips in postrun
+reset_nan_flow,R11,nonfinite flow prevents reset
+reset_nan_Tout,R11,nonfinite Tout prevents reset
+reset_nan_SH,R11,nonfinite SH prevents reset
+reset_nan_pressure,R11,nonfinite pressure prevents reset
+reset_held_before_fault,R11,held reset before fault rejected
+reset_no_demand,R11,reset with no demand stays standby

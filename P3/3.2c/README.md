@@ -1,0 +1,13 @@
+# P3.2c — Coordinated compressor and valve derate investigation
+MATLAB R2024b Update 9. Extract and run RUN_P32C.m after closing saved previous models. Upload evidence, including if simulations error.
+
+## Verified baseline
+P3.2b: 6/6 interface PASS, all 7 completed; derate min 1-second sampled SH 1.571 K; zero speed min sampled SH -0.022 K, native compressor inlet not fully vapor warning at 181.418558 s. Valve continued flowing at zero rpm. This is a physical concern, not proof of damage or a real hardware result. Source native integrated model and prior trace evidence included.
+
+## Hypothesis and experiment
+The existing feedforward valve area is driven by nominal requested speed even when supervision changes applied compressor command. The new candidate maps *applied command* (not direct measured speed feedback) to existing 2700/3000/3300 rpm steady area scales. Same PI gains as previous model; same hot-running commissioning bypass and sensor invalid fault at 180 s. Compare fixed/mapped at 75 and 15 rpm/s; tight numerical repeat for slower mapped case. Test matrix includes two exploratory zero-speed cases: original fixed 300 rpm/s and coordinated 75 rpm/s. Below 2700 rpm the mapped case uses a synthetic linear area schedule with knots at 1500 rpm (half the 2700 area) and 0 rpm (5% nominal area), and disables PI below 2700 rpm to avoid its clamp; no physical basis or complete isolation implied. This is a candidate numerical closure experiment, not a recommended real compressor shutdown sequence. Both water circuits remain on; pump command remains unactuated. No cold startup or restart claim.
+
+## Acceptance and evidence
+The five positive-speed derate cases are assessed on frozen state/command reference, speed tracking within 1 rpm at integer ticks, min active superheat >=3 K on dense union of native logged time points and 0.02s grid, and no last warning. Full console must still be inspected for earlier warnings. The slow mapped candidate must pass both solver configurations and differ in min active SH by <=0.2 K. Other derate cases may flag as useful diagnostics; no threshold relaxation. Zero-speed results remain OBSERVED or ERROR regardless of superheat. Signed port-integrated energy and mass are diagnostic, not independent storage qualification. Valve flow, condenser heat and speed at final time documented, no claims of safe physical shutdown. Raw traces and native Simscape logs retained. Structural coverage from P3.2a remains separate from physical scope.
+
+This package was built using previous host SLX; no MATLAB execution on packaging host. The solver/native model may fail under exploratory zero-speed conditions.

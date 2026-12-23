@@ -1,0 +1,9 @@
+{
+  "build_ok": true,
+  "attempted": 5,
+  "completed": 5,
+  "internal_log_exports": 5,
+  "charge_qualification": false,
+  "transient_energy_qualification": false,
+  "scope": "Feedforward valve scheduling experiment; no feedback or full transient qualification"
+}

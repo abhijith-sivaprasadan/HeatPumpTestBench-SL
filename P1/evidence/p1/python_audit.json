@@ -1,0 +1,121 @@
+{
+  "scope": "portable Python verification; host traces independently checked only if supplied",
+  "host_run_checked": true,
+  "comparator_checks": 16,
+  "cases": [
+    {
+      "case": "normal",
+      "status": "PASS",
+      "samples": 901,
+      "sha256": "cf3b18eb55a3e8ed6bb93278696733b452b5319589a21e3baf473745974da160"
+    },
+    {
+      "case": "no_demand",
+      "status": "PASS",
+      "samples": 901,
+      "sha256": "7ab34bb8591f3bf95a6caca75cd766d93ea5179dd3fcb7169625cdec6024b568"
+    },
+    {
+      "case": "invalid_sensor",
+      "status": "PASS",
+      "samples": 901,
+      "sha256": "9c22f6ffb687e4efaa7707472fddb206ee0da8daef8d8e1a139c3cb1eac7b5c4"
+    },
+    {
+      "case": "low_flow",
+      "status": "PASS",
+      "samples": 901,
+      "sha256": "189ee3c3beea3992677ef2e82ad9ffb3cc937b6a5c20224b7a6f4d3991867199"
+    },
+    {
+      "case": "startup_no_flow",
+      "status": "PASS",
+      "samples": 901,
+      "sha256": "b78d3656be6e7bab080ae483fac709682578a9848e25f9cc2fb551b866d420ea"
+    },
+    {
+      "case": "overtemp",
+      "status": "PASS",
+      "samples": 901,
+      "sha256": "d17473e641a892cf868f058fcc706222bf94f9c8d677001eabc9742e4a709eae"
+    },
+    {
+      "case": "reset",
+      "status": "PASS",
+      "samples": 901,
+      "sha256": "a6a366b063adf282ee0d2b62ec7fc0b22b6329ad3badf2fd76dd1ac4f143f59f"
+    },
+    {
+      "case": "cycling",
+      "status": "PASS",
+      "samples": 901,
+      "sha256": "b7aeda70d67316b219d18efe201655565b3d849cc58e3aa92faeb943b2fde73d"
+    },
+    {
+      "case": "bias",
+      "status": "OBSERVED",
+      "samples": 901,
+      "sha256": "e3f2bd9b3ae28fd6d99d6c0d3cef9880573628e2a3e9dd0d2a9ee9f736a199c2"
+    },
+    {
+      "case": "stuck",
+      "status": "OBSERVED",
+      "samples": 901,
+      "sha256": "38ee2906b02b792e188f9f63c6674d9c93b5c434f5fd1027204add72091e7b50"
+    },
+    {
+      "case": "cold",
+      "status": "OBSERVED",
+      "samples": 901,
+      "sha256": "ce2752a34102b70fe6c8068750dce2ea36a300fbfdd458224d02aa758160db0c"
+    }
+  ],
+  "continuum": {
+    "exact_tank_C": 36.122179985060974,
+    "exact_room_C": 19.846274666079317,
+    "study": [
+      {
+        "dt_s": 4,
+        "tank_C": 36.12798368547145,
+        "room_C": 19.84561677621905,
+        "max_error_K": 0.0058037004104747325
+      },
+      {
+        "dt_s": 2,
+        "tank_C": 36.125079329935495,
+        "room_C": 19.845946078648808,
+        "max_error_K": 0.002899344874521148,
+        "observed_order": 1.001246097872968
+      },
+      {
+        "dt_s": 1,
+        "tank_C": 36.12362903216154,
+        "room_C": 19.846110461594403,
+        "max_error_K": 0.0014490471005643712,
+        "observed_order": 1.00062246116102
+      },
+      {
+        "dt_s": 0.5,
+        "tank_C": 36.122904352401235,
+        "room_C": 19.846192586126364,
+        "max_error_K": 0.0007243673402612671,
+        "observed_order": 1.000311084050373
+      },
+      {
+        "dt_s": 0.25,
+        "tank_C": 36.1225421296942,
+        "room_C": 19.846233631673076,
+        "max_error_K": 0.00036214463322892243,
+        "observed_order": 1.0001555050225255
+      },
+      {
+        "dt_s": 0.125,
+        "tank_C": 36.12236104762024,
+        "room_C": 19.846254150268344,
+        "max_error_K": 0.00018106255926397807,
+        "observed_order": 1.000077743857857
+      }
+    ],
+    "scope": "forced continuous heating, fixed ambient; not switched-mode convergence"
+  }
+}

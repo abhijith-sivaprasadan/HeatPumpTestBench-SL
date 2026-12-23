@@ -1,0 +1,9 @@
+{
+  "matlab": "24.2.0.3212159 (R2024b) Update 9",
+  "release": "2024b",
+  "expected": 9,
+  "attempted": 9,
+  "passed": 6,
+  "qualified": false,
+  "note": "Native numerical comparison only; not manufacturer or experimental validation."
+}

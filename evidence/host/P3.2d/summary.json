@@ -1,0 +1,12 @@
+{
+  "build_ok": true,
+  "attempted": 9,
+  "completed": 9,
+  "edge_2700_candidate_screen": true,
+  "post_fault_min_SH_refinement_difference_K": 0.00019950097896526131,
+  "boundary_passes": 2,
+  "boundary_expected": 5,
+  "shutdown_qualification": false,
+  "energy_storage_qualification": false,
+  "scope": "Mapped positive-speed derates under fixed physical water-side boundaries; warning audit required"
+}

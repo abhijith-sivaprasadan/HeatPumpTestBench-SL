@@ -1,0 +1,357 @@
+[
+  {
+    "path": "P1/SHA256SUMS",
+    "sha256": "19299f8de0c8440bc324306fc127af72083943bda5c1a77d4dc66d821e5f200d",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/p1_portable.json",
+    "sha256": "fc59a4772de95358f9d759fdc31afd315399fddb301a666c3138a04bf09fdbf9",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/docs/Research_Plan.pdf",
+    "sha256": "79ad81a9d9e64d6937ebd1f1404541d388cdd80d21945c3894c406a81764daf5",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/docs/Research_Plan.html",
+    "sha256": "4471860a41173fe2ccc83f52fd318920485df7688455eb7e48fdb68a4b03b944",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/summary.json",
+    "sha256": "0d208b84cfb80e7a7cd0c036eb7efec6e58b8f753c6529d2499f2d647273ec90",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/bias.csv",
+    "sha256": "e3f2bd9b3ae28fd6d99d6c0d3cef9880573628e2a3e9dd0d2a9ee9f736a199c2",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/stuck.csv",
+    "sha256": "38ee2906b02b792e188f9f63c6674d9c93b5c434f5fd1027204add72091e7b50",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/summary.csv",
+    "sha256": "56637bdc2097fd8879b619835bdb41a0addd69e5b59d828b8a60f9be4f9da1bb",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/cold.csv",
+    "sha256": "ce2752a34102b70fe6c8068750dce2ea36a300fbfdd458224d02aa758160db0c",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/overtemp.csv",
+    "sha256": "d17473e641a892cf868f058fcc706222bf94f9c8d677001eabc9742e4a709eae",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/normal.csv",
+    "sha256": "cf3b18eb55a3e8ed6bb93278696733b452b5319589a21e3baf473745974da160",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/startup_no_flow.csv",
+    "sha256": "b78d3656be6e7bab080ae483fac709682578a9848e25f9cc2fb551b866d420ea",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/no_demand.csv",
+    "sha256": "7ab34bb8591f3bf95a6caca75cd766d93ea5179dd3fcb7169625cdec6024b568",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/envelope.csv",
+    "sha256": "37e4d5b0ea0db899cf239900fcb0b0a7e6fb53d6ff7d3bf5721510f82f199340",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/cycling.csv",
+    "sha256": "b7aeda70d67316b219d18efe201655565b3d849cc58e3aa92faeb943b2fde73d",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/invalid_sensor.csv",
+    "sha256": "9c22f6ffb687e4efaa7707472fddb206ee0da8daef8d8e1a139c3cb1eac7b5c4",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/low_flow.csv",
+    "sha256": "189ee3c3beea3992677ef2e82ad9ffb3cc937b6a5c20224b7a6f4d3991867199",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/results/python_reference/reset.csv",
+    "sha256": "a6a366b063adf282ee0d2b62ec7fc0b22b6329ad3badf2fd76dd1ac4f143f59f",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/bias.csv",
+    "sha256": "e3f2bd9b3ae28fd6d99d6c0d3cef9880573628e2a3e9dd0d2a9ee9f736a199c2",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/stuck.csv",
+    "sha256": "38ee2906b02b792e188f9f63c6674d9c93b5c434f5fd1027204add72091e7b50",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/cold.csv",
+    "sha256": "ce2752a34102b70fe6c8068750dce2ea36a300fbfdd458224d02aa758160db0c",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/overtemp.csv",
+    "sha256": "d17473e641a892cf868f058fcc706222bf94f9c8d677001eabc9742e4a709eae",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/normal.csv",
+    "sha256": "cf3b18eb55a3e8ed6bb93278696733b452b5319589a21e3baf473745974da160",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/startup_no_flow.csv",
+    "sha256": "b78d3656be6e7bab080ae483fac709682578a9848e25f9cc2fb551b866d420ea",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/no_demand.csv",
+    "sha256": "7ab34bb8591f3bf95a6caca75cd766d93ea5179dd3fcb7169625cdec6024b568",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/cycling.csv",
+    "sha256": "b7aeda70d67316b219d18efe201655565b3d849cc58e3aa92faeb943b2fde73d",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/invalid_sensor.csv",
+    "sha256": "9c22f6ffb687e4efaa7707472fddb206ee0da8daef8d8e1a139c3cb1eac7b5c4",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/low_flow.csv",
+    "sha256": "189ee3c3beea3992677ef2e82ad9ffb3cc937b6a5c20224b7a6f4d3991867199",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P1/p1/golden/reset.csv",
+    "sha256": "a6a366b063adf282ee0d2b62ec7fc0b22b6329ad3badf2fd76dd1ac4f143f59f",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.1/SHA256SUMS",
+    "sha256": "00887a0b6a5b6631721901cebd47a5fe771fde2eb03ea626ee9b49e45523d19c",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.2/SHA256SUMS",
+    "sha256": "143235ba2aa5b118ffab7507298a85e05047e62439ba9759071bb1745ed04cbb",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.2/reference/P22C_experiment_source.zip",
+    "sha256": "b2a43f54a6f98666b8d0a3c61546ef5d3e170f7fc19e5eadab1b030a6be534ed",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.2/evidence/P22C_refinement_host.zip",
+    "sha256": "d0ef8b8e6b37808ca3aa740647940d240d3c0fd585b5745ff9f74f034fdd6ae5",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.2/evidence/P22B_original_host.zip",
+    "sha256": "a756d50a83271260195bc860a73c05e55c657940dd83f81ff97c833f231538a5",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.2c/SHA256SUMS",
+    "sha256": "960f9aff7906d9e33704cfb81e71b52f7db3ebe3a88cc8946d83d4d4d1a7fe49",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.3b/SHA256SUMS",
+    "sha256": "7dbec09a0db8d4198eb9fe2381dc39d94863b3d01a2ac4451a5edfbdc5142a39",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.3b/reference/inventory.json",
+    "sha256": "465a7a4a3bdd7eef04f95c3a3abe4455bb444cc586f302bf03352d46cb74569c",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.3e/MANIFEST.sha256",
+    "sha256": "6c717f6c731774d5cef4920530d0f0eec1c8ae8ec3128dc2a5389fa0c9e80253",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4a/MANIFEST.sha256",
+    "sha256": "a3263c71e41d41affba1563d602d13bd3e9299a03cfa7b43de167f5b425f3b4a",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4a/evidence/P23E/host_archive.zip",
+    "sha256": "bf3b56c6f6000e08f902cd98ff4448b3ee7c152e1fdedee46291fdec885abced",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4b/MANIFEST.sha256",
+    "sha256": "31b1ff5fc76f00d4a97b3179300cc3f90325c67c37240faba56acb5112ab34f4",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4b/reference/inventory.json",
+    "sha256": "7e9e9b471229ab00e61c30de0c9abfd65af9489e16c09c074400a333586eecbf",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4b/evidence/p24a_host.zip",
+    "sha256": "d10bad405b0775f01a05443a667688d9e18fcb4f911090e77c2f42339ac2e30f",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4c/MANIFEST.sha256",
+    "sha256": "15c03e35a1fc7fdcfd318cce2c1fa2ebd121d2ebbd761e4eac281db468c574c5",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4c/reference/inventory.json",
+    "sha256": "7e9e9b471229ab00e61c30de0c9abfd65af9489e16c09c074400a333586eecbf",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4c/evidence/p24b_host.zip",
+    "sha256": "ff414e1019ad8c4fff7b807d67f4c6d60d785a83d21077c04e91c5af2bb92c63",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.4c/evidence/p24a_host.zip",
+    "sha256": "d10bad405b0775f01a05443a667688d9e18fcb4f911090e77c2f42339ac2e30f",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.5a/MANIFEST.sha256",
+    "sha256": "207502d0fc58f16625dfb68435fb39090ed06b47ff959a37e7e8136e302bfe2f",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.5a/evidence/P24C/host_archive.zip",
+    "sha256": "592b33b9a299e36cff2283a02e1aca5773818b92bebeba585c6173da58e647f5",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.5b/MANIFEST.sha256",
+    "sha256": "b16d111ded675cc5d38e8cd1d2488cc89592a4ff4d1e78a7fb468089885975a0",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.5b/reference/valve_inventory.json",
+    "sha256": "7e9e9b471229ab00e61c30de0c9abfd65af9489e16c09c074400a333586eecbf",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.5b/reference/hx_inventory.json",
+    "sha256": "465a7a4a3bdd7eef04f95c3a3abe4455bb444cc586f302bf03352d46cb74569c",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.5b/evidence/run_d05add73_f1e1_4d29_986b_65afd1f8b3eb.zip",
+    "sha256": "98d665e7d96345af98c7e5f62fb613d95b73fa689168cddf4e12e1dd99b93976",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6a/MANIFEST.sha256",
+    "sha256": "545cbd6855fcc411cbebc70300cf9c9d62e6701eb213f9ef929cfd28eacd542d",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6a/evidence/P25B_host.zip",
+    "sha256": "746c1d3a176e3732ca2faebafbb912d2a0ca3a4fda28203627cd43ef843675ff",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/MANIFEST.sha256",
+    "sha256": "05002748edcae35faea644cc65f8d9669cf8ea41f4a2d0b22a3d0668114182f9",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/up_tight/port_traces.csv",
+    "sha256": "c9c9b8e65ca31540dad704ede6fa4cc2ca7001e15d5336dc49eb3d55171581bf",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/up_tight/internal_traces.csv",
+    "sha256": "6d34b0de0f62d1c5afa74fa447d17c5b3f905bbd4e6c32760c1e62f2ca2c6199",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/nominal/port_traces.csv",
+    "sha256": "58a293f4a1b89e7552822934abaa10028ce44d0dc39b0b9c0c6c85d2ff5877fb",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/nominal/internal_traces.csv",
+    "sha256": "24982306622fd20518752b609b945d439bf7b0bbe82d96996ae0eb0824f28d17",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/down/port_traces.csv",
+    "sha256": "bad57817b489d58c20ca00cd9f71e0219295c703c7e39728332fe1fd6742f007",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/down/internal_traces.csv",
+    "sha256": "9ccd52ecd1373dce6865413792350eac2f67c946ad221a911198bc14ebd3fc63",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/down_tight/port_traces.csv",
+    "sha256": "00cfde969287c3a7d06b35df8409447db45ea2a037a63908b33abc2c33a65b1f",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/down_tight/internal_traces.csv",
+    "sha256": "36b55f56f7cf23ff18caf18cf55d68b0b907ae1f2880c2009f1b6768b0ce0ee7",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/up/port_traces.csv",
+    "sha256": "d5a20f7a940789a6b9eb7766ba6f161e39242a3d29845adec79f31ff7b87e44d",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/evidence/up/internal_traces.csv",
+    "sha256": "e7d79bfa135138f96408c318f94081fb5e6e3c424e4edee512daab88a7934009",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P2/2.6b/audit/__pycache__/audit_storage.cpython-312.pyc",
+    "sha256": "24b0660d5337987b9c54f51db1319619442b224393f12e6a7b12c8e381648fc1",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P3/3.1/MANIFEST.sha256",
+    "sha256": "888fa2636a47e6f65f3713770d60eaceb4c4c14425294175fe2befb0ca858828",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P3/3.2a/evidence/p32a-r2/coverage.html",
+    "sha256": "d911e1604068416e9bbf613053fb3d595b7afdfa5592b365c9a04ad10618f16f",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P3/3.2a/evidence/p32a/coverage.html",
+    "sha256": "630e4b2c2497497b077f0510e13efb6c37e76be7ddfb7f367bfb88a4f8f4dfe7",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  },
+  {
+    "path": "P3/3.2a/evidence/p32a-r1/coverage.html",
+    "sha256": "c6b2adb967688b5117f8e7a6be572808b95baab40dd46186c7df5106e1e0e39e",
+    "reason": "Full host archive, large trace, duplicate result, generated document/CAD or stale original manifest omitted from publication"
+  }
+]

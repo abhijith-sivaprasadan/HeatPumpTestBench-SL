@@ -1,0 +1,9 @@
+{
+  "build_ok": true,
+  "internal_logging_requested": true,
+  "attempted": 4,
+  "nominal_feasibility_and_refinement": true,
+  "dynamic_qualification": false,
+  "charge_qualification": false,
+  "scope": "300 s native closed refrigerant nominal feasibility only; no charge, startup, fault, or hardware validation"
+}

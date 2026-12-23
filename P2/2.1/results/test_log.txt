@@ -1,0 +1,14 @@
+test_balance (test_cycle.Cycle.test_balance) ... ok
+test_clapeyron (test_cycle.Cycle.test_clapeyron) ... ok
+test_ideal_compression (test_cycle.Cycle.test_ideal_compression) ... ok
+test_nominal_topology (test_cycle.Cycle.test_nominal_topology) ... ok
+test_reject (test_cycle.Cycle.test_reject) ... ok
+test_sensitivity (test_cycle.Cycle.test_sensitivity) ... ok
+test_actual_evidence (test_property_audit.PropertyAudit.test_actual_evidence) ... ok
+test_corrupted_value_detected (test_property_audit.PropertyAudit.test_corrupted_value_detected) ... ok
+test_missing_row_rejected (test_property_audit.PropertyAudit.test_missing_row_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.151s
+
+OK

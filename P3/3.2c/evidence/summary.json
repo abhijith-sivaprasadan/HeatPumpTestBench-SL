@@ -1,0 +1,10 @@
+{
+  "build_ok": true,
+  "attempted": 7,
+  "shadow_and_derate_passes": 6,
+  "interface_gate": true,
+  "zero_speed_qualification": false,
+  "startup_qualification": false,
+  "physical_safety_qualification": false,
+  "scope": "Hot-running shadow and derate/zero-speed feasibility; commissioning bypass until first permit; no physical shutdown assurance"
+}

@@ -1,0 +1,11 @@
+fault_id,mechanism,existing_case,scope
+F01,Temperature input invalid,invalid_sensor,implemented L0
+F02,Water pump capacity zero,low_flow,implemented L0
+F03,Water flow absent at startup,startup_no_flow,implemented L0
+F04,Temperature bias +8 C,bias,exploratory
+F05,Temperature stuck at 30 C,stuck,exploratory
+F06,Compressor reduced capacity,,planned
+F07,Heat exchanger degradation,,planned L2
+F08,Sensor dropout delay,,planned
+F09,Power interruption,,planned
+F10,Intermittent flow,,planned

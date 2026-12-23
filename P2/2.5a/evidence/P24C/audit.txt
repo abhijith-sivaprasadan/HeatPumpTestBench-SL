@@ -1,0 +1,1 @@
+22 signed conservation checks and all 12 cross-run gates independently reproduced from CSV. Fine near-equal enthalpy residual: -0.135564130468993 J/kg. Original coarse failure retained. Raw MAT not independently decoded.

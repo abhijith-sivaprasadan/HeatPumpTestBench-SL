@@ -1,0 +1,12 @@
+case_id,status,notes,max_balance_W,energy_kWh
+normal,PASS,directed temporal predicate,6.756636139471084e-09,0.5736247383474903
+no_demand,PASS,directed temporal predicate,6.0272213886491954e-09,0.0
+invalid_sensor,PASS,directed temporal predicate,6.2027538660913706e-09,0.17289689160562224
+low_flow,PASS,directed temporal predicate,6.2027538660913706e-09,0.17289689160562224
+startup_no_flow,PASS,directed temporal predicate,6.0272213886491954e-09,0.0005
+overtemp,PASS,directed temporal predicate,6.695699994452298e-09,0.0
+reset,PASS,directed temporal predicate,6.729351298417896e-09,0.4024912246767709
+cycling,PASS,directed temporal predicate,6.756636139471084e-09,0.36497452256009977
+bias,OBSERVED,exploratory; no detection claim,5.959464033367112e-09,0.17323022493895557
+stuck,OBSERVED,exploratory; no detection claim,6.756636139471084e-09,0.5736247383474903
+cold,OBSERVED,exploratory; no detection claim,5.889319254492875e-09,0.4816499231439463

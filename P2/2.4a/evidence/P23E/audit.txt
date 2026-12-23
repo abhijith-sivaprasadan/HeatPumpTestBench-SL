@@ -1,0 +1,2 @@
+PASS: 102 ratings, 34 fine cases, 34 convergence checks, 3 negative tests
+max MATLAB-Python duty difference W: 5.4569682106375694e-12 min approach K: 0.814695666924763 max |energy residual| W: 5.45696821063757e-11

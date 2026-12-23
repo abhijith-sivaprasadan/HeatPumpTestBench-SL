@@ -1,0 +1,158 @@
+[
+  {
+    "path": "P1/evidence/p1/console.log",
+    "original_sha256": "d415b3f9075c1bd15c6906d20a3b042ca7f26d1faa63633942705c986f687e91",
+    "public_sha256": "4386ac8cc37fcce781dbdfe0c6ecd6e646dd7dde909fd9ba8648b1ec937cc2a3",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P1/evidence/p1/HeatPump_L0_P1.slx",
+    "original_sha256": "2062dabc24722aeee8512bbe6cad8fde7b60ec9b52662c7e2dffbacad523a258",
+    "public_sha256": "d5f8484dc647efd229a681e92ee0dae5d8e2523a4a5142ed372a55f206ac9a43",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.2/reference/HP_Compressor_43a7c14c.slx",
+    "original_sha256": "88c1722ec16d2997096cb3843515733266545f960de45d6f575069f2426bce5c",
+    "public_sha256": "b824e2822e9305455c7c0bf2ddc2ad66f66e0158d6358b64c962fedab0d878a2",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.2c/reference/HP_Compressor_43a7c14c.slx",
+    "original_sha256": "88c1722ec16d2997096cb3843515733266545f960de45d6f575069f2426bce5c",
+    "public_sha256": "b824e2822e9305455c7c0bf2ddc2ad66f66e0158d6358b64c962fedab0d878a2",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.2c/reference/console.txt",
+    "original_sha256": "e5dd2f4c2d58c68757cd87661c103e7999e4b5a617fa48e5474bec4c2956b98e",
+    "public_sha256": "db03e86c57ee1337898430716c08ffabe190c3e0da4918205390f61b86212eaf",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P2/2.3e/evidence/console.txt",
+    "original_sha256": "005e78d6fb1a02bf41b08f01fb7284469c3c0895bd6f2982b810c2fdd5227add",
+    "public_sha256": "6a6e2a24e5a3b85b361f09382d9f14bd8a02b678321e238899abbbfd3bb8ed4e",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P2/2.4c/reference/HP_Valve_ef51d476.slx",
+    "original_sha256": "64d9dd2df87f892cb0393dbac5b2cafc53e0a38b1735ac82f0fdf993837fef2c",
+    "public_sha256": "bf9d56a656f88fce1a4fb4ec3d023f5669361f4005a0f72a6ccf757fd5c15cc5",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.5b/reference/HP_evaporator_b013cd65.slx",
+    "original_sha256": "7356f0ec73e46f1aaee1ddfdd59d2ead81439ccb7b57543a169c0a1f6005cfa8",
+    "public_sha256": "4d6f2f11d03d476615decf29bbc5d917401fd644b9a2cf8294fe400c9dcedeb5",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.5b/reference/HP_Valve_f5a9944e.slx",
+    "original_sha256": "a0f1f7938b5204be77f71714b699802f77a5bc1d3164f47545f053df5f18e36d",
+    "public_sha256": "9ebc82cb80d35220f19ac19dc89abe6bd4993dd3a7a3ed7a158ec858aa9ebbe8",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.5b/reference/HP_condenser_b013cd65.slx",
+    "original_sha256": "6f491dc31ef2603cde5a54fea2870f9339dc113627c520265631f2ee20400b96",
+    "public_sha256": "5eef67a6651493ea051d0fe0c65ce2a5c58c8c39c2e3080ab2432dfbb571562e",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.5b/reference/HP_Compressor_43a7c14c.slx",
+    "original_sha256": "88c1722ec16d2997096cb3843515733266545f960de45d6f575069f2426bce5c",
+    "public_sha256": "b824e2822e9305455c7c0bf2ddc2ad66f66e0158d6358b64c962fedab0d878a2",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.6a/reference/HP_Closed_e21a8a3d.slx",
+    "original_sha256": "e3432036e4fb4b5e6db76bfba61c22b642d2ac59bc191a40e85a2533265a2ae4",
+    "public_sha256": "744d34694237cc76b273aefb386467edf5231a214f3cc0ba1e5d33c55f756cc2",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.6a/evidence/console.txt",
+    "original_sha256": "bab33e3bd594dac33f7bec5c506abd6ce2e6cb2f139d7c71c163ecc423e85a54",
+    "public_sha256": "85e6069637dafd3e3ed96d3ed1823c4a5845d968039612b0557463c7450815f3",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P2/2.6b/reference/HP_Closed_e21a8a3d.slx",
+    "original_sha256": "e3432036e4fb4b5e6db76bfba61c22b642d2ac59bc191a40e85a2533265a2ae4",
+    "public_sha256": "744d34694237cc76b273aefb386467edf5231a214f3cc0ba1e5d33c55f756cc2",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P2/2.6b/evidence/console.txt",
+    "original_sha256": "4b60169a92d7fd40b5fda802c5096ea1208f3d7717164bc99c608ca7fe3d5732",
+    "public_sha256": "63fdb1a79ee31e52c522d8a7c67a1489de5898f0495444a94aea8c25b1f9d743",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P3/3.1/reference/HP_ValveSchedule_180961bb.slx",
+    "original_sha256": "94920b9baa5a6d8a519ff3bc10626f80e94cc6e023be064746a7867a1c36a054",
+    "public_sha256": "a592724d7cf99ce20735cabba72d3d26ebe0919c075aecfbd4df700e5e7c4168",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P3/3.1/evidence/console.txt",
+    "original_sha256": "376abaf2467fa973654ec5b448b73c71b9765081383c89f656962fc9d733a225",
+    "public_sha256": "5d9b1ccae04ae8bee44061cc145840c5f2786a83bc6dd229c3e2b5140833c461",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P3/3.2a/evidence/console.txt",
+    "original_sha256": "beca6528cefc3091c9180dace882937ff6e3a6574c000aa4dd39a6e88090318f",
+    "public_sha256": "d6bd8ad21e49377d44333dc4fa4598ee168b708ed74ddaff96cea049a2ca7f8c",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P3/3.2b/reference/HP_Supervisor_274231bb.slx",
+    "original_sha256": "386ba0a3f1befb75d7d689d0535b4c7a83e25cdbf5193f05e564db39e9630b23",
+    "public_sha256": "b20017c915742bae237964c1e99535a1161db5a966d1c9125c0688f7f514ff83",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P3/3.2b/reference/HP_Legacy_274231bb.slx",
+    "original_sha256": "71ee641f8fc8e2647cf6602e57410de9b7a6355e6e2b6997447ef08a09ff35b0",
+    "public_sha256": "9bb5a00262ce70fe8dcb746ccdca6af27824f4cb0bb0c165d988f644c04d8845",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P3/3.2b/reference/HP_Feedback_b03e94a5.slx",
+    "original_sha256": "a4ab11927bb199f5715073798249913127e3df0b6868a9ceb6b8dc10a0ff1fb3",
+    "public_sha256": "477f07d9451f1ca7cbb04d0313f54e9e50c8e371f5c3e30a5c3d8258b294269d",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P3/3.2c/reference/HP_Integration_af8b211d.slx",
+    "original_sha256": "2bbfd0e16e9eb658423eccc98b2a354278a5ba2dfd22f164a6d4375257f62413",
+    "public_sha256": "ef65e35216e45af22434511889d7f61eee4d1809d6e2c4ebc3f19fe73a6aac36",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P3/3.2c/evidence/console.txt",
+    "original_sha256": "0a2e8126b74911ffd9cacede9cde6d0c2a3a223c6fce908fda8a5cee0a952464",
+    "public_sha256": "50d4648fee23dfe19f689c298de7ac6b62ed3887663284db29a9bdc78d39bd06",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P3/3.2d/reference/HP_Coordination_dcb4c77d.slx",
+    "original_sha256": "3a3ce4480466bac1bcb58bd4cd640491d55dc39e48a07913c4e3fd1ce79b4dee",
+    "public_sha256": "1ec16c0fb314b5f66b5eb44e41fb93c6f03c93d9c2d2f86dea86c5405e430de2",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  },
+  {
+    "path": "P3/3.2d/evidence/console.txt",
+    "original_sha256": "4d3e613047dc9cfcef258dc98030ca896efbbf8cd72525dab61ff7291ca7fd70",
+    "public_sha256": "c82f52ef8a88efa8b49d8f546938f3bd91f41c53b1659fe2102dac6082ca22c0",
+    "modification": "Host path or license metadata redacted"
+  },
+  {
+    "path": "P3/3.3/reference/HP_Envelope_280c22f3.slx",
+    "original_sha256": "0a68c14d3a44ed0027ab3cb335fd794ef975f69d1864d089d61f75e2bd40f24e",
+    "public_sha256": "fd955cbc7c1a3e351358a84de012f837bef57f40588191f09a8dcc5596301ff8",
+    "modification": "Recompressed SLX; creator metadata anonymized; all other entries byte-identical"
+  }
+]

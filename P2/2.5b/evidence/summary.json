@@ -1,0 +1,7 @@
+{
+  "attempted": 13,
+  "physical_roots": 6,
+  "converged": 6,
+  "nominal_pass": true,
+  "scope": "steady synthetic subcooling closure, not refrigerant-charge or dynamic model"
+}

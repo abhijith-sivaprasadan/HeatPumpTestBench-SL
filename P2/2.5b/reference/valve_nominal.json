@@ -1,0 +1,10 @@
+{
+  "pin_Pa": 1016593.02212064,
+  "pout_Pa": 314619.4375471715,
+  "T_in_K": 310.15000000000003,
+  "m_nom_kg_s": 0.04252390106650689,
+  "effective_area_HEM_m2": 3.108135564875656e-06,
+  "effective_area_Bernoulli_m2": 1.0537640024981804e-06,
+  "HEM_throat_pressure_Pa": 935773.8768620491,
+  "calibration": "one nominal point per model; effective Cd*A, not measured area"
+}

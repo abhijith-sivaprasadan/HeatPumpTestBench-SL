@@ -1,0 +1,16 @@
+case_id,status,message,last_warning,warning_id,supervisor_match,command_error_rpm,min_active_SH_K,min_all_SH_K,active_time_below3_s,final_comp_flow_kg_s,final_valve_flow_kg_s,final_Qc_W,final_area_m2,net_mass_delta_kg,net_energy_delta_J,derate_screen
+derate_fixed_fast,FLAGGED,,"",,1,0,1.5585746711518,1.5585746711518,5.23741290968752,0.0407411806908353,0.0407411805847413,7684.92935573151,1.59363458953416e-06,0,-55.3387611342404,0
+derate_mapped_fast,PASS,,"",,1,0,4.83724179405817,4.83724179405817,0,0.0407411806696244,0.0407411806678297,7684.92929224946,1.59363459630913e-06,0,-55.2456140388268,1
+derate_fixed_slow,FLAGGED,,"",,1,0,2.73530162947549,2.73530162947549,2.37605804219675,0.0407411821079954,0.0407411813933387,7684.92966712394,1.59363458859298e-06,0,-55.4540034863011,0
+derate_mapped_slow,PASS,,"",,1,0,4.9890959249102,4.9890959249102,0,0.0407411807385268,0.0407411806890962,7684.92931855474,1.59363459498066e-06,0,-55.9749315134441,1
+derate_mapped_slow_tight,PASS,,"",,1,0,4.9890959249102,4.9890959249102,0,0.0407411807792804,0.0407411807216155,7684.92932179195,1.59363459561353e-06,0,-54.6927242444877,1
+zero_fixed_fast,OBSERVED,,"At time 181.418558, one or more assertions are triggered. Fluid at port A must be fully vapor. The assertion comes from:
+Block path: <a href=""matlab:open_and_hilite_hyperlink ('HP_Coordination_dcb4c77d/Compressor','error')"">HP_Coordination_dcb4c77d/Compressor</a>
+Assert location: 
+    o (location information is protected)
+",physmod:common:simtypes:assert:Assertion,1,0,-0.0216355170024372,-0.0220172795637268,8.74311071120445,0,-3.5133585876209e-06,-1.98327952155523,1.54620623592846e-06,2.24718333236277e-50,-7552.65644011767,0
+zero_mapped_slow,OBSERVED,,"At time 199.533149, one or more assertions are triggered. Fluid at port A must be fully vapor. The assertion comes from:
+Block path: <a href=""matlab:open_and_hilite_hyperlink ('HP_Coordination_dcb4c77d/Compressor','error')"">HP_Coordination_dcb4c77d/Compressor</a>
+Assert location: 
+    o (location information is protected)
+",physmod:common:simtypes:assert:Assertion,1,0,-0.0184743867480961,-0.0184743867480961,5.71393665347696,0,0.000835505456973224,32.0948299303782,8.23253126951705e-08,-8.33987820742643e-51,-2929.55350117781,0

@@ -1,0 +1,9 @@
+baseline,comparison,stage,converged
+case_01,case_13,smoothing,1
+case_09,case_14,smoothing,0
+case_01,case_15,solver,1
+case_09,case_16,solver,1
+case_01,case_17,sink,1
+case_01,case_18,sink,1
+case_01,area trio,area monotonicity,1
+case_04,case_10,pressure monotonicity,1

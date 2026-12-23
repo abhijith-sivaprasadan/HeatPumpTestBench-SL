@@ -1,0 +1,13 @@
+baseline,comparison,stage,converged
+case_01,case_13,archived replay,1
+case_09,case_15,archived replay,1
+case_01,case_14,medium,1
+case_09,case_16,medium,1
+case_01,case_17,fine_solver,1
+case_09,case_18,fine_solver,1
+case_01,case_19,fine_sink,1
+case_01,case_20,fine_sink,1
+case_09,case_21,fine_sink,1
+case_09,case_22,fine_sink,1
+case_01,area trio,area monotonicity,1
+case_04,case_10,pressure monotonicity,1

@@ -1,0 +1,30 @@
+case_01 fine_standard PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_02 fine_standard PASS flow=0.021209 kg/s residual=0.00000 W all fixed checks passed
+case_03 fine_standard PASS flow=0.063633 kg/s residual=0.00000 W all fixed checks passed
+case_04 fine_standard PASS flow=0.045609 kg/s residual=0.00000 W all fixed checks passed
+case_05 fine_standard PASS flow=0.037880 kg/s residual=0.00000 W all fixed checks passed
+case_06 fine_standard PASS flow=0.032311 kg/s residual=0.00000 W all fixed checks passed
+case_07 fine_standard PASS flow=0.025543 kg/s residual=0.00000 W all fixed checks passed
+case_08 fine_standard PASS flow=0.016140 kg/s residual=0.00000 W all fixed checks passed
+case_09 fine_standard PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+case_10 fine_standard PASS flow=0.000000 kg/s residual=0.00000 W all fixed checks passed
+case_11 fine_standard PASS flow=0.042338 kg/s residual=0.00000 W all fixed checks passed
+case_12 fine_standard PASS flow=0.042739 kg/s residual=0.00000 W all fixed checks passed
+case_13 replay PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_14 medium PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_15 replay PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+case_16 medium PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+case_17 fine_solver PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_18 fine_solver PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+case_19 fine_sink PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_20 fine_sink PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_21 fine_sink PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+case_22 fine_sink PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+         matlab: '24.2.0.3212159 (R2024b) Update 9'
+       expected: 22
+      attempted: 22
+         passed: 22
+    checks_pass: 1
+      qualified: 1
+           note: 'Forward pressure-driven native Bernoulli restriction numerical qualification only; no manufacturer data, no dynamic valve actuator or TXV claim.'
+

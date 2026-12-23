@@ -1,0 +1,5 @@
+name,water_scale,b_TL,check,within_tolerance
+condenser,1.25,0.1,solver refinement,1
+condenser,1.25,0.4,solver refinement,1
+evaporator,1.25,0.1,solver refinement,1
+evaporator,1.25,0.4,solver refinement,1

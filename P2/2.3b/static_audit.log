@@ -1,0 +1,2 @@
+PASS: 13 unique installed blocks, all declared parameter keys present, HX domain-port contract, 10 reference cases / 28 planned runs.
+LIMITATION: port label identities inferred from icon order; no MATLAB build/runtime performed here.

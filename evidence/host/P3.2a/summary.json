@@ -1,0 +1,13 @@
+{
+  "build_ok": true,
+  "expected_cases": 53,
+  "attempted": 53,
+  "passed": 53,
+  "legacy_build_ok": true,
+  "classifier_matrix_pass": 1250,
+  "classifier_matrix_expected": 1250,
+  "functional_gate": true,
+  "coverage_exported": true,
+  "plant_connected": false,
+  "scope": "Refactored standalone MIL and legacy equivalence; no physical shutdown qualification"
+}

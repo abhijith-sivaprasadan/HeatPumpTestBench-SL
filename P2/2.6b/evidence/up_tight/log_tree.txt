@@ -1,0 +1,427 @@
+     HP_Transient_65804c31
+     +-CWFlowSource
+     | +-A
+     | | +-T
+     | | +-p
+     | +-B
+     | | +-T
+     | | +-p
+     | +-Phi_A
+     | +-Phi_B
+     | +-mdot_A
+     | +-mdot_B
+     | +-power
+     | +-q_A
+     | +-q_B
+     | +-rho_A
+     | +-rho_B
+     +-CWInFlow
+     | +-A
+     | | +-T
+     | | +-p
+     | +-B
+     | | +-T
+     | | +-p
+     | +-M
+     | +-PHI
+     +-CWInlet
+     | +-A
+     | | +-T
+     | | +-p
+     | +-Phi_A
+     | +-T_I
+     | +-h_I
+     | +-mdot_A
+     | +-p_I
+     | +-rho_I
+     | +-u_I
+     +-CWOutFlow
+     | +-A
+     | | +-T
+     | | +-p
+     | +-B
+     | | +-T
+     | | +-p
+     | +-M
+     | +-PHI
+     +-CWSink
+     | +-A
+     | | +-T
+     | | +-p
+     | +-Phi_A
+     | +-T_I
+     | +-h_I
+     | +-mdot_A
+     | +-p_I
+     | +-rho_I
+     | +-u_I
+     +-CW_in_T
+     | +-A
+     | | +-T
+     | | +-p
+     | +-T
+     +-CW_out_T
+     | +-A
+     | | +-T
+     | | +-p
+     | +-T
+     +-CWater
+     | +-A
+     |   +-T
+     |   +-p
+     +-Compressor
+     | +-A
+     | | +-p
+     | | +-u
+     | +-B
+     | | +-p
+     | | +-u
+     | +-C
+     | | +-w
+     | +-Phi_A
+     | +-Phi_B
+     | +-R
+     | | +-w
+     | +-fluid_power
+     | +-inlet_velocity
+     | +-isentropic_efficiency
+     | +-mdot_A
+     | +-mdot_B
+     | +-mechanical_power
+     | +-omega
+     | +-outlet_velocity
+     | +-torque
+     | +-volumetric_efficiency
+     +-Condenser
+     | +-A1
+     | | +-p
+     | | +-u
+     | +-A2
+     | | +-T
+     | | +-p
+     | +-B1
+     | | +-p
+     | | +-u
+     | +-B2
+     | | +-T
+     | | +-p
+     | +-Q1
+     | +-Q2
+     | +-thermal_liquid_2
+     | | +-A
+     | | | +-T
+     | | | +-p
+     | | +-B
+     | | | +-T
+     | | | +-p
+     | | +-Phi_A
+     | | +-Phi_B
+     | | +-Q
+     | | +-T_A
+     | | +-T_B
+     | | +-h_A
+     | | +-h_B
+     | | +-mass
+     | | +-mdot_A
+     | | +-mdot_B
+     | | +-p
+     | | +-rho_A
+     | | +-rho_B
+     | | +-u_A
+     | | +-u_B
+     | +-two_phase_fluid_1
+     |   +-A
+     |   | +-p
+     |   | +-u
+     |   +-B
+     |   | +-p
+     |   | +-u
+     |   +-Phi_A
+     |   +-Phi_B
+     |   +-Q
+     |   +-T_A
+     |   +-T_B
+     |   +-T_sat_liq
+     |   +-T_sat_vap
+     |   +-h_A
+     |   +-h_B
+     |   +-h_sat_liq
+     |   +-h_sat_vap
+     |   +-mass
+     |   +-mdot_A
+     |   +-mdot_B
+     |   +-p
+     |   +-u_A
+     |   +-u_B
+     |   +-x_A
+     |   +-x_B
+     +-EWFlowSource
+     | +-A
+     | | +-T
+     | | +-p
+     | +-B
+     | | +-T
+     | | +-p
+     | +-Phi_A
+     | +-Phi_B
+     | +-mdot_A
+     | +-mdot_B
+     | +-power
+     | +-q_A
+     | +-q_B
+     | +-rho_A
+     | +-rho_B
+     +-EWInFlow
+     | +-A
+     | | +-T
+     | | +-p
+     | +-B
+     | | +-T
+     | | +-p
+     | +-M
+     | +-PHI
+     +-EWInlet
+     | +-A
+     | | +-T
+     | | +-p
+     | +-Phi_A
+     | +-T_I
+     | +-h_I
+     | +-mdot_A
+     | +-p_I
+     | +-rho_I
+     | +-u_I
+     +-EWOutFlow
+     | +-A
+     | | +-T
+     | | +-p
+     | +-B
+     | | +-T
+     | | +-p
+     | +-M
+     | +-PHI
+     +-EWSink
+     | +-A
+     | | +-T
+     | | +-p
+     | +-Phi_A
+     | +-T_I
+     | +-h_I
+     | +-mdot_A
+     | +-p_I
+     | +-rho_I
+     | +-u_I
+     +-EW_in_T
+     | +-A
+     | | +-T
+     | | +-p
+     | +-T
+     +-EW_out_T
+     | +-A
+     | | +-T
+     | | +-p
+     | +-T
+     +-EWater
+     | +-A
+     |   +-T
+     |   +-p
+     +-Evaporator
+     | +-A1
+     | | +-p
+     | | +-u
+     | +-A2
+     | | +-T
+     | | +-p
+     | +-B1
+     | | +-p
+     | | +-u
+     | +-B2
+     | | +-T
+     | | +-p
+     | +-Q1
+     | +-Q2
+     | +-thermal_liquid_2
+     | | +-A
+     | | | +-T
+     | | | +-p
+     | | +-B
+     | | | +-T
+     | | | +-p
+     | | +-Phi_A
+     | | +-Phi_B
+     | | +-Q
+     | | +-T_A
+     | | +-T_B
+     | | +-h_A
+     | | +-h_B
+     | | +-mass
+     | | +-mdot_A
+     | | +-mdot_B
+     | | +-p
+     | | +-rho_A
+     | | +-rho_B
+     | | +-u_A
+     | | +-u_B
+     | +-two_phase_fluid_1
+     |   +-A
+     |   | +-p
+     |   | +-u
+     |   +-B
+     |   | +-p
+     |   | +-u
+     |   +-Phi_A
+     |   +-Phi_B
+     |   +-Q
+     |   +-T_A
+     |   +-T_B
+     |   +-T_sat_liq
+     |   +-T_sat_vap
+     |   +-h_A
+     |   +-h_B
+     |   +-h_sat_liq
+     |   +-h_sat_vap
+     |   +-mass
+     |   +-mdot_A
+     |   +-mdot_B
+     |   +-p
+     |   +-u_A
+     |   +-u_B
+     |   +-x_A
+     |   +-x_B
+     +-Ground
+     | +-W
+     |   +-w
+     +-Motion
+     | +-C
+     | | +-w
+     | +-R
+     | | +-w
+     | +-W
+     +-R134a
+     | +-A
+     |   +-p
+     |   +-u
+     +-REnthalpy1
+     | +-A
+     | | +-p
+     | | +-u
+     | +-H
+     +-REnthalpy2
+     | +-A
+     | | +-p
+     | | +-u
+     | +-H
+     +-REnthalpy3
+     | +-A
+     | | +-p
+     | | +-u
+     | +-H
+     +-REnthalpy4
+     | +-A
+     | | +-p
+     | | +-u
+     | +-H
+     +-RFlow1
+     | +-A
+     | | +-p
+     | | +-u
+     | +-B
+     | | +-p
+     | | +-u
+     | +-M
+     | +-PHI
+     +-RFlow2
+     | +-A
+     | | +-p
+     | | +-u
+     | +-B
+     | | +-p
+     | | +-u
+     | +-M
+     | +-PHI
+     +-RFlow3
+     | +-A
+     | | +-p
+     | | +-u
+     | +-B
+     | | +-p
+     | | +-u
+     | +-M
+     | +-PHI
+     +-RFlow4
+     | +-A
+     | | +-p
+     | | +-u
+     | +-B
+     | | +-p
+     | | +-u
+     | +-M
+     | +-PHI
+     +-RPressure1
+     | +-A
+     | | +-p
+     | | +-u
+     | +-Pa
+     +-RPressure2
+     | +-A
+     | | +-p
+     | | +-u
+     | +-Pa
+     +-RPressure3
+     | +-A
+     | | +-p
+     | | +-u
+     | +-Pa
+     +-RPressure4
+     | +-A
+     | | +-p
+     | | +-u
+     | +-Pa
+     +-RTemperature1
+     | +-A
+     | | +-p
+     | | +-u
+     | +-T
+     +-RTemperature2
+     | +-A
+     | | +-p
+     | | +-u
+     | +-T
+     +-RTemperature3
+     | +-A
+     | | +-p
+     | | +-u
+     | +-T
+     +-RTemperature4
+     | +-A
+     | | +-p
+     | | +-u
+     | +-T
+     +-SpeedSource
+     | +-C
+     | | +-w
+     | +-R
+     | | +-w
+     | +-S
+     | +-t
+     | +-w
+     +-Torque
+     | +-C
+     | | +-w
+     | +-R
+     | | +-w
+     | +-T
+     | +-t
+     +-Valve
+       +-A
+       | +-p
+       | +-u
+       +-B
+       | +-p
+       | +-u
+       +-Phi_A
+       +-Phi_B
+       +-area_in
+       +-mdot_A
+       +-mdot_B
+     

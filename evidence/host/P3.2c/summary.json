@@ -1,0 +1,10 @@
+{
+  "build_ok": true,
+  "attempted": 7,
+  "completed": 7,
+  "slow_mapped_candidate_screen": true,
+  "min_SH_refinement_difference_K": 0,
+  "shutdown_qualification": false,
+  "energy_storage_qualification": false,
+  "scope": "Hot-running derate coordination and exploratory zero-speed closure schedule; warning audit required"
+}

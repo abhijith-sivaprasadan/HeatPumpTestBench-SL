@@ -1,0 +1,13 @@
+# P2.3e — Physically constrained counterflow rating
+Run `run('RUN_P23E.m')` in MATLAB from this extracted folder. Upload the evidence ZIP. No external Python installation required on MATLAB host: R134a tables and independent predictions are included.
+
+## Decision from P2.3d
+20/20 simulations finished, 16 passed, 4 failed nominal duty checks. All terminal approaches positive; all 4 solver refinements passed. Nominal capacity errors: condenser −5.00/−4.55%, evaporator −5.66/−5.17% for exponents 0.1/0.4. Condenser pressure drop also exceeded 100±5 Pa. No native parameter retuning or new qualification. Original native benchmarks retained only at tested passing points; not a continuous envelope. Exported evidence under evidence/.
+
+## Alternative
+A steady fixed-pressure counterflow enthalpy/UA rating. Refrigerant enthalpy advances with signed heat duty, water temperature follows sensible energy balance, and the local driving temperature is represented on piecewise-linear property intervals. Saturated liquid/vapor knots are explicit; T is constant inside the two-phase interval. Integral UA = integral dq / local temperature difference, evaluated analytically on each interval using log1p; a bounded bisection solves for total duty. The local approach is checked at every knot/endpoint, which is sufficient for piecewise-linear temperature differences. A separate 0.5 K minimum approach screening assumption bounds the root; no clipping of outputs to fabricate feasibility. UA inferred from previous nominal benchmarks, held fixed in the cases except predeclared UA variations. No native-model coefficients are fitted.
+
+## Evidence and gate
+34 design/sweep cases, each at 100,400,1600 property points per single-phase region, 102 ratings. Compare with archived P2.3a/c reference values and independent Python exact-segment implementation using identical property tables. Fine vs medium <0.05% duty and <0.02 K outlet temperatures; fine vs archived <0.1% duty, <0.05 K outlet temperatures; Python/MATLAB <0.05 W and <0.005 K; all local approaches >=0.5 K, energy closure <1e-6 W, UA residual <1e-8 relative. Three infeasible inputs must be rejected. Python run completed successfully; MATLAB implementation not yet executed here.
+
+This is a fixed-pressure thermal rating, not a transient heat exchanger, not an installed Simscape component and not validated against measured hardware. No compressor or valve coupling, pressure-drop prediction, refrigerant inventory, wall thermal capacitance, or frost/defrost. A dynamic model requires a separate development and verification phase. Tables generated with CoolProp 7.2.0; Python generator requires CoolProp and numpy. Original CSVs retain provenance; no extension of pressure domain by extrapolation.

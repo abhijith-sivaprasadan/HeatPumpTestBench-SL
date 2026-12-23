@@ -1,0 +1,42 @@
+P2.3d evidence: <USER_HOME>\Downloads\HeatPumpTestBench_SL_P2.3d_Positive_Exponent_Diagnostic\HeatPumpTestBench-P2.3d\results\run_3ced50fd_bef2_4360_a4c6_667e8531c7a6
+24.2.0.3212159 (R2024b) Update 9
+01/20 condenser water x1.000 b_TL=0.1 tight=0
+  FAIL Q=7600.320 W pinch=9.9699 K nominal Qr; nominal Qw; nominal R dp
+02/20 condenser water x1.075 b_TL=0.1 tight=0
+  PASS Q=7701.773 W pinch=9.9702 K native consistency passed
+03/20 condenser water x1.200 b_TL=0.1 tight=0
+  PASS Q=7859.979 W pinch=9.2361 K native consistency passed
+04/20 condenser water x1.250 b_TL=0.1 tight=0
+  PASS Q=7928.822 W pinch=8.1448 K native consistency passed
+05/20 condenser water x1.250 b_TL=0.1 tight=1
+  PASS Q=7928.822 W pinch=8.1448 K native consistency passed
+06/20 condenser water x1.000 b_TL=0.4 tight=0
+  FAIL Q=7635.619 W pinch=9.9700 K nominal Qr; nominal Qw; nominal R dp
+07/20 condenser water x1.075 b_TL=0.4 tight=0
+  PASS Q=7738.001 W pinch=9.9703 K native consistency passed
+08/20 condenser water x1.200 b_TL=0.4 tight=0
+  PASS Q=7912.811 W pinch=8.3986 K native consistency passed
+09/20 condenser water x1.250 b_TL=0.4 tight=0
+  PASS Q=7977.784 W pinch=7.3686 K native consistency passed
+10/20 condenser water x1.250 b_TL=0.4 tight=1
+  PASS Q=7977.784 W pinch=7.3686 K native consistency passed
+11/20 evaporator water x1.000 b_TL=0.1 tight=0
+  FAIL Q=6111.545 W pinch=5.3112 K nominal Qr; nominal Qw
+12/20 evaporator water x1.075 b_TL=0.1 tight=0
+  PASS Q=6280.182 W pinch=5.5180 K native consistency passed
+13/20 evaporator water x1.200 b_TL=0.1 tight=0
+  PASS Q=6479.850 W pinch=4.9683 K native consistency passed
+14/20 evaporator water x1.250 b_TL=0.1 tight=0
+  PASS Q=6538.758 W pinch=3.4309 K native consistency passed
+15/20 evaporator water x1.250 b_TL=0.1 tight=1
+  PASS Q=6538.758 W pinch=3.4309 K native consistency passed
+16/20 evaporator water x1.000 b_TL=0.4 tight=0
+  FAIL Q=6142.714 W pinch=5.2873 K nominal Qr; nominal Qw
+17/20 evaporator water x1.075 b_TL=0.4 tight=0
+  PASS Q=6311.381 W pinch=5.4957 K native consistency passed
+18/20 evaporator water x1.200 b_TL=0.4 tight=0
+  PASS Q=6505.198 W pinch=4.3068 K native consistency passed
+19/20 evaporator water x1.250 b_TL=0.4 tight=0
+  PASS Q=6562.922 W pinch=2.7979 K native consistency passed
+20/20 evaporator water x1.250 b_TL=0.4 tight=1
+  PASS Q=6562.922 W pinch=2.7979 K native consistency passed

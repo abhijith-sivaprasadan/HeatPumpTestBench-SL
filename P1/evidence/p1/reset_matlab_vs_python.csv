@@ -1,0 +1,17 @@
+channel,absolute_tolerance,max_absolute_error,pass
+time_s,0,0,1
+tank_C,1e-08,0,1
+room_C,1e-08,0,1
+measured_C,1e-08,0,1
+mode,0,0,1
+fault,0,0,1
+compressor,0,0,1
+pump,0,0,1
+flow_kg_s,1e-10,0,1
+heat_W,1e-06,0,1
+elec_W,1e-06,0,1
+emitter_W,1e-06,0,1
+tank_loss_W,1e-06,0,1
+building_loss_W,1e-06,0,1
+balance_W,1e-05,0,1
+off_s,0,0,1

@@ -1,0 +1,34 @@
+{
+  "component": {
+    "displacement_m3_rev": 6.638066485680604e-05,
+    "clearance_ratio": 0.07687513118658931,
+    "eta_is": 0.7,
+    "eta_motor": 0.9
+  },
+  "nominal": {
+    "p_in_Pa": 314619.4375471715,
+    "p_out_Pa": 1016593.02212064,
+    "superheat_K": 5.0,
+    "speed_rpm": 3000.0,
+    "T_in_K": 280.14999999999986,
+    "h_in_Jkg": 404276.89546423906,
+    "s_in_JkgK": 1742.247320668686,
+    "rho_in_kgm3": 15.073099677350822,
+    "h_out_is_Jkg": 429333.13778616633,
+    "h_out_Jkg": 440071.5273527066,
+    "T_out_K": 332.05346018974393,
+    "s_out_JkgK": 1775.086403068023,
+    "rho_out_kgm3": 44.48397568762869,
+    "pressure_ratio": 3.2311831400061553,
+    "eta_vol": 0.8500000000000001,
+    "mdot_kg_s": 0.04252390106650689,
+    "shaft_W": 1522.127385137226,
+    "torque_Nm": 4.845081947202613,
+    "electric_W": 1691.2526501524733,
+    "motor_loss_W": 169.12526501524735,
+    "energy_residual_W": 0.0,
+    "entropy_production_W_K": 1.3964458910642756,
+    "discharge_warning": false
+  },
+  "scope": "nominal dimensional sizing from prescribed P2.1 capacity, not measured fit"
+}

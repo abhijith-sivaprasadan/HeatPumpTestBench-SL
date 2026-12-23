@@ -1,0 +1,62 @@
+P3.2b <USER_HOME>\Downloads\HeatPumpTestBench_SL_P3.2b_Native_Supervisor_Integration\HeatPumpTestBench-P3.2b\results\run_af8b211d_957d_4505_afe1_6a82072fa9b3
+24.2.0.3212159 (R2024b) Update 9
+shadow_nominal
+        <strong>case_id</strong>         <strong>status</strong>    <strong>message</strong>    <strong>supervisor_match</strong>    <strong>actuator_match</strong>    <strong>physical_complete</strong>    <strong>min_SH_K</strong>    <strong>min_speed_rpm</strong>    <strong>final_speed_rpm</strong>    <strong>max_p2_Pa</strong>     <strong>final_Qc_W</strong>    <strong>final_shaft_W</strong>
+    <strong>________________</strong>    <strong>______</strong>    <strong>_______</strong>    <strong>________________</strong>    <strong>______________</strong>    <strong>_________________</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>_______________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>_____________</strong>
+
+    "shadow_nominal"    "PASS"      ""            true               true                true            4.9891         3000              3000          1.0166e+06      7994.3         1520.4    
+
+shadow_speed_up
+         <strong>case_id</strong>         <strong>status</strong>    <strong>message</strong>    <strong>supervisor_match</strong>    <strong>actuator_match</strong>    <strong>physical_complete</strong>    <strong>min_SH_K</strong>    <strong>min_speed_rpm</strong>    <strong>final_speed_rpm</strong>    <strong>max_p2_Pa</strong>     <strong>final_Qc_W</strong>    <strong>final_shaft_W</strong>
+    <strong>_________________</strong>    <strong>______</strong>    <strong>_______</strong>    <strong>________________</strong>    <strong>______________</strong>    <strong>_________________</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>_______________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>_____________</strong>
+
+    "shadow_speed_up"    "PASS"      ""            true               true                true            4.8019         3000              3000          1.0229e+06      7994.9         1520.5    
+
+shadow_no_demand
+         <strong>case_id</strong>          <strong>status</strong>    <strong>message</strong>    <strong>supervisor_match</strong>    <strong>actuator_match</strong>    <strong>physical_complete</strong>    <strong>min_SH_K</strong>    <strong>min_speed_rpm</strong>    <strong>final_speed_rpm</strong>    <strong>max_p2_Pa</strong>     <strong>final_Qc_W</strong>    <strong>final_shaft_W</strong>
+    <strong>__________________</strong>    <strong>______</strong>    <strong>_______</strong>    <strong>________________</strong>    <strong>______________</strong>    <strong>_________________</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>_______________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>_____________</strong>
+
+    "shadow_no_demand"    "PASS"      ""            true               true                true            4.9891         3000              3000          1.0166e+06      7994.3         1520.4    
+
+shadow_invalid
+        <strong>case_id</strong>         <strong>status</strong>    <strong>message</strong>    <strong>supervisor_match</strong>    <strong>actuator_match</strong>    <strong>physical_complete</strong>    <strong>min_SH_K</strong>    <strong>min_speed_rpm</strong>    <strong>final_speed_rpm</strong>    <strong>max_p2_Pa</strong>     <strong>final_Qc_W</strong>    <strong>final_shaft_W</strong>
+    <strong>________________</strong>    <strong>______</strong>    <strong>_______</strong>    <strong>________________</strong>    <strong>______________</strong>    <strong>_________________</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>_______________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>_____________</strong>
+
+    "shadow_invalid"    "PASS"      ""            true               true                true            4.9891         3000              3000          1.0166e+06      7994.3         1520.4    
+
+shadow_flow
+       <strong>case_id</strong>       <strong>status</strong>    <strong>message</strong>    <strong>supervisor_match</strong>    <strong>actuator_match</strong>    <strong>physical_complete</strong>    <strong>min_SH_K</strong>    <strong>min_speed_rpm</strong>    <strong>final_speed_rpm</strong>    <strong>max_p2_Pa</strong>     <strong>final_Qc_W</strong>    <strong>final_shaft_W</strong>
+    <strong>_____________</strong>    <strong>______</strong>    <strong>_______</strong>    <strong>________________</strong>    <strong>______________</strong>    <strong>_________________</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>_______________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>_____________</strong>
+
+    "shadow_flow"    "PASS"      ""            true               true                true            4.9891         3000              3000          1.0166e+06      7994.3         1520.4    
+
+derate_probe
+       <strong>case_id</strong>        <strong>status</strong>    <strong>message</strong>    <strong>supervisor_match</strong>    <strong>actuator_match</strong>    <strong>physical_complete</strong>    <strong>min_SH_K</strong>    <strong>min_speed_rpm</strong>    <strong>final_speed_rpm</strong>    <strong>max_p2_Pa</strong>     <strong>final_Qc_W</strong>    <strong>final_shaft_W</strong>
+    <strong>______________</strong>    <strong>______</strong>    <strong>_______</strong>    <strong>________________</strong>    <strong>______________</strong>    <strong>_________________</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>_______________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>_____________</strong>
+
+    "derate_probe"    "PASS"      ""            true               true                true            1.5715         2850              2850          1.0166e+06      7685.3          1441     
+
+zero_speed_probe
+[Warning: At time 181.418558, one or more assertions are triggered. Fluid at port A
+must be fully vapor. The assertion comes from:
+Block path: <a href="matlab:open_and_hilite_hyperlink ('HP_Integration_af8b211d/Compressor','error')">HP_Integration_af8b211d/Compressor</a>
+Assert location:
+    o (location information is protected)
+] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_p32b', '<USER_HOME>\Downloads\HeatPumpTestBench_SL_P3.2b_Native_Supervisor_Integration\HeatPumpTestBench-P3.2b\matlab\run_p32b.m', 40)" style="font-weight:bold">run_p32b</a> (<a href="matlab: opentoline('<USER_HOME>\Downloads\HeatPumpTestBench_SL_P3.2b_Native_Supervisor_Integration\HeatPumpTestBench-P3.2b\matlab\run_p32b.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('RUN_P32B', '<USER_HOME>\Downloads\HeatPumpTestBench_SL_P3.2b_Native_Supervisor_Integration\HeatPumpTestBench-P3.2b\RUN_P32B.m', 3)" style="font-weight:bold">RUN_P32B</a> (<a href="matlab: opentoline('<USER_HOME>\Downloads\HeatPumpTestBench_SL_P3.2b_Native_Supervisor_Integration\HeatPumpTestBench-P3.2b\RUN_P32B.m',3,0)">line 3</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\lang\run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\lang\run.m',112,0)">line 112</a>)] 
+         <strong>case_id</strong>            <strong>status</strong>                                       <strong>message</strong>                                      <strong>supervisor_match</strong>    <strong>actuator_match</strong>    <strong>physical_complete</strong>    <strong>min_SH_K</strong>     <strong>min_speed_rpm</strong>    <strong>final_speed_rpm</strong>    <strong>max_p2_Pa</strong>     <strong>final_Qc_W</strong>    <strong>final_shaft_W</strong>
+    <strong>__________________</strong>    <strong>__________</strong>    <strong>__________________________________________________________________________</strong>    <strong>________________</strong>    <strong>______________</strong>    <strong>_________________</strong>    <strong>_________</strong>    <strong>_____________</strong>    <strong>_______________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>_____________</strong>
+
+    "zero_speed_probe"    "OBSERVED"    "Zero-speed feasibility only; inspect warnings and phase/energy/inventory"         true               true                true           -0.022014          0                 0           1.0166e+06     -111.66            0      
+
+                         build_ok: 1
+                        attempted: 7
+         shadow_and_derate_passes: 6
+                   interface_gate: 1
+         zero_speed_qualification: 0
+            startup_qualification: 0
+    physical_safety_qualification: 0
+                            scope: 'Hot-running shadow and derate/zero-speed feasibility; commissioning bypass until first permit; no physical shutdown assurance'
+

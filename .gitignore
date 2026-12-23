@@ -1,0 +1,7 @@
+**/results/run_*/
+**/slprj/
+**/*.slxc
+**/*.autosave
+**/*.asv
+**/__pycache__/
+**/.pytest_cache/

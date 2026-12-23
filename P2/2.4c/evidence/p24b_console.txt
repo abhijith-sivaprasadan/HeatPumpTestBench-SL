@@ -1,0 +1,26 @@
+case_01 standard PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_02 standard PASS flow=0.021209 kg/s residual=0.00000 W all fixed checks passed
+case_03 standard PASS flow=0.063633 kg/s residual=0.00000 W all fixed checks passed
+case_04 standard PASS flow=0.045609 kg/s residual=0.00000 W all fixed checks passed
+case_05 standard PASS flow=0.037880 kg/s residual=0.00000 W all fixed checks passed
+case_06 standard PASS flow=0.032311 kg/s residual=0.00000 W all fixed checks passed
+case_07 standard PASS flow=0.025543 kg/s residual=0.00000 W all fixed checks passed
+case_08 standard PASS flow=0.016140 kg/s residual=0.00000 W all fixed checks passed
+case_09 standard PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+case_10 standard PASS flow=0.000000 kg/s residual=0.00000 W all fixed checks passed
+case_11 standard PASS flow=0.042338 kg/s residual=0.00000 W all fixed checks passed
+case_12 standard PASS flow=0.042739 kg/s residual=0.00000 W all fixed checks passed
+case_13 smoothing PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_14 smoothing PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+case_15 solver PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_16 solver PASS flow=0.007148 kg/s residual=0.00000 W all fixed checks passed
+case_17 sink PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+case_18 sink PASS flow=0.042420 kg/s residual=0.00000 W all fixed checks passed
+         matlab: '24.2.0.3212159 (R2024b) Update 9'
+       expected: 18
+      attempted: 18
+         passed: 18
+    checks_pass: 0
+      qualified: 0
+           note: 'Forward pressure-driven native Bernoulli restriction numerical qualification only; no manufacturer data, no dynamic valve actuator or TXV claim.'
+

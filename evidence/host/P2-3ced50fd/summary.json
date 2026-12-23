@@ -1,0 +1,10 @@
+{
+  "matlab": "24.2.0.3212159 (R2024b) Update 9",
+  "expected_runs": 20,
+  "attempted": 20,
+  "errors": 0,
+  "native_consistency_passes": 16,
+  "solver_checks_pass": true,
+  "qualified": false,
+  "note": "Diagnostic experiment only; no model-form or operating-envelope qualification implied."
+}

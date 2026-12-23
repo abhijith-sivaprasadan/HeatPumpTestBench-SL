@@ -1,0 +1,117 @@
+{
+  "property_backend": "CoolProp HEOS",
+  "version": "7.2.0",
+  "sweep_cases": 180,
+  "solved": 180,
+  "rejected": 0,
+  "max_abs_energy_residual_W": 9.094947017729282e-13,
+  "clapeyron_checks": [
+    {
+      "fluid": "R134a",
+      "T_C": -15,
+      "dp_dT_Pa_K": 6766.725682040851,
+      "clapeyron_Pa_K": 6766.725601608758,
+      "relative_error": 1.1886412748250316e-08
+    },
+    {
+      "fluid": "R134a",
+      "T_C": 0,
+      "dp_dT_Pa_K": 10608.756817525136,
+      "clapeyron_Pa_K": 10608.756726062496,
+      "relative_error": 8.621428711353746e-09
+    },
+    {
+      "fluid": "R134a",
+      "T_C": 20,
+      "dp_dT_Pa_K": 17674.469616357237,
+      "clapeyron_Pa_K": 17674.46951143134,
+      "relative_error": 5.936579715067634e-09
+    },
+    {
+      "fluid": "R134a",
+      "T_C": 40,
+      "dp_dT_Pa_K": 27263.988924014848,
+      "clapeyron_Pa_K": 27263.988802744047,
+      "relative_error": 4.448021236031225e-09
+    },
+    {
+      "fluid": "R134a",
+      "T_C": 55,
+      "dp_dT_Pa_K": 36352.32191500254,
+      "clapeyron_Pa_K": 36352.32177295282,
+      "relative_error": 3.907583177820529e-09
+    },
+    {
+      "fluid": "R290",
+      "T_C": -15,
+      "dp_dT_Pa_K": 10058.066623477498,
+      "clapeyron_Pa_K": 10058.066551080474,
+      "relative_error": 7.1979066653808695e-09
+    },
+    {
+      "fluid": "R290",
+      "T_C": 0,
+      "dp_dT_Pa_K": 14488.582734423107,
+      "clapeyron_Pa_K": 14488.582656935148,
+      "relative_error": 5.348208371764186e-09
+    },
+    {
+      "fluid": "R290",
+      "T_C": 20,
+      "dp_dT_Pa_K": 22035.10584719479,
+      "clapeyron_Pa_K": 22035.105762685474,
+      "relative_error": 3.835212650046591e-09
+    },
+    {
+      "fluid": "R290",
+      "T_C": 40,
+      "dp_dT_Pa_K": 31619.002066215035,
+      "clapeyron_Pa_K": 31619.001969996018,
+      "relative_error": 3.0430757139979003e-09
+    },
+    {
+      "fluid": "R290",
+      "T_C": 55,
+      "dp_dT_Pa_K": 40315.99213647423,
+      "clapeyron_Pa_K": 40315.99202112868,
+      "relative_error": 2.861037185203993e-09
+    },
+    {
+      "fluid": "R32",
+      "T_C": -15,
+      "dp_dT_Pa_K": 17650.39451396151,
+      "clapeyron_Pa_K": 17650.394363626452,
+      "relative_error": 8.517376699899716e-09
+    },
+    {
+      "fluid": "R32",
+      "T_C": 0,
+      "dp_dT_Pa_K": 26045.02281238092,
+      "clapeyron_Pa_K": 26045.022643850396,
+      "relative_error": 6.4707382834845315e-09
+    },
+    {
+      "fluid": "R32",
+      "T_C": 20,
+      "dp_dT_Pa_K": 40831.14204960875,
+      "clapeyron_Pa_K": 40831.141850999,
+      "relative_error": 4.864173266257633e-09
+    },
+    {
+      "fluid": "R32",
+      "T_C": 40,
+      "dp_dT_Pa_K": 60431.16239523515,
+      "clapeyron_Pa_K": 60431.16214128945,
+      "relative_error": 4.2022309220396105e-09
+    },
+    {
+      "fluid": "R32",
+      "T_C": 55,
+      "dp_dT_Pa_K": 79109.68859368004,
+      "clapeyron_Pa_K": 79109.68823478847,
+      "relative_error": 4.536632358574609e-09
+    }
+  ],
+  "max_clapeyron_relative_error": 1.1886412748250316e-08,
+  "scope": "idealized steady cycle with prescribed heat duty, not compressor map or appliance validation"
+}

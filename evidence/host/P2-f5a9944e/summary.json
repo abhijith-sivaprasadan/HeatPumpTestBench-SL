@@ -1,0 +1,9 @@
+{
+  "matlab": "24.2.0.3212159 (R2024b) Update 9",
+  "expected": 22,
+  "attempted": 22,
+  "passed": 22,
+  "checks_pass": true,
+  "qualified": true,
+  "note": "Forward pressure-driven native Bernoulli restriction numerical qualification only; no manufacturer data, no dynamic valve actuator or TXV claim."
+}

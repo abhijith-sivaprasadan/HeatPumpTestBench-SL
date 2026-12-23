@@ -1,0 +1,199 @@
+{
+  "pairwise_scalar_comparisons": 475728,
+  "cases": [
+    {
+      "case": "normal",
+      "samples": 901,
+      "verdict": "PASS",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "no_demand",
+      "samples": 901,
+      "verdict": "PASS",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "invalid_sensor",
+      "samples": 901,
+      "verdict": "PASS",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "low_flow",
+      "samples": 901,
+      "verdict": "PASS",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "startup_no_flow",
+      "samples": 901,
+      "verdict": "PASS",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "overtemp",
+      "samples": 901,
+      "verdict": "PASS",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "reset",
+      "samples": 901,
+      "verdict": "PASS",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "cycling",
+      "samples": 901,
+      "verdict": "PASS",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "bias",
+      "samples": 901,
+      "verdict": "OBSERVED",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "stuck",
+      "samples": 901,
+      "verdict": "OBSERVED",
+      "host_csv_exact_match": true
+    },
+    {
+      "case": "cold",
+      "samples": 901,
+      "verdict": "OBSERVED",
+      "host_csv_exact_match": true
+    }
+  ],
+  "max_absolute_errors": [
+    {
+      "channel": "time_s",
+      "tolerance": 0.0,
+      "matlab_vs_python": 0.0,
+      "simulink_vs_python": 0.0,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "tank_C",
+      "tolerance": 1e-08,
+      "matlab_vs_python": 4.973799150320701e-14,
+      "simulink_vs_python": 4.973799150320701e-14,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "room_C",
+      "tolerance": 1e-08,
+      "matlab_vs_python": 4.973799150320701e-14,
+      "simulink_vs_python": 4.973799150320701e-14,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "measured_C",
+      "tolerance": 1e-08,
+      "matlab_vs_python": 4.973799150320701e-14,
+      "simulink_vs_python": 4.973799150320701e-14,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "mode",
+      "tolerance": 0.0,
+      "matlab_vs_python": 0.0,
+      "simulink_vs_python": 0.0,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "fault",
+      "tolerance": 0.0,
+      "matlab_vs_python": 0.0,
+      "simulink_vs_python": 0.0,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "compressor",
+      "tolerance": 0.0,
+      "matlab_vs_python": 0.0,
+      "simulink_vs_python": 0.0,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "pump",
+      "tolerance": 0.0,
+      "matlab_vs_python": 0.0,
+      "simulink_vs_python": 0.0,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "flow_kg_s",
+      "tolerance": 1e-10,
+      "matlab_vs_python": 0.0,
+      "simulink_vs_python": 0.0,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "heat_W",
+      "tolerance": 1e-06,
+      "matlab_vs_python": 9.094947017729282e-13,
+      "simulink_vs_python": 9.094947017729282e-13,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "elec_W",
+      "tolerance": 1e-06,
+      "matlab_vs_python": 5.002220859751105e-12,
+      "simulink_vs_python": 5.002220859751105e-12,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "emitter_W",
+      "tolerance": 1e-06,
+      "matlab_vs_python": 5.002220859751105e-12,
+      "simulink_vs_python": 5.002220859751105e-12,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "tank_loss_W",
+      "tolerance": 1e-06,
+      "matlab_vs_python": 5.115907697472721e-13,
+      "simulink_vs_python": 5.115907697472721e-13,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "building_loss_W",
+      "tolerance": 1e-06,
+      "matlab_vs_python": 5.002220859751105e-12,
+      "simulink_vs_python": 5.002220859751105e-12,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "balance_W",
+      "tolerance": 1e-05,
+      "matlab_vs_python": 4.963083675318166e-24,
+      "simulink_vs_python": 4.963083675318166e-24,
+      "simulink_vs_matlab": 0.0
+    },
+    {
+      "channel": "off_s",
+      "tolerance": 0.0,
+      "matlab_vs_python": 0.0,
+      "simulink_vs_python": 0.0,
+      "simulink_vs_matlab": 0.0
+    }
+  ],
+  "model": {
+    "release": "R2024b",
+    "blocks": [
+      "Log",
+      "Parameters",
+      "Scenario",
+      "State",
+      "Step"
+    ],
+    "connections": 5,
+    "solver": "FixedStepDiscrete",
+    "sha256": "2062dabc24722aeee8512bbe6cad8fde7b60ec9b52662c7e2dffbacad523a258",
+    "scope": "SLX XML configuration inspection, not re-execution"
+  }
+}

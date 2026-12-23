@@ -1,0 +1,36 @@
+# HeatPumpTestBench P3.2a | Stateflow supervisory MIL
+MATLAB/Simulink R2024b target. Extract, change MATLAB Current Folder to this folder, run `run('RUN_P32A.m')`. A generated SLX, per-case CSV traces, case and JSON summaries, coverage export (if available), and error diagnostics will be archived under results. Upload the resulting run ZIP. No external Simscape model needed for this isolated stage.
+
+## Scope
+P3.1a demonstrated closed-loop superheat regulation in a native Simscape refrigerant model under synthetic perturbations. Its archived summary and comparisons are included for continuity. P3.2a verifies the discrete supervisory logic by model-in-the-loop (MIL), deliberately disconnected from the physical plant: a compressor permit is only a command, not evidence of physical shutdown. No hardware calibration, Bosch design information, safety certification, startup physics, transient refrigerant storage qualification, or commercial performance claim.
+
+## Frozen synthetic logic
+- One-second sample; 401 samples per case. Initial minimum off time 120 s. Standby to Precheck upon demand and lockout expiry. After 30 s, flow >= 0.30 kg/s permits Heating, otherwise fault. Flow is sampled at expiry, not required continuously through precheck.
+- Heating: active flow < 0.30 kg/s or superheat < 3 K trips. Demand loss enters Postrun (20 s pump command), with minimum restart delay 120 s from heating exit.
+- In every nonfault state: invalid/nonfinite sensor signal, then temperature >= 328.15 K, then pressure >= 1.2 MPa, in that priority, latch a fault. These intentionally illustrative thresholds are not hardware specifications.
+- Fault resets require safe measurements, flow and SH thresholds, and a fresh reset rising edge following a low sample; a held reset must not automatically clear. Restart lockout follows accepted reset.
+- Mode codes 0 Standby, 1 Precheck, 2 Heating, 3 FaultLatched, 4 Postrun. Fault codes 0 none, 1 invalid, 2 hot, 3 flow loss, 4 precheck timeout, 5 overpressure, 6 low SH.
+- Stimulus columns and frozen reference traces are in supervisor_cases.m. The sensor_nan case uses raw temperature sentinel -999 K; a Switch injects actual NaN into chart temperature.
+- Functional gate: all 19 cases must exactly match all four logged outputs at every integer second, with no simulation error. Coverage separately attempted via Simulink Coverage; report requires review, no percentage target or coverage claim. Simulink Test Manager qualification is not yet performed. No MATLAB engine is available in the packaging environment; host execution remains mandatory.
+
+## Next
+Review errors, trace mismatches, and uncovered decisions without moving acceptance criteria. Then formalize tests in Simulink Test and integrate supervisory command paths with a validated native shutdown/startup plant and realistic sensor/actuator dynamics. Close transient energy/inventory balance and extend to water-side load disturbances and failure injection. Physical data still required for experimental validation.
+
+## Revision r1: coverage extension
+Supersedes original 19-case count and source configuration. On the user's R2024b host the corrected baseline achieved 19/19, 7619 sample rows, zero mismatches; decision 45/51, condition 180/310, MC/DC 25/155, execution 3/3. The original workspace source incompatibility is fixed with OutputAfterFinalValue=Holding final value and interpolation remains off. The controller and original 19 reference expectations remain unchanged.
+
+Adds 13 cases: six previously absent state/critical fault combinations, three competing fault priority cases, and four independent unsafe reset conditions. Total 32, 12832 rows, 51328 output comparisons. Functional gate 32/32 and coverage report review required. Target 51/51 decision outcomes; no claim that these 13 cases close every condition or MC/DC objective. The complex repeated guards will need explicit examination of feasible/short-circuited objectives and additional scenarios/refactoring if justified. Standalone MIL, not plant validation. Host execution still required.
+
+## Revision r2: sensor integrity and reset coverage
+Supersedes earlier test counts. Baseline r1 achieved 32/32, zero mismatches across 12832 rows, decision 51/51, condition 186/310, MC/DC 31/155. Added 21 scenarios: 15 missing state/nonfinite sensor combinations, four nonfinite reset interlock cases, reset held before trip, reset with no demand. 53 cases, 21253 rows, 85012 reference output comparisons.
+
+Only harness wiring changed to inject actual NaN to all four sensor inputs using finite reserved raw sentinel -999; original chart and frozen 32 expectations unchanged. Existing temperature injection is retained. The CSV stimuli are raw, pre-injection; actual NaN route is part of the generated model. No claim of Inf test coverage. Compare coverage of the Supervisor hierarchy, not model total, because three injection switches changed test bench structural coverage. Report retains model and chart hierarchy.
+
+The next audit must distinguish uncovered feasible conditions from repeated guards prevented by earlier mutually exclusive transitions; low MC/DC cannot be explained away solely by aggregate coverage. Do not waive remaining gaps without analysis. This is diagnostic, not a safety certification or appliance validation.
+
+## Revision r3: refactor and differential qualification
+R2 evidence: 53/53 functional, 21253 rows, zero mismatch. Supervisor decision 49/49; condition 204/310; MC/DC 49/155. Repeated Boolean expressions inhibit meaningful local coverage interpretation. R3 separates a pure MATLAB Function SafetyClassifier (priority code, flow threshold and superheat threshold flags) from Stateflow operating states. Retains explicit critical==0 guards on normal transitions to avoid relying on transition ordering. No change to physical thresholds, expected states, tested initial conditions or timings. Source builder for R2 is retained as build_supervisor_legacy.m, with only function name changed.
+
+Run RUN_P32A.m. Each of 53 existing scenarios executes both original and refactored models; all four outputs must match each other and the original frozen reference at all 401 samples. Separate direct MATLAB unit test evaluates safety_classify over 1250 combinations (valid flag, below/equal/above thresholds, NaN and positive Inf for each of four measured inputs); expected classifier outputs are computed by independent vector masks. This matrix directly exercises the same source function embedded in the MATLAB Function block, not the compiled block; compiled integration is covered by the scenario regression. New coverage report includes classifier and chart with changed structural denominators; review these separately, no comparison of percentage alone. A Python mathematical check of guard partitions across the 1250 input combinations was completed with no mismatch, but cannot establish Stateflow execution equivalence. R3 MATLAB execution not yet performed.
+
+Gate: 1250/1250 matrix and 53/53 differential tests; both builds successful; coverage review. Remaining safety/MC/DC objectives require feasibility assessment and real plant integration separately. This package is not physical validation or safety certification.

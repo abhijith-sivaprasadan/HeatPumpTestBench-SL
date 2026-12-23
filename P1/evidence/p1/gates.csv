@@ -1,0 +1,8 @@
+name,status
+comparator,PASS
+matlab_reference,PASS
+continuum,PASS
+simulink_license,PASS
+model_compile,PASS
+simulink_equivalence,PASS
+overall,PASS

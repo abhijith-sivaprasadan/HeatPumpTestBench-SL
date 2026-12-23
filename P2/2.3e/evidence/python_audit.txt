@@ -1,0 +1,3 @@
+34/34 reference comparisons and fine/medium convergence PASS; 3/3 invalid-input rejection PASS
+max duty difference W 0.018992025969964743
+min local approach K 0.8146956669247629

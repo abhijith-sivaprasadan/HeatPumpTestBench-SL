@@ -1,0 +1,8 @@
+{
+  "matlab": "24.2.0.3212159 (R2024b) Update 9",
+  "expected_runs": 28,
+  "attempted": 28,
+  "expected_cases": 10,
+  "native_consistency_and_convergence": false,
+  "note": "Host review required; off-design constant-UA comparisons diagnostic only, not hardware validation."
+}
