@@ -1,12 +1,13 @@
-function run_p8(root,pilot)
+function run_p8(root,pilot,refinement)
 % Fixed versus commanded boundaries, followed by continuous continuation.
 if nargin<2,pilot=false;end
+if nargin<3,refinement=false;end
 id=strrep(char(java.util.UUID.randomUUID),'-','_');
 folder=fullfile(root,'results',['run_' id]);mkdir(folder);
 diary(fullfile(folder,'console.txt'));cleanup=onCleanup(@()diary('off')); %#ok<NASGU>
 m=['HP_P8Equilibrium_' id(1:8)];src='HP_Appliance_92a7acfc';
 plan=readtable(fullfile(root,'plan.csv'),'TextType','string');assert(height(plan)==11&&numel(unique(plan.case_id))==11);
-if pilot,plan=plan(ismember(plan.case_id,["nominal_fixed","nominal_controlled","nominal_restart","cold_90"]),:);end
+if refinement,plan=readtable(fullfile(root,'plan_refinement.csv'),'TextType','string');assert(height(plan)==3&&all(plan.group=="refinement"));elseif pilot,plan=plan(ismember(plan.case_id,["nominal_fixed","nominal_controlled","nominal_restart","cold_90"]),:);end
 writetable(plan,fullfile(folder,'plan.csv'));R=table();build_ok=false;boundary_build_ok=false;anchor_ok=false;checkpoint_ok=false;
 try
  fprintf('P8 %s\n%s\n',folder,version);
@@ -62,14 +63,17 @@ try
    end
    write_trace(T,fullfile(p,'trace.csv'));assert(all(isfinite(T{:,:}),'all'),'Nonfinite data or outside saturation table');
    M=p8_metrics(T,d,warnings,last_warning);M.initial_inventory_kg=T.cond_mass_kg(1)+T.evap_mass_kg(1);M.inventory_match_ok=abs(M.initial_inventory_kg-prior.initial_inventory_kg)<=.001*prior.initial_inventory_kg;if ~M.inventory_match_ok,M.status="FLAGGED";end
-   if j==1 || d.group=="restart",save(fullfile(p,'raw.mat'),'s','-v7.3');end
+   if refinement || j==1 || d.group=="restart",save(fullfile(p,'raw.mat'),'s','-v7.3');end
    clear s
   catch e
    message=string(e.message);write_text(fullfile(p,'error.txt'),getReport(e,'extended','hyperlinks','off'));M.status="ERROR";
   end
   elapsed_s=toc(clock);row=[d struct2table(M,'AsArray',true) table(warnings,last_warning,warning_id,elapsed_s,message)];
   R=[R;row];writetable(R,fullfile(folder,'cases.csv'));fprintf('CASE_END %s %s %.1f s\n',d.case_id,M.status,elapsed_s);
-  if j==1
+  if refinement
+   % A FLAGGED result is useful; do not promote or stop the other refinements.
+   assert(M.status~="ERROR",'Refinement execution failed; inspect evidence');
+  elseif j==1
    anchor_ok=M.status=="PASS"&&abs(M.mean_Qc_W-prior.mean_Qc_W)<=20&&abs(M.min_SH_K-prior.min_SH_K)<=.2; fixedTrace=T;
    assert(anchor_ok,'Fixed nominal anchor failed; stop before modifying boundary model');
   elseif j==2
@@ -90,7 +94,7 @@ catch e
 end
 if ~isempty(R),try,p8_plots(R,folder);catch e,write_text(fullfile(folder,'plot_error.txt'),getReport(e,'extended','hyperlinks','off'));end,end
 ncase=height(R);pass=0;flag=0;errors=0;if ncase>0,pass=nnz(R.status=="PASS");flag=nnz(R.status=="FLAGGED");errors=nnz(R.status=="ERROR");end
-S=struct('build_ok',build_ok,'boundary_build_ok',boundary_build_ok,'anchor_ok',anchor_ok,'checkpoint_ok',checkpoint_ok,'pilot_only',pilot,'expected',height(plan),'attempted',ncase,'pass',pass,'flagged',flag,'errors',errors,'complete_campaign',~pilot&&ncase==11&&errors==0&&anchor_ok&&checkpoint_ok,'qualification_pending_independent_audit',true,'stored_energy_qualified',false,'scope','Native coupled hot-running quasi-steady continuation, no hardware or exact equilibrium claim');
+S=struct('build_ok',build_ok,'boundary_build_ok',boundary_build_ok,'anchor_ok',anchor_ok,'checkpoint_ok',checkpoint_ok,'pilot_only',pilot,'refinement_only',refinement,'expected',height(plan),'attempted',ncase,'pass',pass,'flagged',flag,'errors',errors,'complete_campaign',~refinement&&~pilot&&ncase==11&&errors==0&&anchor_ok&&checkpoint_ok,'qualification_pending_independent_audit',true,'stored_energy_qualified',false,'scope','Native coupled hot-running quasi-steady continuation, no hardware or exact equilibrium claim');
 write_text(fullfile(folder,'summary.json'),jsonencode(S,'PrettyPrint',true));disp(S);
 diary off;if bdIsLoaded(m),close_system(m,0);end
 zip([folder '.zip'],folder);fprintf('Upload evidence: %s.zip\n',folder);

@@ -409,3 +409,4 @@ P7-full,P7-factorial,lowflow_i1_g96,FLAGGED,evidence/host/P7/full/cases.csv,Fixe
 P7-full,P7-factorial,lowflow_i1_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
 P7-full,P7-tight,cold_i1_g96_tight,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
 P7-full,P7-tight,approach_i1_g104_tight,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P8-pilot01,P8,nominal_fixed,FLAGGED,evidence/host/P8/pilot_01/cases.csv,New local mass residual gate failed; no controlled boundaries or physical qualification

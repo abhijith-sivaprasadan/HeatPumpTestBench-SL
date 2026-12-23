@@ -1,6 +1,6 @@
 # P8 — Coupled quasi-steady state continuation and operating-point replay
 
-**Prepared; host execution pending.** This is a new initialization/continuation experiment, not an already qualified solver, appliance startup or hardware model. P7 remains closed as a diagnostic: the water-only target hypothesis failed every explicit-target primary run, and the -4% valve intervention only recovered the low-flow challenge. P8 eliminates the imposed water-only initialization and temporary multiplier. It uses the native coupled model to settle from the known nominal hot-running state, checks sampled state drift, and imposes boundary disturbances without resetting its refrigerant, water, or control states.
+**Pilot 01 executed and blocked by local mass balance; full campaign pending.** [Audit and recorded failure](../evidence/host/P8/pilot_01/README.md). Run the targeted refinement first; do not run the full campaign. This is a new initialization/continuation experiment, not an already qualified solver, appliance startup or hardware model. P7 remains closed as a diagnostic: the water-only target hypothesis failed every explicit-target primary run, and the -4% valve intervention only recovered the low-flow challenge. P8 eliminates the imposed water-only initialization and temporary multiplier. It uses the native coupled model to settle from the known nominal hot-running state, checks sampled state drift, and imposes boundary disturbances without resetting its refrigerant, water, or control states.
 
 ## Run on MATLAB R2024b Update 9
 
@@ -14,6 +14,10 @@ run('RUN_P8_PILOT.m')
 Pilot runs four cases: fixed reference, constant controlled boundary equivalence, full-state checkpoint and resume, and cold source 90 s ramp. First three are strict blockers: if original anchor, boundary equivalence or checkpoint replay fails, the runner stops rather than quietly changing logic. For the cold case a FLAGGED physical outcome is meaningful and does not invalidate execution. Upload the ZIP printed even if an error occurred. Pilot estimate 8–20 minutes, depending on host and logging. Keep multiple GB free.
 
 After pilot audit, run `run('RUN_P8.m')` for eleven scheduled cases (pilot repeats included). Estimated 20–45 minutes or longer, particularly for tighter repeats; no need to run both campaigns before checking pilot evidence.
+
+## Targeted numerical refinement after pilot 01
+
+`RUN_P8_REFINEMENT.m` runs only the fixed nominal model at three settings: RelTol 1e-8/max step 0.05 s; RelTol 1e-6/max step 0.01 s; RelTol 1e-8/max step 0.01 s. AbsTol remains RelTol/100. Compare with the recorded original baseline (1e-6/0.05 s); all physical and mass criteria remain unchanged. The three settings are diagnostics, not substitutes for the full P8 pilot. Archive raw traces and MATs for each, and report all FLAGGED outcomes. Stop on execution error. Audit via the same Python runner. No controlled boundaries are installed during this study.
 
 ## Frozen design
 

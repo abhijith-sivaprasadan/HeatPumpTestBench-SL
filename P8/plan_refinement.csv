@@ -1,0 +1,4 @@
+case_id,group,rpm,sink_delta_K,source_delta_K,cond_flow_factor,evap_flow_factor,ramp_start_s,ramp_duration_s,RelTol,MaxStep_s,stop_s,parent
+nominal_tol_tight,refinement,2850,0,0,1.0,1.0,240,90,1e-08,0.05,420,nominal_fixed
+nominal_step_tight,refinement,2850,0,0,1.0,1.0,240,90,1e-06,0.01,420,nominal_fixed
+nominal_both_tight,refinement,2850,0,0,1.0,1.0,240,90,1e-08,0.01,420,nominal_fixed

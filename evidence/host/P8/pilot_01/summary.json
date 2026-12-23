@@ -1,0 +1,16 @@
+{
+  "build_ok": true,
+  "boundary_build_ok": false,
+  "anchor_ok": false,
+  "checkpoint_ok": false,
+  "pilot_only": true,
+  "expected": 4,
+  "attempted": 1,
+  "pass": 0,
+  "flagged": 1,
+  "errors": 0,
+  "complete_campaign": false,
+  "qualification_pending_independent_audit": true,
+  "stored_energy_qualified": false,
+  "scope": "Native coupled hot-running quasi-steady continuation, no hardware or exact equilibrium claim"
+}

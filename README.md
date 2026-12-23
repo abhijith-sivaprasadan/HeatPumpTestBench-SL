@@ -42,9 +42,9 @@ Explore the [complete atlas](docs/RESULTS_GALLERY.md) for numerical convergence,
 
 ![P7 audited factorial screens](evidence/host/P7/factorial_audit.png)
 
-## P8 — Coupled quasi-steady continuation (prepared; host pending)
+## P8 — Coupled quasi-steady continuation (pilot blocked)
 
-[Experiment and runner](P8/README.md): 11 locked simulations, including a fixed/controlled nominal equivalence, full operating-point restart sentinel, two rates of boundary ramp for each of the cold/approach/low-flow challenges and two tight repeats. No P8 simulation result claimed yet. P7 screens retained; modeled mass and flux consistency are not independently validated stored energy.
+[Experiment and runner](P8/README.md): 11 locked simulations, including a fixed/controlled nominal equivalence, full operating-point restart sentinel, two rates of boundary ramp for each of the cold/approach/low-flow challenges and two tight repeats. [Pilot 01](evidence/host/P8/pilot_01/README.md): nominal physical screens passed, new local mass residual gate failed; controlled and disturbance cases not attempted. Targeted numerical refinement prepared. P7 screens retained; modeled mass and flux consistency are not independently validated stored energy.
 
 ## Architecture
  

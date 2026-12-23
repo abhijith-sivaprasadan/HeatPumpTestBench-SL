@@ -10,3 +10,5 @@ Release packaging: P1 golden traces can be restored using P1/python/restore_gold
 P6: [native operating-envelope campaign](host/P6/README.md), 42 completed, 24 PASS and 18 FLAGGED; independently audited 927,810 trace rows and seven repeat pairs. Original archive hash and member hashes retained; public case summaries, 12 host figures and three derived figures included.
 
 P7: [diagnostic campaign](host/P7/README.md), 26 completed (3 PASS, 23 FLAGGED), 564,226 independently audited full-campaign rows, four pilot traces reproduced. Full and pilot hashes, case evidence and full host figures retained.
+
+P8: [pilot 01 nominal gate failure](host/P8/pilot_01/README.md), 23,040 rows independently audited; original physical criteria passed, local mass residual failed; no controlled-boundary tests attempted.

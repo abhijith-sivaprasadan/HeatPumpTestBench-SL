@@ -1,0 +1,12 @@
+Error using assert
+Fixed nominal anchor failed; stop before modifying boundary model
+
+Error in run_p8 (line 74)
+   assert(anchor_ok,'Fixed nominal anchor failed; stop before modifying boundary model');
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in RUN_P8_PILOT (line 3)
+run_p8(root,true);
+^^^^^^^^^^^^^^^^^
+Error in run (line 112)
+evalin('caller', strcat(scriptStem, ';'));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

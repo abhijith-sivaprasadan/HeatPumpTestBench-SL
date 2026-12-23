@@ -52,7 +52,14 @@ def compare(A,B,start,stop):
 def audit(folder):
     expected=pd.read_csv(ROOT/'plan.csv',keep_default_na=False);plancheck(expected)
     S=json.loads((folder/'summary.json').read_text())
-    if S['pilot_only']:expected=expected[expected.case_id.isin(PILOT)]
+    if S.get('refinement_only'):
+        expected=pd.read_csv(ROOT/'plan_refinement.csv',keep_default_na=False)
+        assert len(expected)==3 and expected.case_id.is_unique
+        assert set(zip(expected.RelTol,expected.MaxStep_s))=={(1e-8,.05),(1e-6,.01),(1e-8,.01)}
+        assert (expected.group=='refinement').all() and (expected.parent=='nominal_fixed').all()
+        assert (expected[['sink_delta_K','source_delta_K']]==0).all().all() and (expected[['cond_flow_factor','evap_flow_factor']]==1).all().all()
+        assert (expected.rpm==2850).all() and (expected.stop_s==420).all() and (expected.ramp_start_s==240).all()
+    elif S['pilot_only']:expected=expected[expected.case_id.isin(PILOT)]
     plan=pd.read_csv(folder/'plan.csv',keep_default_na=False);pd.testing.assert_frame_equal(plan.reset_index(drop=True),expected.reset_index(drop=True),check_dtype=False)
     ref=ROOT/'reference'
     if not ref.is_dir():ref=ROOT.parent/'P3/3.3/reference'
@@ -85,9 +92,13 @@ def audit(folder):
         assert d.status==('PASS' if phys and all(b[k] for k in EXTRA_GATES) else 'FLAGGED')
         for k,v in (a|b).items():
             if isinstance(v,(bool,np.bool_)):assert boolv(getattr(d,k))==v,(d.case_id,k)
-            else:np.testing.assert_allclose(getattr(d,k),v,rtol=2e-6,atol=2e-5,err_msg=f'{d.case_id}: {k}')
+            else:np.testing.assert_allclose(getattr(d,k),v,rtol=2e-6,atol=1e-10 if k in ['local_mass_residual_kg','inventory_span_kg','seed_mass_span_kg'] else 2e-5,err_msg=f'{d.case_id}: {k}')
         good=(T.SH>=3)&(T.SC>0)&(T.pinchC>0)&(T.pinchE>0)&(T[['m1','m2','m3','m4']]>0).all(axis=1)&(T.p1>0)&(T.p2>T.p1)&(T.p2<1200000)&(T.CTo<328.15)&(T.Cmi>=.30)&(T.Emi>0)
-        results.append(dict(case_id=d.case_id,status=d.status,first_sampled_cross_s=None if good.all() else float(T.t[~good].iloc[0]),end_fault=int(T.sv_fault.iloc[-1]),trace_sha256=hashlib.sha256((p/'trace.csv').read_bytes()).hexdigest()))
+        mass_detail={}
+        for q in ['c_ref','c_water','e_ref','e_water']:
+            m=T[q+'_mass'].to_numpy();t=T.t.to_numpy();r=m-m[0]-cum(t,T[q+'_mdot_A']+T[q+'_mdot_B'])
+            i=int(np.argmax(abs(r)));mass_detail[q]=dict(max_abs_residual_kg=float(abs(r[i])),peak_time_s=float(t[i]),final_signed_residual_kg=float(r[-1]))
+        results.append(dict(local_mass_details=mass_detail,case_id=d.case_id,status=d.status,first_sampled_cross_s=None if good.all() else float(T.t[~good].iloc[0]),end_fault=int(T.sv_fault.iloc[-1]),trace_sha256=hashlib.sha256((p/'trace.csv').read_bytes()).hexdigest()))
     nominal=None;checkpoint=None
     if all(k in tables for k in PILOT[:2]):nominal=compare(tables[PILOT[0]],tables[PILOT[1]],0,420)
     if PILOT[2] in tables:
@@ -106,7 +117,7 @@ def audit(folder):
         pair['repeatable']=pair['classification_match'] and pair['delta_Q_W']<=20 and pair['delta_min_SH_K']<=.2 and pair['delta_min_pinchE_K']<=.2 and pair['delta_initial_inventory_kg']<=.0002082
         pairs.append(pair)
     pre_ramp={k:compare(tables['nominal_controlled'],v,210,240) for k,v in tables.items() if k not in PILOT[:3]} if 'nominal_controlled' in tables else {}
-    return dict(pre_ramp_comparisons=pre_ramp,pilot=S['pilot_only'],expected=len(plan),attempted=len(R),counts=counts,trace_rows=n,nominal_equivalence=nominal,checkpoint=checkpoint,repeat_pairs=pairs,diagnostics=results,complete=len(R)==len(plan) and counts.get('ERROR',0)==0,stored_energy_qualified=False,scope='Exported CSV arithmetic, coupled hot-running quasi-steady continuation; not independent stored-energy reconstruction or physical validation')
+    return dict(refinement_only=S.get('refinement_only',False),pre_ramp_comparisons=pre_ramp,pilot=S['pilot_only'],expected=len(plan),attempted=len(R),counts=counts,trace_rows=n,nominal_equivalence=nominal,checkpoint=checkpoint,repeat_pairs=pairs,diagnostics=results,complete=len(R)==len(plan) and counts.get('ERROR',0)==0,stored_energy_qualified=False,scope='Exported CSV arithmetic, coupled hot-running quasi-steady continuation; not independent stored-energy reconstruction or physical validation')
 if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('folder',type=Path,nargs='?');a.add_argument('--check-plan',action='store_true');args=a.parse_args()
     if args.check_plan:plancheck(pd.read_csv(ROOT/'plan.csv',keep_default_na=False));print('PASS: locked 11-run matrix and paired refinements')

@@ -1,0 +1,48 @@
+{
+  "refinement_only": false,
+  "pre_ramp_comparisons": {},
+  "pilot": true,
+  "expected": 4,
+  "attempted": 1,
+  "counts": {
+    "FLAGGED": 1
+  },
+  "trace_rows": 23040,
+  "nominal_equivalence": null,
+  "checkpoint": null,
+  "repeat_pairs": [],
+  "diagnostics": [
+    {
+      "local_mass_details": {
+        "c_ref": {
+          "max_abs_residual_kg": 4.845979689802439e-07,
+          "peak_time_s": 172.10357543199805,
+          "final_signed_residual_kg": 3.923790668996607e-07
+        },
+        "c_water": {
+          "max_abs_residual_kg": 1.157379791595372e-06,
+          "peak_time_s": 227.64119565092267,
+          "final_signed_residual_kg": 1.1573797745272651e-06
+        },
+        "e_ref": {
+          "max_abs_residual_kg": 4.845979693237192e-07,
+          "peak_time_s": 172.10357543199805,
+          "final_signed_residual_kg": -3.923790667574134e-07
+        },
+        "e_water": {
+          "max_abs_residual_kg": 4.561076451557141e-06,
+          "peak_time_s": 228.39999999999998,
+          "final_signed_residual_kg": 4.5610764271322e-06
+        }
+      },
+      "case_id": "nominal_fixed",
+      "status": "FLAGGED",
+      "first_sampled_cross_s": null,
+      "end_fault": 0,
+      "trace_sha256": "2fa2bc05b6cb3772fcd6f87ac35967f45b3f2299c79295d20bd53f40ae8c3e41"
+    }
+  ],
+  "complete": false,
+  "stored_energy_qualified": false,
+  "scope": "Exported CSV arithmetic, coupled hot-running quasi-steady continuation; not independent stored-energy reconstruction or physical validation"
+}

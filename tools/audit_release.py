@@ -41,6 +41,9 @@ def main():
         if kind=='full':assert a['complete'] and len(a['repeat_pairs'])==2 and all(x['repeatable'] for x in a['repeat_pairs'])
     assert len(summary('evidence/host/P7/pilot_comparison.json'))==4 and all(x['all_parsed_values_equal'] for x in summary('evidence/host/P7/pilot_comparison.json'))
     for d in summary('evidence/host/P7/public_hashes.json'):assert sha(R/'evidence/host/P7'/d['path'])==d['sha256'],d['path']
+    p8=summary('evidence/host/P8/pilot_01/independent_audit.json')
+    assert p8['attempted']==1 and p8['counts']=={'FLAGGED':1} and p8['trace_rows']==23040 and not p8['complete']
+    for d in summary('evidence/host/P8/pilot_01/public_hashes.json'):assert sha(R/'evidence/host/P8/pilot_01'/d['path'])==d['sha256'],d['path']
     refs=rows('docs/TRACEABILITY.csv')
     assert len(refs)==len({(x['phase'],x['case_id']) for x in refs})
     for x in refs:assert (R/x['evidence']).is_file(),x
