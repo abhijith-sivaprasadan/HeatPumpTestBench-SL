@@ -3,7 +3,9 @@
  
 Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MATLAB R2024b Update 9, Simulink, Stateflow and Simscape Fluids to explore a synthetic nominal ~8 kW water-to-water vapor-compression heat pump. It is not a Bosch model, certified safety controller, experimental dataset, or production-ready appliance. AI-assisted implementation and documentation; host simulations executed on the author's MATLAB installation.
  
-## Current milestone — P5 closed within tested model-in-the-loop scope
+## Portfolio snapshot — P1–P5 closed within tested simulation scope
+
+[Technical closeout](docs/TECHNICAL_REPORT.md) · [Recruiter overview](docs/PORTFOLIO.md) · [Traceability matrix](docs/TRACEABILITY.csv) · [Release audit](docs/RELEASE_AUDIT.md)
  
 | Phase | Evidence-backed outcome |
 |---|---|
@@ -35,11 +37,13 @@ flowchart LR
   W --> A
 ```
  
+![Executed P3.3 nominal capacity control](evidence/host/P3.3/attempt_02/capacity_nominal.png)
+
 The model is hot-running; commissioning bypass and restricted derate are not certified physical startup/shutdown. Shaft COP excludes auxiliary and motor losses.
  
 ## Reproduce the current milestone
  
-Clone or download the repository. Open MATLAB R2024b with required products, close previously saved models, and run from the project root:
+Clone or download the repository. For P1 specifically, restore frozen fixtures with `python P1/python/restore_golden.py` (original SHA-256 verified). Open MATLAB R2024b with required products, close previously saved models, and run from the project root:
  
 ```matlab
 cd('P5')
@@ -51,6 +55,7 @@ The [P5 runner](P5/README.md) generates structural coverage reports, fault chara
 MATLAB execution was on the author’s R2024b host. A Python evidence audit (not a simulator) can be run at repository root:
  
 ```sh
+python tools/audit_release.py
 python tools/audit_p3.py
 # Optional, with the original full host archive and pandas/NumPy installed:
 # python tools/audit_p33_archive.py PATH_TO_ORIGINAL_ARCHIVE.zip

@@ -1,0 +1,38 @@
+"""Portable release checks. No MATLAB execution. Optional original archives verify SHA-256."""
+import argparse,csv,hashlib,json,re,subprocess,sys,zipfile
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+def rows(p):
+    with (R/p).open() as f:return list(csv.DictReader(f))
+def summary(p):return json.loads((R/p).read_text())
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+    a=argparse.ArgumentParser();a.add_argument('--archives',type=Path);args=a.parse_args()
+    for f in ('evidence/redactions.json','evidence/inventory_derivatives.json'):
+        for d in summary(f):assert sha(R/d['path'])==d['public_sha256'],d['path']
+    models=list(R.rglob('*.slx'))
+    for p in models:
+        with zipfile.ZipFile(p) as z:assert z.testzip() is None and '[Content_Types].xml' in z.namelist(),p
+    for p in R.rglob('*.md'):
+        for link in re.findall(r'!?\[[^\]]+\]\(([^ )]+)\)',p.read_text()):
+            if not link.startswith(('http','mailto:','#')):assert (p.parent/link.split('#')[0]).exists(),(p,link)
+    subprocess.run([sys.executable,str(R/'P1/python/restore_golden.py')],check=True)
+    subprocess.run([sys.executable,str(R/'P2/2.3b/static_audit.py')],check=True)
+    subprocess.run([sys.executable,str(R/'tools/audit_p3.py')],check=True)
+    p1=rows('P1/evidence/p1/gates.csv');assert len(p1)==7 and all(x['status']=='PASS' for x in p1)
+    p4=summary('evidence/host/P4/independent_audit.json');assert p4['manager_pass']==59 and p4['manager_criteria_pass']==177 and p4['negative_criteria_fail']==1 and p4['classifier_pass']==1250
+    p5=summary('evidence/host/P5/closeout.json');s=rows('evidence/host/P5/attempt_02/cases.csv');n=rows('evidence/host/P5/attempt_01/native_cases.csv')
+    assert len(s)==165 and all(x['status']=='PASS' and int(x['mismatch_rows'])==0 and int(x['warnings'])==0 for x in s)
+    assert len(n)==7 and all(x['interface_ok']==x['physical_ok']=='1' for x in n)
+    assert p5['p5_scoped_gate'] and p5['trace_rows']==213103 and p5['raw_supervisor_mcdc']=='15/29'
+    refs=rows('docs/TRACEABILITY.csv')
+    assert len(refs)==len({(x['phase'],x['case_id']) for x in refs})
+    for x in refs:assert (R/x['evidence']).is_file(),x
+    checked=0;missing=[]
+    if args.archives:
+        for f in (R/'evidence/host').rglob('original_archive.sha256'):
+            h,n=f.read_text().strip().split(maxsplit=1);p=args.archives/n
+            if p.is_file():assert sha(p)==h,n;checked+=1
+            else:missing.append(n)
+    print(json.dumps(dict(status='PASS',scope='Public packaging and recorded evidence only; not MATLAB rerun',model_zip_integrity=len(models),redaction_and_inventory_hashes=len(summary('evidence/redactions.json'))+len(summary('evidence/inventory_derivatives.json')),traceability_rows=len(refs),raw_archive_hashes_checked=checked,missing_archives=missing),indent=2))
+if __name__=='__main__':main()

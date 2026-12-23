@@ -1,0 +1,14 @@
+[
+  {
+    "path": "P2/2.3b/reference/inventory.json",
+    "original_sha256": "465a7a4a3bdd7eef04f95c3a3abe4455bb444cc586f302bf03352d46cb74569c",
+    "public_sha256": "7b2bcfe973067bfbd9eff0f2e4e6c4d4e0b589c5dc96e2c041f95cc3fd28eb10",
+    "modification": "Runtime lookup fields name/path, dialog names and port connection types retained from original inventory; other metadata omitted. Single port represented as one-element array."
+  },
+  {
+    "path": "P2/2.4b/reference/inventory.json",
+    "original_sha256": "7e9e9b471229ab00e61c30de0c9abfd65af9489e16c09c074400a333586eecbf",
+    "public_sha256": "4c8a9570792e8d8148bdecacc53c2576b025e95b3a4259969eb9249661643d9d",
+    "modification": "Runtime lookup fields name/path, dialog names and port connection types retained from original inventory; other metadata omitted. Single port represented as one-element array."
+  }
+]

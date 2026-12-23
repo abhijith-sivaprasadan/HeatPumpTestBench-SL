@@ -1,0 +1,339 @@
+phase,requirement_or_derived_index,case_id,recorded_outcome,evidence,scope
+P1,L0-normal,normal,PASS,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-no_demand,no_demand,PASS,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-invalid_sensor,invalid_sensor,PASS,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-low_flow,low_flow,PASS,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-startup_no_flow,startup_no_flow,PASS,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-overtemp,overtemp,PASS,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-reset,reset,PASS,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-cycling,cycling,PASS,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-bias,bias,OBSERVED,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-stuck,stuck,OBSERVED,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P1,L0-cold,cold,OBSERVED,P1/p1/golden/expected.csv,Reduced-order directed predicate; exploratory cases OBSERVED
+P2,P2-PROP,six_saturation_nodes,PASS,P2/2.1/results/property_audit.json,Six-node code cross-comparison
+P2,P2-COMP,compressor_refinement,PASS_SCOPED,evidence/host/P2-70e7a395/summary.json,Nine finest; eight coarse failures retained
+P2,P2-HX-NATIVE,native_hx_diagnostic,FLAGGED,evidence/host/P2-3ced50fd/summary.json,16/20 passing; native model-form not qualified
+P2,P2-HX-RATING,fixed_pressure_rating,PASS_SCOPED,evidence/host/P2-d55f31f4/summary.json,"34 cases, 102 ratings, three rejections"
+P2,P2-VALVE,restriction_refinement,PASS_SCOPED,evidence/host/P2-f5a9944e/summary.json,22 individual and 12 cross-run forward-flow checks
+P2,P2-LOOP,nominal_closed_loop,PASS_SCOPED,evidence/host/P2-e21a8a3d/summary.json,"Nominal feasibility, no dynamic qualification"
+P2,P2-STORAGE,speed_perturbation,OPEN,evidence/host/P2-180961bb/summary.json,"Mass consistency, stored energy and charge open"
+P3.1,P3-nominal_feedback,nominal_feedback,OBSERVED,evidence/host/P3.1/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md; control screen PASS
+P3.1,P3-down_feedback,down_feedback,OBSERVED,evidence/host/P3.1/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md; control screen PASS
+P3.1,P3-up_feedback,up_feedback,OBSERVED,evidence/host/P3.1/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md; control screen PASS
+P3.1,P3-gain_loss_ff,gain_loss_ff,OBSERVED,evidence/host/P3.1/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md; control screen FLAGGED
+P3.1,P3-gain_loss_feedback,gain_loss_feedback,OBSERVED,evidence/host/P3.1/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md; control screen PASS
+P3.1,P3-gain_loss_feedback_tight,gain_loss_feedback_tight,OBSERVED,evidence/host/P3.1/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md; control screen PASS
+P3.2a,R01,nominal,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R02,no_demand,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R03,cycling,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R04,precheck_timeout,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R04,flow_boundary,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R05,flow_loss,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R06,over_temperature,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R07,over_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R08,low_superheat,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R08,superheat_boundary,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,sensor_invalid,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,sensor_nan,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R10,simultaneous_priority,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_latch,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,held_reset_rejected,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R12,cancel_precheck,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R06,postrun_trip,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,standby_trip,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R06,precheck_trip,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R06,standby_hot,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R07,standby_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,precheck_invalid,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R07,precheck_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,postrun_invalid,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R07,postrun_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R10,hot_over_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R10,flow_over_superheat,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R10,pressure_over_flow,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_invalid,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_hot,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_low_SH,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_standby_flow,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_standby_Tout,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_standby_SH,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_standby_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_precheck_flow,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_precheck_Tout,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_precheck_SH,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_precheck_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_heating_flow,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_heating_SH,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_heating_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_postrun_flow,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_postrun_Tout,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_postrun_SH,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R09,nan_postrun_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_nan_flow,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_nan_Tout,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_nan_SH,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_nan_pressure,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_held_before_fault,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2a,R11,reset_no_demand,PASS,evidence/host/P3.2a/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2b,P3-shadow_nominal,shadow_nominal,PASS,evidence/host/P3.2b/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2b,P3-shadow_speed_up,shadow_speed_up,PASS,evidence/host/P3.2b/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2b,P3-shadow_no_demand,shadow_no_demand,PASS,evidence/host/P3.2b/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2b,P3-shadow_invalid,shadow_invalid,PASS,evidence/host/P3.2b/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2b,P3-shadow_flow,shadow_flow,PASS,evidence/host/P3.2b/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2b,P3-derate_probe,derate_probe,PASS,evidence/host/P3.2b/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2b,P3-zero_speed_probe,zero_speed_probe,OBSERVED,evidence/host/P3.2b/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2c,P3-derate_fixed_fast,derate_fixed_fast,FLAGGED,evidence/host/P3.2c/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2c,P3-derate_mapped_fast,derate_mapped_fast,PASS,evidence/host/P3.2c/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2c,P3-derate_fixed_slow,derate_fixed_slow,FLAGGED,evidence/host/P3.2c/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2c,P3-derate_mapped_slow,derate_mapped_slow,PASS,evidence/host/P3.2c/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2c,P3-derate_mapped_slow_tight,derate_mapped_slow_tight,PASS,evidence/host/P3.2c/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2c,P3-zero_fixed_fast,zero_fixed_fast,OBSERVED,evidence/host/P3.2c/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2c,P3-zero_mapped_slow,zero_mapped_slow,OBSERVED,evidence/host/P3.2c/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-nominal_2850,nominal_2850,PASS,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-edge_2700_fast,edge_2700_fast,PASS,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-edge_2700_slow,edge_2700_slow,PASS,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-edge_2700_tight,edge_2700_tight,PASS,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-condenser_flow_low,condenser_flow_low,PASS,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-evaporator_flow_low,evaporator_flow_low,FLAGGED,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-sink_warmer,sink_warmer,PASS,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-source_colder,source_colder,FLAGGED,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.2d,P3-combined_boundary,combined_boundary,FLAGGED,evidence/host/P3.2d/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.3/attempt_02,A01,capacity_nominal,PASS,evidence/host/P3.3/attempt_02/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.3/attempt_02,A02,temperature_nominal,PASS,evidence/host/P3.3/attempt_02/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.3/attempt_02,A03,warm_sink_open_loop,REFERENCE,evidence/host/P3.3/attempt_02/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.3/attempt_02,A03,warm_sink_feedback,PASS,evidence/host/P3.3/attempt_02/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.3/attempt_02,A04,capacity_unreachable,PASS,evidence/host/P3.3/attempt_02/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P3.3/attempt_02,A05,capacity_refined,PASS,evidence/host/P3.3/attempt_02/cases.csv,Original phase outcome; scope in P3_CLOSEOUT.md
+P4,A01,A01__capacity_nominal,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,A02,A02__temperature_nominal,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,A03,A03__warm_sink_feedback,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,A03,A03__warm_sink_open_loop,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,A04,A04__capacity_unreachable,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,A05,A05__capacity_refined,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R01,R01__nominal,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R02,R02__no_demand,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R03,R03__cycling,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R04,R04__flow_boundary,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R04,R04__precheck_timeout,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R05,R05__flow_loss,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R06,R06__over_temperature,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R06,R06__postrun_trip,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R06,R06__precheck_trip,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R06,R06__standby_hot,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R07,R07__over_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R07,R07__postrun_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R07,R07__precheck_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R07,R07__standby_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R08,R08__low_superheat,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R08,R08__superheat_boundary,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_heating_SH,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_heating_flow,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_heating_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_postrun_SH,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_postrun_Tout,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_postrun_flow,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_postrun_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_precheck_SH,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_precheck_Tout,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_precheck_flow,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_precheck_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_standby_SH,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_standby_Tout,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_standby_flow,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__nan_standby_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__postrun_invalid,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__precheck_invalid,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__sensor_invalid,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__sensor_nan,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R09,R09__standby_trip,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R10,R10__flow_over_superheat,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R10,R10__hot_over_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R10,R10__pressure_over_flow,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R10,R10__simultaneous_priority,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__held_reset_rejected,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_held_before_fault,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_hot,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_invalid,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_latch,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_low_SH,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_nan_SH,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_nan_Tout,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_nan_flow,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_nan_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_no_demand,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R11,R11__reset_pressure,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P4,R12,R12__cancel_precheck,Passed,evidence/host/P4/traceability.csv,Requirement-tagged simulation or intended negative control
+P5,R01,nominal,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R02,no_demand,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R03,cycling,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R04,precheck_timeout,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R04,flow_boundary,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R05,flow_loss,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R06,over_temperature,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R07,over_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R08,low_superheat,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R08,superheat_boundary,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,sensor_invalid,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,sensor_nan,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R10,simultaneous_priority,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_latch,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,held_reset_rejected,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R12,cancel_precheck,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R06,postrun_trip,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,standby_trip,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R06,precheck_trip,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R06,standby_hot,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R07,standby_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,precheck_invalid,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R07,precheck_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,postrun_invalid,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R07,postrun_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R10,hot_over_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R10,flow_over_superheat,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R10,pressure_over_flow,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_invalid,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_hot,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_low_SH,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_standby_flow,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_standby_Tout,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_standby_SH,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_standby_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_precheck_flow,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_precheck_Tout,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_precheck_SH,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_precheck_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_heating_flow,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_heating_SH,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_heating_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_postrun_flow,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_postrun_Tout,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_postrun_SH,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R09,nan_postrun_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_nan_flow,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_nan_Tout,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_nan_SH,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_nan_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_held_before_fault,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,R11,reset_no_demand,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f1_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f1_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f1_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f1_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f1_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f1_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f1_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f1_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f2_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f2_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f2_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f2_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f2_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f2_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f2_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f2_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f5_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f5_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f5_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f5_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f5_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f5_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f5_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_standby_f5_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f1_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f1_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f1_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f1_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f1_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f1_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f1_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f1_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f2_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f2_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f2_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f2_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f2_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f2_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f2_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f2_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f5_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f5_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f5_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f5_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f5_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f5_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f5_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_precheck_f5_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f1_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f1_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f1_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f1_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f1_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f1_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f1_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f1_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f2_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f2_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f2_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f2_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f2_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f2_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f2_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f2_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f5_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f5_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f5_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f5_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f5_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f5_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f5_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_heating_f5_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f1_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f1_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f1_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f1_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f1_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f1_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f1_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f1_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f2_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f2_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f2_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f2_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f2_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f2_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f2_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f2_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f5_d0_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f5_d0_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f5_d0_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f5_d0_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f5_d1_lf0_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f5_d1_lf0_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f5_d1_lf1_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,collision_postrun_f5_d1_lf1_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-timing_boundary,cancel_at_expiry_lf0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-timing_boundary,cancel_at_expiry_lf1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-timing_boundary,flow_recovery_at_expiry,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-known_one_tick_exposure,precheck_low_SH_entry,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-priority_collision,flow_loss_vs_demand_ls0,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,flow_loss_vs_demand_ls1,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-priority_collision,low_SH_vs_demand,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-timing_boundary,demand_only_postrun,PASS,evidence/host/P5/attempt_02/cases.csv,Structural MIL expected behavior
+P5,P5-known_blind_spot,stuck_normal_flow,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-external_diagnostic,stuck_flagged_flow,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-known_blind_spot,stuck_normal_Tout,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-external_diagnostic,stuck_flagged_Tout,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-known_blind_spot,stuck_normal_SH,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-external_diagnostic,stuck_flagged_SH,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-known_blind_spot,stuck_normal_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-external_diagnostic,stuck_flagged_pressure,PASS,evidence/host/P5/attempt_02/cases.csv,Expected characterization; not protection validation
+P5,P5-NATIVE,nominal_reference__native,PASS,evidence/host/P5/attempt_01/native_cases.csv,Synthetic signal injection and positive-speed derate only
+P5,P5-NATIVE,invalid_flag__native,PASS,evidence/host/P5/attempt_01/native_cases.csv,Synthetic signal injection and positive-speed derate only
+P5,P5-NATIVE,low_flow_signal__native,PASS,evidence/host/P5/attempt_01/native_cases.csv,Synthetic signal injection and positive-speed derate only
+P5,P5-NATIVE,overtemperature_signal__native,PASS,evidence/host/P5/attempt_01/native_cases.csv,Synthetic signal injection and positive-speed derate only
+P5,P5-NATIVE,low_SH_signal__native,PASS,evidence/host/P5/attempt_01/native_cases.csv,Synthetic signal injection and positive-speed derate only
+P5,P5-NATIVE,overpressure_signal__native,PASS,evidence/host/P5/attempt_01/native_cases.csv,Synthetic signal injection and positive-speed derate only
+P5,P5-NATIVE,demand_withdrawal__native,PASS,evidence/host/P5/attempt_01/native_cases.csv,Synthetic signal injection and positive-speed derate only
+P4,N01,N01__wrong_permit,EXPECTED_FAILURE,evidence/host/P4/negative_outcome.csv,Intentional checker negative: exactly one mismatch at 150 s

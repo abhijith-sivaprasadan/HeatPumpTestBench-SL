@@ -5,3 +5,6 @@
 **/*.asv
 **/__pycache__/
 **/.pytest_cache/
+# P1 exact regenerated fixtures (original hashes are committed)
+P1/p1/golden/*.csv
+!P1/p1/golden/expected.csv

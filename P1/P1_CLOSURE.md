@@ -33,7 +33,7 @@ Fixed heating, positive emitter temperature difference, constant nominal flow an
 
 ## Reproduction
 
-- Extract entire package. On MATLAB host, set Current Folder to root and run `run('RUN_P1.m')` to generate and qualify a fresh model. The two fixes are already applied. New runs go to `results/p1_host/`.
+- Extract entire package. For the public repository, run `python python/restore_golden.py` from P1 first (NumPy required; exact original fixture SHA-256 checked). On MATLAB host, set Current Folder to root and run `run('RUN_P1.m')` to generate and qualify a fresh model. The two fixes are already applied. New runs go to `results/p1_host/`.
 - To inspect the exact qualified host model rather than regenerate, run `addpath(fullfile(pwd,'matlab')); open_system(fullfile(pwd,'evidence','p1','HeatPump_L0_P1.slx'));` from the root. Close it before starting a fresh run.
 - Portable audit: `python -m pip install numpy`; then `python python/p1_verify.py --host-run evidence/p1` and `python python/p1_archive_audit.py evidence/p1`.
 - `evidence/p1/python_audit.json` and `pairwise_audit.json` record the independent checks. `evidence/P1_PROVENANCE.md` records the original archive hash and private metadata handling. `SHA256SUMS` records release files. The original host archive remains separately saved.

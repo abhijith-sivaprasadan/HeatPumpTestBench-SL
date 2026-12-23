@@ -71,5 +71,5 @@ def main():
                 assert abs(float(h[key])-l[key])<1e-8,(key,h,l)
             if 'observed_order' in l: assert abs(float(h['observed_order'])-l['observed_order'])<1e-6
     result={'scope':'portable Python verification; host traces independently checked only if supplied','host_run_checked':bool(args.host_run),'comparator_checks':negative_checks(),'cases':rows,'continuum':continuum()}
-    out=args.host_run/'python_audit.json' if args.host_run else ROOT/'results'/'p1_portable.json'; out.write_text(json.dumps(result,indent=2)); print(json.dumps(result,indent=2))
+    out=args.host_run/'python_audit.json' if args.host_run else ROOT/'results'/'p1_portable.json'; out.parent.mkdir(parents=True,exist_ok=True); out.write_text(json.dumps(result,indent=2)); print(json.dumps(result,indent=2))
 if __name__=='__main__':main()

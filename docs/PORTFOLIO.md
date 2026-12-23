@@ -1,0 +1,26 @@
+# HeatPumpTestBench-SL — Engineering portfolio
+**Abhijith Sivaprasadan | MSc Sustainable Energy Engineering, KTH**
+
+Independent virtual appliance test bench, synthetic nominal ~8 kW water-to-water heat pump. Developed using MATLAB R2024b, Simulink, Simscape Fluids, Stateflow, Simulink Test and Simulink Coverage. Python used for independent exported-data checks. AI-assisted implementation and documentation; host execution by the author. No Bosch model or affiliation.
+
+## Engineering contribution
+- Staged steady and dynamic modelling: refrigerant circuit, hydraulic boundaries, thermodynamic state checks, compressor and expansion restriction experiments.
+- Requirements-based tests for normal operation, sensor validity, boundary values, fault precedence, restart and capacity control.
+- Investigate numerical errors and preserve failed tests, e.g. compressor regularization sensitivity and low-superheat boundary behavior.
+- Automated Test Manager regression, negative checker test, native coverage reports, raw result provenance and independent arithmetic audits.
+
+## Results
+| Evidence | Outcome |
+|---|---|
+| P1 reduced-order equivalence | 7/7 gates, 475,728 scalar comparisons |
+| P3.3 warm-sink feedback | 97.9% simulated error reduction against open-loop comparator |
+| P4 test automation | 59/59 test simulations, 177/177 assessments, one intentional negative; 1,250 direct classifier cases |
+| P5 coverage/faults | 165/165 structural tests, 7/7 native cases, 213,103 audited trace rows |
+| Structural coverage | Supervisor 33/33 decisions and 15/29 MC/DC; classifier 5/5 MC/DC; 14 masked objectives explained, none excluded |
+
+![Executed nominal capacity trial](../evidence/host/P3.3/attempt_02/capacity_nominal.png)
+
+## What I would investigate next
+Four stuck-normal blind spots, one-tick precheck exposure, cold-source wet inlet and physical startup/shutdown are explicitly open. Native fault tests used sensor-signal injection and positive-speed derating, not hardware failure. Next steps: supervised lab measurements, calibration and uncertainty, validation on independent data, actuator dynamics and hardware-in-the-loop. This project demonstrates virtual test development, not appliance certification or hands-on heat pump commissioning.
+
+Full [technical report](TECHNICAL_REPORT.md), [traceability](TRACEABILITY.csv), [P5 closeout](P5_CLOSEOUT.md), and [limitations](LIMITATIONS.md).

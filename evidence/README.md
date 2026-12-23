@@ -4,3 +4,5 @@ Host inputs are original Windows MATLAB R2024b Update 9 result archives. This pu
 P4: [executed Test Manager campaign](host/P4/README.md) with 59/59 acceptance cases, 177/177 custom criteria, one intended checker failure and 1,250/1,250 classifier cases. Public evidence includes diagnostic summaries, selected trace samples, original archive hash and export hashes; original MLDATX, reports and raw traces retained separately due to size and machine metadata.
 
 P5: [attempt 01](host/P5/attempt_01/README.md), seven native simulations independently audited; structural compatibility error retained; [attempt 02](host/P5/attempt_02/README.md) passed 165/165 structural cases. [Combined closeout](host/P5/closeout.json) records 213,103 audited rows.
+
+Release packaging: P1 golden traces can be restored using P1/python/restore_golden.py and exact original hashes. The compact P2.3b/P2.4b discovery inventories are verified derivatives of omitted originals; see inventory_derivatives.json. Original omission records remain historical. See docs/RELEASE_AUDIT.md.
