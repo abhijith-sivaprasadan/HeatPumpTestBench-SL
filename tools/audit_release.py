@@ -31,6 +31,16 @@ def main():
     assert p6['counts']=={'PASS':24,'FLAGGED':18}
     assert sum(x['status']=='PASS' for x in p6r)==24
     for d in summary('evidence/host/P6/public_hashes.json'):assert sha(R/'evidence/host/P6'/d['path'])==d['sha256'],d['path']
+    for kind,n,npass,nflag,nrows in [('pilot',4,1,3,78756),('full',26,3,23,564226)]:
+        base='evidence/host/P7/'+kind+'/'
+        a=summary(base+'independent_audit.json'); c=rows(base+'cases.csv')
+        assert len(c)==n and a['trace_rows']==nrows and a['counts']=={'PASS':npass,'FLAGGED':nflag}
+        assert sum(x['status']=='PASS' for x in c)==npass
+        assert all(x['gain_ok']==x['inventory_consistent']==x['water_target_ok']=='1' for x in c)
+        assert all(x['matched'] for x in a['baseline_comparisons'])
+        if kind=='full':assert a['complete'] and len(a['repeat_pairs'])==2 and all(x['repeatable'] for x in a['repeat_pairs'])
+    assert len(summary('evidence/host/P7/pilot_comparison.json'))==4 and all(x['all_parsed_values_equal'] for x in summary('evidence/host/P7/pilot_comparison.json'))
+    for d in summary('evidence/host/P7/public_hashes.json'):assert sha(R/'evidence/host/P7'/d['path'])==d['sha256'],d['path']
     refs=rows('docs/TRACEABILITY.csv')
     assert len(refs)==len({(x['phase'],x['case_id']) for x in refs})
     for x in refs:assert (R/x['evidence']).is_file(),x

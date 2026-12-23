@@ -1,0 +1,79 @@
+{
+  "pilot": true,
+  "expected": 4,
+  "attempted": 4,
+  "counts": {
+    "FLAGGED": 3,
+    "PASS": 1
+  },
+  "trace_rows": 78756,
+  "baseline_comparisons": [
+    {
+      "case_id": "nominal_i0_g100",
+      "p6_case": "T_2850_z_z",
+      "same_class": true,
+      "delta_Q_W": 0.0,
+      "delta_min_SH_K": 0.0,
+      "matched": true
+    },
+    {
+      "case_id": "cold_i0_g100",
+      "p6_case": "T_2850_z_m2",
+      "same_class": true,
+      "delta_Q_W": 0.0,
+      "delta_min_SH_K": 0.0,
+      "matched": true
+    }
+  ],
+  "contrasts": [
+    {
+      "case_id": "nominal_i1_g100",
+      "baseline": "nominal_i0_g100",
+      "baseline_status": "PASS",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -5.0070332234594135,
+      "delta_min_pinchE_K": -1.50872150952824,
+      "initial_inventory_delta_kg": 0.0,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "cold_i1_g96",
+      "baseline": "cold_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": 1.9293386912998256e-05,
+      "delta_min_pinchE_K": 0.0007263577062404103,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    }
+  ],
+  "repeat_pairs": [],
+  "diagnostics": [
+    {
+      "case_id": "nominal_i0_g100",
+      "first_physical_cross_s": null,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "nominal_i1_g100",
+      "first_physical_cross_s": 0.010219596128966786,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "cold_i0_g100",
+      "first_physical_cross_s": 0.4904085057508862,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    },
+    {
+      "case_id": "cold_i1_g96",
+      "first_physical_cross_s": 0.008641865973873793,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    }
+  ],
+  "complete": false,
+  "scope": "Exploratory initialization and temporary area-gain intervention; modeled HX inventory only, not hardware charge or safety."
+}

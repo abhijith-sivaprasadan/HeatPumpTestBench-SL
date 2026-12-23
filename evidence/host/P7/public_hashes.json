@@ -1,0 +1,114 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "9f31c8bb63f4570d013506305191d1641482a1d2117839eabcc73640e29dd6a0"
+  },
+  {
+    "path": "factorial_audit.png",
+    "sha256": "b2a9e8ecfb39439b5b62dad86ff50cb0300c01c30bdfc5b343103d5ae2018284"
+  },
+  {
+    "path": "full/archive_members.json",
+    "sha256": "c172af8e3f12dd3d9736ed5f6413d0f1f46491ec9a1d8b76ec5825ac5f1dacab"
+  },
+  {
+    "path": "full/cases.csv",
+    "sha256": "12418e25bbe958c84a403e6943178f3dec2b481041c51f9e4403ef2232604a17"
+  },
+  {
+    "path": "full/contrasts.csv",
+    "sha256": "d9c403faa95f551fdff3bb0f56c8cdf9c370e0ee7276a3586c46e6ac75779867"
+  },
+  {
+    "path": "full/diagnostics.csv",
+    "sha256": "3f21c44802f79a7eebc39a51c4df1c896f5db83841bca413f23f75f39510b17b"
+  },
+  {
+    "path": "full/figures/approach_transient.png",
+    "sha256": "10487178a6b801deeeaf3862450376a6ddf32f0a5619971fe1a3b35ff047de43"
+  },
+  {
+    "path": "full/figures/cold_transient.png",
+    "sha256": "a142315c38a9730559764308ad7f0b82c4eb80ad36d9da0e60f43c2a247f8538"
+  },
+  {
+    "path": "full/figures/factorial_01.png",
+    "sha256": "39dbbcd461c2a6eb108be33cd0defadaadfa04ac47a39df3c8c969539c3687f7"
+  },
+  {
+    "path": "full/figures/factorial_02.png",
+    "sha256": "00b169187e3d575a1b5a001dc408618dd097c579afe14506000369b97ebe54df"
+  },
+  {
+    "path": "full/figures/factorial_03.png",
+    "sha256": "7ea89c0c1b0b544074227fcd25e5e86a9579ae9ff5c0072e72724ed24733a52a"
+  },
+  {
+    "path": "full/figures/factorial_04.png",
+    "sha256": "7ec92d59d8f6cd44a185f6238485e862f9ba2bcb9509661def44894aa442a71d"
+  },
+  {
+    "path": "full/figures/factorial_05.png",
+    "sha256": "ea4ae85a1d983c7db2f5dc007faf02b55a74ba231989ac326f9ee4f40978fc19"
+  },
+  {
+    "path": "full/figures/factorial_06.png",
+    "sha256": "f39d40784bb4d25c0b2bb886dbd2bfa91fc8e447c12a0faa84b6ccc227bea1d9"
+  },
+  {
+    "path": "full/figures/lowflow_transient.png",
+    "sha256": "0cb8b66c92adbd6478e8a7186d78762d5a6ff18adfe9718ea167e4bbbf778027"
+  },
+  {
+    "path": "full/figures/nominal_transient.png",
+    "sha256": "9ef69495144a461b4d0420960f120dc5126cb692d3fe19ddbcf4c7593348719d"
+  },
+  {
+    "path": "full/independent_audit.json",
+    "sha256": "8160c6889cdad465b7b9147aeb1be0e66de97ef28da462f1a34c8834011f51c3"
+  },
+  {
+    "path": "full/initialization_settings.csv",
+    "sha256": "429f07cd802debabeace4c13989e302686cd8e9c0865843df2344c78a7f8a6d1"
+  },
+  {
+    "path": "full/original_archive.sha256",
+    "sha256": "abd4a4e8ef3148f203f2ea3677b72e03ba81abde84d8c03b9d67129716a60966"
+  },
+  {
+    "path": "full/plan.csv",
+    "sha256": "7e2158aeb836d6b851e33ebbc4157859ddb42f6b6cb14a71fa043bbfa0268754"
+  },
+  {
+    "path": "full/summary.json",
+    "sha256": "093e271a75a146262caf0e7590ffa8bbbc104fde157730ed0df043b99cc10091"
+  },
+  {
+    "path": "pilot/archive_members.json",
+    "sha256": "030a1925519bbb23ad423d581aa40ac044b35356fa448dc30b80e4f810c433c7"
+  },
+  {
+    "path": "pilot/cases.csv",
+    "sha256": "71cc6a2ff1ac129fb5268a728e8e905db75b2d0563e7b7ea4bf7c156c0ef2bda"
+  },
+  {
+    "path": "pilot/independent_audit.json",
+    "sha256": "a476879be27d416347e3886cfff0baafce908d0757f68e84dcc26a995ba31013"
+  },
+  {
+    "path": "pilot/original_archive.sha256",
+    "sha256": "84ace512a9f539f04894fdad9896f16f6175fc6dbed99b6eb8b4e8be9e7db710"
+  },
+  {
+    "path": "pilot/plan.csv",
+    "sha256": "0a59fe474f8f9aa5d7c448061bb063896746d5af2ada4368e5c9dc8107b39b17"
+  },
+  {
+    "path": "pilot/summary.json",
+    "sha256": "a5fe9a45c285a56abecbdd04b9e17901fafe56f46b70316185afa02e43e9e716"
+  },
+  {
+    "path": "pilot_comparison.json",
+    "sha256": "cd32a8b13dcffd80f644ca49618b2e03def7f908211c04d19a77af3931398d4f"
+  }
+]

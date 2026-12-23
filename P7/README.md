@@ -1,6 +1,6 @@
 # P7 — Initialization and valve-area intervention diagnostics
 
-**Prepared; MATLAB execution pending.** P6 remains closed within its existing characterization scope. All P6 flags remain in the record. P7 does not reset or loosen any original physical screen. This is a fixed-boundary, hot-running native-model experiment, not actual appliance startup, refrigerant charge optimization, hardware validation or safety qualification.
+**Executed and independently audited.** See [P7 closeout](../evidence/host/P7/README.md): 26/26 full runs, 3 PASS, 23 FLAGGED; pilot reproduced, four P6 controls and two tight repeats matched. Physical recovery remains incomplete. P6 remains closed within its existing characterization scope. All P6 flags remain in the record. P7 does not reset or loosen any original physical screen. This is a fixed-boundary, hot-running native-model experiment, not actual appliance startup, refrigerant charge optimization, hardware validation or safety qualification.
 
 ## Question
 P6 showed physical crossings in the first 2.5 s, before the 160 s speed change. Can varying the water-side initial target and/or a temporary effective valve area multiplier change those crossings without changing HX ratings, refrigerant initialization targets, controller gains, or final boundary conditions? Negative terminal approach is a proxy, not resolved HX pinch. If flags persist, the test does not distinguish every mechanism (refrigerant state, heat-transfer formulation, charge, control).

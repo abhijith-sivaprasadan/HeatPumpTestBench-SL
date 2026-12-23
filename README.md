@@ -3,7 +3,7 @@
  
 Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MATLAB R2024b Update 9, Simulink, Stateflow and Simscape Fluids to explore a synthetic nominal ~8 kW water-to-water vapor-compression heat pump. It is not a Bosch model, certified safety controller, experimental dataset, or production-ready appliance. AI-assisted implementation and documentation; host simulations executed on the author's MATLAB installation.
  
-## Portfolio snapshot — P1–P6 closed within tested simulation scope
+## Portfolio snapshot — P1–P7 campaigns closed within tested simulation scope
 
 [Visual results atlas — 15 figures](docs/RESULTS_GALLERY.md) · [Technical closeout](docs/TECHNICAL_REPORT.md) · [Recruiter overview](docs/PORTFOLIO.md) · [Traceability matrix](docs/TRACEABILITY.csv) · [Release audit](docs/RELEASE_AUDIT.md)
  
@@ -36,9 +36,11 @@ Explore the [complete atlas](docs/RESULTS_GALLERY.md) for numerical convergence,
 
 ![P6 native nominal speed comparison](evidence/host/P6/derived_figures/nominal_speed.png)
 
-## P7 — Initialization and valve-area diagnostics (execution pending)
+## P7 — Initialization and valve-area diagnostics (executed and audited)
 
-[Prepared experiment](P7/README.md): 24 factorial conditions plus two tighter repeats to diagnose the early physical crossings from P6. It preserves the same plant and locked P6 screens; new host results are pending.
+[Experiment](P7/README.md) · [Audited results](evidence/host/P7/README.md). All 26 runs completed; 3 PASS, 23 FLAGGED; 564,226 full-campaign trace rows audited. All four P6 baselines and both tightened comparisons matched. Explicit water initialization failed every factorial cell; inherited initialization with temporary -4% area gain recovered the low-flow case only. Cold and approach flags remain.
+
+![P7 audited factorial screens](evidence/host/P7/factorial_audit.png)
 
 ## Architecture
  

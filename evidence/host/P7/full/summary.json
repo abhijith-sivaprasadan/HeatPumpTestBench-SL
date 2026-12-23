@@ -1,0 +1,12 @@
+{
+  "build_ok": true,
+  "pilot_only": false,
+  "expected": 26,
+  "attempted": 26,
+  "pass": 3,
+  "flagged": 23,
+  "errors": 0,
+  "complete_campaign": true,
+  "qualification_pending_independent_audit": true,
+  "scope": "Fixed-boundary hot-running water initialization and temporary valve area gain diagnostic; no hardware, charge, safety, steady-storage validation"
+}

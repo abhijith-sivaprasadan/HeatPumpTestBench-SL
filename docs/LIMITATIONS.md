@@ -9,3 +9,7 @@
 - No Bosch data, specifications or affiliation. Experimental lab campaign still required with appropriate supervision and safety procedures.
 
 - P6: 17 of 35 primary conditions flagged. All initial physical crossings occurred within 2.5 s, before the commanded speed sweep; eight flagged runs recovered endpoint physical screens, ten did not (including one tight repeat). Distinguish inherited initialization exposure from steady operating feasibility; alternative initialization and dynamic startup remain open. Negative terminal approach proxies need a resolved HX-model diagnostic, not interpretation as measured pinch.
+
+## P7 diagnostic update
+
+[Executed and audited P7](../evidence/host/P7/README.md): 26/26 full simulations, 3 PASS, 23 FLAGGED, no execution errors. All P6 reference and tightened comparisons matched. The low-flow case recovered with inherited initialization and -4% temporary valve area gain; the explicit water target strategy failed all 12 primary cells, and cold/approach flags persisted. No validated startup, charge or hardware claims.

@@ -379,3 +379,33 @@ P6,P6-tight,T_2850_p2_z_tight,PASS,evidence/host/P6/cases.csv,Fixed-boundary nat
 P6,P6-tight,T_2850_z_m2_tight,FLAGGED,evidence/host/P6/cases.csv,Fixed-boundary native hot-running characterization; not hardware qualification
 P6,P6-long,T_3000_z_z_long,PASS,evidence/host/P6/cases.csv,Fixed-boundary native hot-running characterization; not hardware qualification
 P6,P6-long,T_2850_p2_z_long,PASS,evidence/host/P6/cases.csv,Fixed-boundary native hot-running characterization; not hardware qualification
+P7-pilot,P7-factorial,nominal_i0_g100,PASS,evidence/host/P7/pilot/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-pilot,P7-factorial,nominal_i1_g100,FLAGGED,evidence/host/P7/pilot/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-pilot,P7-factorial,cold_i0_g100,FLAGGED,evidence/host/P7/pilot/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-pilot,P7-factorial,cold_i1_g96,FLAGGED,evidence/host/P7/pilot/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,nominal_i0_g100,PASS,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,nominal_i0_g96,PASS,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,nominal_i0_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,nominal_i1_g100,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,nominal_i1_g96,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,nominal_i1_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,cold_i0_g100,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,cold_i0_g96,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,cold_i0_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,cold_i1_g100,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,cold_i1_g96,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,cold_i1_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,approach_i0_g100,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,approach_i0_g96,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,approach_i0_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,approach_i1_g100,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,approach_i1_g96,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,approach_i1_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,lowflow_i0_g100,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,lowflow_i0_g96,PASS,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,lowflow_i0_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,lowflow_i1_g100,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,lowflow_i1_g96,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-factorial,lowflow_i1_g104,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-tight,cold_i1_g96_tight,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification
+P7-full,P7-tight,approach_i1_g104_tight,FLAGGED,evidence/host/P7/full/cases.csv,Fixed-boundary initialization and transient area-gain diagnostic; not hardware qualification

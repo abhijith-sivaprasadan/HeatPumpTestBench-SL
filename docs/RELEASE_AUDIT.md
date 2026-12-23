@@ -9,3 +9,5 @@ Scope: public package, original exported evidence and recorded outcome consisten
 - P4 and both complementary P5 archive audits replayed successfully. Counts retained, no threshold/physics changed.
 - Historical release/package status language is superseded by this closeout; some historical audit scripts need the original private archives and are not self-contained. No real-time, HIL, physical shutdown or experimental qualification. No software license selected.
 - Use `python tools/audit_release.py` from repository root with NumPy and pandas available. Optional `--archives PATH` matches the original archives. This checks package integrity, not model validity.
+
+P7 extension: both host archives independently replayed, 26 full and four pilot runs; four shared traces reproduced exactly after CSV parsing, all baseline and tight comparisons met frozen gates. P7 public evidence manifests included in release audit.

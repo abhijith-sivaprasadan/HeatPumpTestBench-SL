@@ -110,3 +110,11 @@ All figures use checked-in data, not generated demonstration trajectories. Three
 ![Initial physical-screen crossings](../evidence/host/P6/derived_figures/initialization.png)
 
 All early crossings precede speed sweep; no continuous envelope or hardware qualification claim. The 12 original host figures are kept separately.
+
+## P7 — Initialization and valve sensitivity
+
+![P7 factorial physical screens](../evidence/host/P7/factorial_audit.png)
+
+![P7 low-flow transient](../evidence/host/P7/full/figures/lowflow_transient.png)
+
+[Full P7 closeout and ten original plots](../evidence/host/P7/README.md).

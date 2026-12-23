@@ -1,0 +1,446 @@
+{
+  "pilot": false,
+  "expected": 26,
+  "attempted": 26,
+  "counts": {
+    "FLAGGED": 23,
+    "PASS": 3
+  },
+  "trace_rows": 564226,
+  "baseline_comparisons": [
+    {
+      "case_id": "nominal_i0_g100",
+      "p6_case": "T_2850_z_z",
+      "same_class": true,
+      "delta_Q_W": 0.0,
+      "delta_min_SH_K": 0.0,
+      "matched": true
+    },
+    {
+      "case_id": "cold_i0_g100",
+      "p6_case": "T_2850_z_m2",
+      "same_class": true,
+      "delta_Q_W": 0.0,
+      "delta_min_SH_K": 0.0,
+      "matched": true
+    },
+    {
+      "case_id": "approach_i0_g100",
+      "p6_case": "T_2850_m2_p2",
+      "same_class": true,
+      "delta_Q_W": 0.0,
+      "delta_min_SH_K": 0.0,
+      "matched": true
+    },
+    {
+      "case_id": "lowflow_i0_g100",
+      "p6_case": "F_90_90",
+      "same_class": true,
+      "delta_Q_W": 0.0,
+      "delta_min_SH_K": 0.0,
+      "matched": true
+    }
+  ],
+  "contrasts": [
+    {
+      "case_id": "nominal_i0_g96",
+      "baseline": "nominal_i0_g100",
+      "baseline_status": "PASS",
+      "status": "PASS",
+      "delta_min_SH_K": -0.36833184755794957,
+      "delta_min_pinchE_K": -3.962767883566871,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "nominal_i0_g104",
+      "baseline": "nominal_i0_g100",
+      "baseline_status": "PASS",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -4.436133584911486,
+      "delta_min_pinchE_K": -0.5175192454489101,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "nominal_i1_g100",
+      "baseline": "nominal_i0_g100",
+      "baseline_status": "PASS",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -5.0070332234594135,
+      "delta_min_pinchE_K": -1.50872150952824,
+      "initial_inventory_delta_kg": 0.0,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "nominal_i1_g96",
+      "baseline": "nominal_i0_g100",
+      "baseline_status": "PASS",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -5.008511389493546,
+      "delta_min_pinchE_K": -4.4188327363025355,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "nominal_i1_g104",
+      "baseline": "nominal_i0_g100",
+      "baseline_status": "PASS",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -5.004835182842553,
+      "delta_min_pinchE_K": -0.5175213396920002,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "cold_i0_g96",
+      "baseline": "cold_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": 0.0026323233367974985,
+      "delta_min_pinchE_K": -1.4604782360559099,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "cold_i0_g104",
+      "baseline": "cold_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -1.9391507101451655e-08,
+      "delta_min_pinchE_K": 0.0007263578843303975,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "cold_i1_g100",
+      "baseline": "cold_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": 1.943452048198263e-06,
+      "delta_min_pinchE_K": 0.0007263571392304158,
+      "initial_inventory_delta_kg": 0.0,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "cold_i1_g96",
+      "baseline": "cold_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": 1.9293386912998256e-05,
+      "delta_min_pinchE_K": 0.0007263577062404103,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "cold_i1_g104",
+      "baseline": "cold_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -2.0529455500156724e-08,
+      "delta_min_pinchE_K": 0.0007263565891002521,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "approach_i0_g96",
+      "baseline": "approach_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": 1.5060104274766672e-09,
+      "delta_min_pinchE_K": -3.9787668882891603,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "approach_i0_g104",
+      "baseline": "approach_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -1.23233321580198,
+      "delta_min_pinchE_K": 1.4564112660187298,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "approach_i1_g100",
+      "baseline": "approach_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -4.99815666851691,
+      "delta_min_pinchE_K": -0.19356007957214016,
+      "initial_inventory_delta_kg": 0.0,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "approach_i1_g96",
+      "baseline": "approach_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -4.995201569889386,
+      "delta_min_pinchE_K": -3.93818583965924,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "approach_i1_g104",
+      "baseline": "approach_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -5.001391264543028,
+      "delta_min_pinchE_K": 1.4565500609896798,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "lowflow_i0_g96",
+      "baseline": "lowflow_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "PASS",
+      "delta_min_SH_K": 2.29994728279508,
+      "delta_min_pinchE_K": -1.27156399997255,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "lowflow_i0_g104",
+      "baseline": "lowflow_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -2.1434418456906297,
+      "delta_min_pinchE_K": -0.4914776247789501,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "lowflow_i1_g100",
+      "baseline": "lowflow_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -2.1558685904637382,
+      "delta_min_pinchE_K": -0.6994988426756601,
+      "initial_inventory_delta_kg": 0.0,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "lowflow_i1_g96",
+      "baseline": "lowflow_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -2.1558687948832453,
+      "delta_min_pinchE_K": -2.2476508354860703,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "lowflow_i1_g104",
+      "baseline": "lowflow_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -2.1555095981972823,
+      "delta_min_pinchE_K": -0.8433038517227303,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "cold_i1_g96_tight",
+      "baseline": "cold_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": 4.273102092597347e-06,
+      "delta_min_pinchE_K": 0.0007263577062404103,
+      "initial_inventory_delta_kg": 3.508964970500017e-05,
+      "inventory_matched": true
+    },
+    {
+      "case_id": "approach_i1_g104_tight",
+      "baseline": "approach_i0_g100",
+      "baseline_status": "FLAGGED",
+      "status": "FLAGGED",
+      "delta_min_SH_K": -5.001391203348246,
+      "delta_min_pinchE_K": 1.45674029818173,
+      "initial_inventory_delta_kg": 3.233889258599798e-05,
+      "inventory_matched": true
+    }
+  ],
+  "repeat_pairs": [
+    {
+      "case_id": "cold_i1_g96_tight",
+      "parent": "cold_i1_g96",
+      "delta_Q_W": 9.899849828798324e-09,
+      "delta_min_SH_K": 1.5020284820400909e-05,
+      "delta_min_pinchE_K": 0.0,
+      "delta_initial_mass_kg": 0.0,
+      "repeatable": true
+    },
+    {
+      "case_id": "approach_i1_g104_tight",
+      "parent": "approach_i1_g104",
+      "delta_Q_W": 8.260030881501734e-09,
+      "delta_min_SH_K": 6.119478260062372e-08,
+      "delta_min_pinchE_K": 0.00019023719205013556,
+      "delta_initial_mass_kg": 0.0,
+      "repeatable": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "case_id": "nominal_i0_g100",
+      "first_physical_cross_s": null,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "nominal_i0_g96",
+      "first_physical_cross_s": null,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "nominal_i0_g104",
+      "first_physical_cross_s": 0.23179757922266148,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "nominal_i1_g100",
+      "first_physical_cross_s": 0.010219596128966786,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "nominal_i1_g96",
+      "first_physical_cross_s": 0.010109055927553248,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "nominal_i1_g104",
+      "first_physical_cross_s": 0.010336482266756217,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "cold_i0_g100",
+      "first_physical_cross_s": 0.4904085057508862,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    },
+    {
+      "case_id": "cold_i0_g96",
+      "first_physical_cross_s": 3.1500000000000004,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    },
+    {
+      "case_id": "cold_i0_g104",
+      "first_physical_cross_s": 0.18213295830104564,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    },
+    {
+      "case_id": "cold_i1_g100",
+      "first_physical_cross_s": 0.008723887237851039,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    },
+    {
+      "case_id": "cold_i1_g96",
+      "first_physical_cross_s": 0.008641865973873793,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    },
+    {
+      "case_id": "cold_i1_g104",
+      "first_physical_cross_s": 0.008811514485853112,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    },
+    {
+      "case_id": "approach_i0_g100",
+      "first_physical_cross_s": 1.6244911685157684,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "approach_i0_g96",
+      "first_physical_cross_s": 0.6773455891277467,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "approach_i0_g104",
+      "first_physical_cross_s": 48.46164284084211,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "approach_i1_g100",
+      "first_physical_cross_s": 0.023853274582793845,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "approach_i1_g96",
+      "first_physical_cross_s": 0.023627535364334346,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "approach_i1_g104",
+      "first_physical_cross_s": 0.023922907522030266,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "lowflow_i0_g100",
+      "first_physical_cross_s": 0.2024101433978735,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "lowflow_i0_g96",
+      "first_physical_cross_s": null,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "lowflow_i0_g104",
+      "first_physical_cross_s": 0.1,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "lowflow_i1_g100",
+      "first_physical_cross_s": 0.010275402895094734,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "lowflow_i1_g96",
+      "first_physical_cross_s": 0.009720154555291185,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "lowflow_i1_g104",
+      "first_physical_cross_s": 0.010883918633717607,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    },
+    {
+      "case_id": "cold_i1_g96_tight",
+      "first_physical_cross_s": 0.007931742618869357,
+      "final_fault": 6,
+      "final_speed_rpm": 2700.0
+    },
+    {
+      "case_id": "approach_i1_g104_tight",
+      "first_physical_cross_s": 0.01898319661951674,
+      "final_fault": 0,
+      "final_speed_rpm": 2850.0
+    }
+  ],
+  "complete": true,
+  "scope": "Exploratory initialization and temporary area-gain intervention; modeled HX inventory only, not hardware charge or safety."
+}

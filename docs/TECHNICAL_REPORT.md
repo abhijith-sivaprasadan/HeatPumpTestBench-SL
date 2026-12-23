@@ -50,3 +50,7 @@ Obtain supervised bench access and safety procedures; calibrate and synchronize 
 ## P6 update — native operating-envelope characterization
 
 [Preregistered full campaign completed and independently audited](../evidence/host/P6/README.md): 42/42 completed, 24 PASS, 18 FLAGGED, zero errors. 18 of 35 unique primary conditions passed; seven repeat pairs met numerical criteria. 927,810 exported trace rows checked. Passing conditions delivered 7.252–8.316 kW and model shaft COP 5.027–5.680. All flagged cases began crossing a physical screen before the speed sweep, exposing limitations of inherited initialization and controls under fixed changed boundaries. No new hardware validation.
+
+## P7 diagnostic update
+
+[Executed and audited P7](../evidence/host/P7/README.md): 26/26 full simulations, 3 PASS, 23 FLAGGED, no execution errors. All P6 reference and tightened comparisons matched. The low-flow case recovered with inherited initialization and -4% temporary valve area gain; the explicit water target strategy failed all 12 primary cells, and cold/approach flags persisted. No validated startup, charge or hardware claims.

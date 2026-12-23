@@ -1,0 +1,34 @@
+[
+  {
+    "case_id": "nominal_i0_g100",
+    "rows": 17715,
+    "columns": 45,
+    "all_parsed_values_equal": true,
+    "pilot_sha256": "e596434497b2a531e4f1bd1189871dc844b38a5348c26ae0819af6d41cd7aadb",
+    "full_sha256": "e596434497b2a531e4f1bd1189871dc844b38a5348c26ae0819af6d41cd7aadb"
+  },
+  {
+    "case_id": "nominal_i1_g100",
+    "rows": 18738,
+    "columns": 45,
+    "all_parsed_values_equal": true,
+    "pilot_sha256": "8ed66a657ab66b129115a4b27a8d56ecb3a74dfabdd96c43fb20762722eac210",
+    "full_sha256": "8ed66a657ab66b129115a4b27a8d56ecb3a74dfabdd96c43fb20762722eac210"
+  },
+  {
+    "case_id": "cold_i0_g100",
+    "rows": 20714,
+    "columns": 45,
+    "all_parsed_values_equal": true,
+    "pilot_sha256": "af71f8286f92e043d511e7901bfd7246103fc59818187e9c23ce5c0e0212bab1",
+    "full_sha256": "af71f8286f92e043d511e7901bfd7246103fc59818187e9c23ce5c0e0212bab1"
+  },
+  {
+    "case_id": "cold_i1_g96",
+    "rows": 21589,
+    "columns": 45,
+    "all_parsed_values_equal": true,
+    "pilot_sha256": "02b3b47ac56f9ea19ca45d918b3d85461f9d514d5ae8ea8902afb85dae386dd9",
+    "full_sha256": "02b3b47ac56f9ea19ca45d918b3d85461f9d514d5ae8ea8902afb85dae386dd9"
+  }
+]
