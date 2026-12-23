@@ -1,0 +1,5 @@
+stage,component,decision_hit,decision_total,condition_hit,condition_total,mcdc_hit,mcdc_total
+baseline,Supervisor,33,33,44,58,15,29
+baseline,SafetyClassifier,7,7,10,10,5,5
+augmented,Supervisor,33,33,44,58,15,29
+augmented,SafetyClassifier,7,7,10,10,5,5

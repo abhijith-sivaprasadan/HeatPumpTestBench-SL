@@ -1,0 +1,21 @@
+{
+  "expected_baseline": 53,
+  "expected_extended": 112,
+  "baseline_pass": 53,
+  "extended_pass": 112,
+  "baseline_coverage_ok": true,
+  "augmented_coverage_ok": true,
+  "priority_masked_conditions": 14,
+  "unexplained_mcdc_gap": 0,
+  "native_attempted": 0,
+  "native_completed": 0,
+  "native_interface_pass": 0,
+  "native_physical_pass": 0,
+  "native_nominal_physical_ok": false,
+  "candidate_P5_gate": false,
+  "scope": "MIL structural coverage and synthetic fault response; no physical shutdown or hardware validation",
+  "known_blind_spots": 4,
+  "known_one_tick_exposure": 1,
+  "structural_gate": true,
+  "structural_only": true
+}

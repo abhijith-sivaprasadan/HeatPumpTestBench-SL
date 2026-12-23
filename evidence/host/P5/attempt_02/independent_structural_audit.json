@@ -1,0 +1,443 @@
+{
+  "baseline": 53,
+  "expanded": 112,
+  "raw_supervisor_mcdc": "15/29",
+  "priority_masked": 14,
+  "trace_rows": 66165,
+  "report_objectives_matched": 48,
+  "truth_table_rows": 128,
+  "objective_report_checks": [
+    {
+      "stage": "baseline",
+      "transition_id": 2,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 7463,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 2,
+      "condition_index": 2,
+      "condition": "demand==1",
+      "true_count": 6884,
+      "false_count": 579,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 2,
+      "condition_index": 3,
+      "condition": "now_s>=earliest",
+      "true_count": 58,
+      "false_count": 6826,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 4,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 1573,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 4,
+      "condition_index": 2,
+      "condition": "demand==0",
+      "true_count": 1,
+      "false_count": 1572,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 5,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 1572,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 5,
+      "condition_index": 2,
+      "condition": "demand==1",
+      "true_count": 1572,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 5,
+      "condition_index": 3,
+      "condition": "now_s-enter_t>=30",
+      "true_count": 50,
+      "false_count": 1522,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 5,
+      "condition_index": 4,
+      "condition": "flow_ok==1",
+      "true_count": 49,
+      "false_count": 1,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 6,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 1523,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 6,
+      "condition_index": 2,
+      "condition": "demand==1",
+      "true_count": 1523,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 6,
+      "condition_index": 3,
+      "condition": "now_s-enter_t>=30",
+      "true_count": 1,
+      "false_count": 1522,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 6,
+      "condition_index": 4,
+      "condition": "flow_ok==0",
+      "true_count": 1,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 8,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 2390,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 8,
+      "condition_index": 2,
+      "condition": "flow_ok==0",
+      "true_count": 14,
+      "false_count": 2376,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 9,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 2376,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 9,
+      "condition_index": 2,
+      "condition": "flow_ok==1",
+      "true_count": 2376,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 9,
+      "condition_index": 3,
+      "condition": "sh_ok==0",
+      "true_count": 1,
+      "false_count": 2375,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 10,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 2375,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 10,
+      "condition_index": 2,
+      "condition": "flow_ok==1",
+      "true_count": 2375,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 10,
+      "condition_index": 3,
+      "condition": "sh_ok==1",
+      "true_count": 2375,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 10,
+      "condition_index": 4,
+      "condition": "demand==0",
+      "true_count": 8,
+      "false_count": 2367,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 12,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 83,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "baseline",
+      "transition_id": 12,
+      "condition_index": 2,
+      "condition": "now_s-enter_t>=20",
+      "true_count": 1,
+      "false_count": 82,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 2,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 21579,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 2,
+      "condition_index": 2,
+      "condition": "demand==1",
+      "true_count": 20300,
+      "false_count": 1279,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 2,
+      "condition_index": 3,
+      "condition": "now_s>=earliest",
+      "true_count": 146,
+      "false_count": 20154,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 4,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 4189,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 4,
+      "condition_index": 2,
+      "condition": "demand==0",
+      "true_count": 3,
+      "false_count": 4186,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 5,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 4186,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 5,
+      "condition_index": 2,
+      "condition": "demand==1",
+      "true_count": 4186,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 5,
+      "condition_index": 3,
+      "condition": "now_s-enter_t>=30",
+      "true_count": 112,
+      "false_count": 4074,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 5,
+      "condition_index": 4,
+      "condition": "flow_ok==1",
+      "true_count": 111,
+      "false_count": 1,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 6,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 4075,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 6,
+      "condition_index": 2,
+      "condition": "demand==1",
+      "true_count": 4075,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 6,
+      "condition_index": 3,
+      "condition": "now_s-enter_t>=30",
+      "true_count": 1,
+      "false_count": 4074,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 6,
+      "condition_index": 4,
+      "condition": "flow_ok==0",
+      "true_count": 1,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 8,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 5813,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 8,
+      "condition_index": 2,
+      "condition": "flow_ok==0",
+      "true_count": 16,
+      "false_count": 5797,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 9,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 5797,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 9,
+      "condition_index": 2,
+      "condition": "flow_ok==1",
+      "true_count": 5797,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 9,
+      "condition_index": 3,
+      "condition": "sh_ok==0",
+      "true_count": 3,
+      "false_count": 5794,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 10,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 5794,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 10,
+      "condition_index": 2,
+      "condition": "flow_ok==1",
+      "true_count": 5794,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 10,
+      "condition_index": 3,
+      "condition": "sh_ok==1",
+      "true_count": 5794,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 10,
+      "condition_index": 4,
+      "condition": "demand==0",
+      "true_count": 33,
+      "false_count": 5761,
+      "mcdc_missing": false
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 12,
+      "condition_index": 1,
+      "condition": "critical==0",
+      "true_count": 559,
+      "false_count": 0,
+      "mcdc_missing": true
+    },
+    {
+      "stage": "augmented",
+      "transition_id": 12,
+      "condition_index": 2,
+      "condition": "now_s-enter_t>=20",
+      "true_count": 2,
+      "false_count": 557,
+      "mcdc_missing": false
+    }
+  ]
+}

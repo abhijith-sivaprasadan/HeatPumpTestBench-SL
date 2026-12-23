@@ -1,5 +1,5 @@
 # P5 — Structural coverage, priority and fault analysis
-Native campaign independently audited; structural campaign blocked on first attempt by a MATLAB-action chart API property. The corrected structural-only runner is ready for host verification. P4 remains frozen. Target MATLAB R2024b Update 9, Simulink, Stateflow, Simulink Coverage, Simscape Fluids and Simscape.
+Native and structural campaigns independently audited and scoped P5 gate closed using two complementary archives. See ../docs/P5_CLOSEOUT.md. The first structural attempt hit a MATLAB-action chart API compatibility problem; the corrected retry passed. P4 remains frozen. Target MATLAB R2024b Update 9, Simulink, Stateflow, Simulink Coverage, Simscape Fluids and Simscape.
 
 ## Run
 From repository root, after saving unrelated models:

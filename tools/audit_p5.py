@@ -40,6 +40,41 @@ def audit(path, structural_only=False, native_only=False):
                 text=re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>',' ',read(stage+'_coverage.html').decode(errors='replace'))))
                 assert '(15/29)' in text and '(44/58)' in text and '(33/33)' in text and '(5/5)' in text
                 assert read(stage+'_coverage.cvt')
+            # Match every uncovered condition and MC/DC objective directly to the
+            # named compound guard in each native HTML report, not only totals.
+            report_checks=[]
+            for stage in ['baseline','augmented']:
+                raw=read(stage+'_coverage.html').decode(errors='replace')
+                rows=[re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>',' ',r))).strip()
+                      for r in re.findall(r'<tr\b.*?</tr>',raw,re.S|re.I)]
+                for tid,g in guard.groupby('transition_id',sort=False):
+                    if len(g)==1: continue
+                    label=g.guard.iloc[0]
+                    indices=[i for i,row in enumerate(rows) if row==label]
+                    assert len(indices)==1,(stage,label,indices)
+                    i=indices[0]; n=len(g)
+                    assert rows[i-1]=='Decision/Condition True Out False Out'
+                    assert rows[i-n-2]=='Description True False'
+                    for k,r in enumerate(g.itertuples(index=False)):
+                        cond=rows[i-n-1+k]; mc=rows[i+1+k]
+                        name,hit_true,hit_false=cond.rsplit(' ',2)
+                        assert mc.startswith(name+' '),(stage,label,cond,mc)
+                        missing=bool(r.false_masked)
+                        assert int(hit_true)>0 and (int(hit_false)==0)==missing
+                        assert ('(' in mc[len(name):])==missing,(stage,label,mc)
+                        report_checks.append(dict(stage=stage,transition_id=int(tid),condition_index=k+1,condition=name,true_count=int(hit_true),false_count=int(hit_false),mcdc_missing=missing))
+            assert sum(x['mcdc_missing'] for x in report_checks)==28
+            truth=df('guard_truth_table.csv')
+            assert len(truth)==128
+            for state,g in guard.groupby('source',sort=False):
+                tab=truth[truth.state==state] if 'state' in truth else truth[truth.source==state]
+                B=np.array([[int(v) for v in f'{i:05b}'] for i in range(32)])
+                assert np.array_equal(tab[['safe','demand','timer','flow','sh']].to_numpy(),B)
+                winner=np.zeros(32,dtype=int)
+                for tid,gg in g.groupby('transition_id',sort=False):
+                    p=gg.predicate.to_numpy();P=B[:,abs(p)-1].copy();P[:,p<0]=1-P[:,p<0]
+                    winner[(winner==0)&P.all(axis=1)]=tid
+                assert np.array_equal(tab.winning_transition,winner)
             trace_rows=0
             for n in R.case_id:
                 t=df(n+'_trace.csv');trace_rows+=len(t)
@@ -57,7 +92,7 @@ def audit(path, structural_only=False, native_only=False):
                 elif n=='precheck_low_SH_entry':assert t.loc[150,'permit']==1 and t.loc[151,'fault']==6 and t.loc[151,'permit']==0
             if structural_only:
                 assert S['structural_gate']
-                return dict(baseline=53,expanded=112,raw_supervisor_mcdc='15/29',priority_masked=14,trace_rows=trace_rows)
+                return dict(baseline=53,expanded=112,raw_supervisor_mcdc='15/29',priority_masked=14,trace_rows=trace_rows,report_objectives_matched=len(report_checks),truth_table_rows=128,objective_report_checks=report_checks)
         N=df('native_cases.csv');P=df('native_plan.csv');assert len(N)==7 and list(N.case_id)==list(P.case_id)
         sat=pd.read_csv(ROOT/'P3/3.3/reference/saturation.csv');physical=[]
         for d,r in zip(P.itertuples(index=False),N.itertuples(index=False)):

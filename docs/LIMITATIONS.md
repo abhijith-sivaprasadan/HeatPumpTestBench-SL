@@ -4,6 +4,6 @@
 - HX: fixed-pressure 102-run rating verification is separate from native dynamic HX model-form discrepancies; no hardware calibration.
 - Inventory: modeled refrigerant mass consistency only; no physical charge or omitted volumes. Independent stored energy not reconstructed.
 - Control: P3.3 provisional gains, fixed water boundaries, no actuator lag, no physical measurements; six-run scoped campaign passed; wider control robustness and hardware validation remain open.
-- Coverage: supervisor MC/DC 15/29; unmet conditions must be assessed, not waived. No claim of safety certification or comprehensive Simulink Design Verifier.
+- Coverage: supervisor MC/DC 15/29; P5 reconciled 14 priority-masked objectives without exclusions. Four stuck-normal blind spots and one sample of low-superheat permit at precheck expiry remain open design limitations. No claim of safety certification or comprehensive Simulink Design Verifier.
 - COP: shaft-only ratio where stated; no motor/auxiliary/system efficiency claim.
 - No Bosch data, specifications or affiliation. Experimental lab campaign still required with appropriate supervision and safety procedures.

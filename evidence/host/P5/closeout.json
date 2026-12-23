@@ -1,0 +1,17 @@
+{
+  "p5_scoped_gate": true,
+  "baseline": 53,
+  "expanded": 112,
+  "native_interface": 7,
+  "native_physical_pass": 7,
+  "trace_rows": 213103,
+  "raw_supervisor_mcdc": "15/29",
+  "priority_masked": 14,
+  "known_blind_spots": 4,
+  "known_one_tick_exposure": 1,
+  "scope": "Model-in-the-loop, synthetic faults and positive-speed derating only. Not hardware or safety certification.",
+  "evidence": [
+    "attempt_01",
+    "attempt_02"
+  ]
+}
