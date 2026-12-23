@@ -1,0 +1,12 @@
+case_id,group,rpm,sink_delta_K,source_delta_K,cond_flow_factor,evap_flow_factor,ramp_start_s,ramp_duration_s,RelTol,MaxStep_s,stop_s,parent
+nominal_fixed,fixed,2850,0,0,1,1,240,90,1e-06,0.05,420,
+nominal_controlled,control,2850,0,0,1,1,240,90,1e-06,0.05,420,nominal_fixed
+nominal_restart,restart,2850,0,0,1,1,240,90,1e-06,0.05,420,nominal_controlled
+cold_90,ramp,2850,0,-2,1,1,240,90,1e-06,0.05,420,
+cold_30,ramp,2850,0,-2,1,1,240,30,1e-06,0.05,420,
+approach_90,ramp,2850,-2,2,1,1,240,90,1e-06,0.05,420,
+approach_30,ramp,2850,-2,2,1,1,240,30,1e-06,0.05,420,
+lowflow_90,ramp,2850,0,0,0.9,0.9,240,90,1e-06,0.05,420,
+lowflow_30,ramp,2850,0,0,0.9,0.9,240,30,1e-06,0.05,420,
+cold_90_tight,tight,2850,0,-2,1,1,240,90,1e-08,0.01,420,cold_90
+approach_90_tight,tight,2850,-2,2,1,1,240,90,1e-08,0.01,420,approach_90

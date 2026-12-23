@@ -1,0 +1,14 @@
+{
+  "prior_inventory_sha256": "7b2bcfe973067bfbd9eff0f2e4e6c4d4e0b589c5dc96e2c041f95cc3fd28eb10",
+  "prior_internal_log_inventory_sha256": "cc84c90ff788bf518c19d0643ab8ed2f537b90ecf02c2cf29bb0438947fc5622",
+  "checked_internal_log_paths": 52,
+  "p7_source_trace_sha256": "e596434497b2a531e4f1bd1189871dc844b38a5348c26ae0819af6d41cd7aadb",
+  "p7_seed_window_rows": 1774,
+  "p7_seed_Q_span_W": 0.0007266715620062314,
+  "p7_seed_SH_span_K": 2.1614579395645706e-05,
+  "p7_seed_pressure_span_Pa": {
+    "p1": 0.005455130129121244,
+    "p2": 0.07776925095822662
+  },
+  "scope": "Prior host evidence contracts; not P8 execution"
+}
