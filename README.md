@@ -28,6 +28,10 @@ See [P5 closeout](docs/P5_CLOSEOUT.md), [P4 executed results](evidence/host/P4/R
 
 Explore the [complete atlas](docs/RESULTS_GALLERY.md) for numerical convergence, component comparisons, feedback, boundary failures and structural coverage.
 
+## P6 — Native operating-envelope characterization (execution pending)
+
+[Experiment plan and runner](P6/README.md): 35 primary operating conditions plus seven numerical/hold repeats. Automated temperature/speed and water-flow maps, explicit feasibility screens, independently audited host traces. P6 is prepared, not yet executed; the P1–P5 closeout is unchanged.
+
 ## Architecture
  
 ```mermaid
