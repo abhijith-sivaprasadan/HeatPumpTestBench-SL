@@ -3,7 +3,7 @@
  
 Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MATLAB R2024b Update 9, Simulink, Stateflow and Simscape Fluids to explore a synthetic nominal ~8 kW water-to-water vapor-compression heat pump. It is not a Bosch model, certified safety controller, experimental dataset, or production-ready appliance. AI-assisted implementation and documentation; host simulations executed on the author's MATLAB installation.
  
-## Current milestone — P4 closed within tested simulation scope
+## Current milestone — P5 prepared; P4 closed within tested simulation scope
  
 | Phase | Evidence-backed outcome |
 |---|---|
@@ -12,6 +12,7 @@ Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MAT
 | P3.1 | Six native inner-loop trials executed; nominal/speed-change and gain-loss feedback screens passed, feedforward-only gain-loss screen did not |
 | P3.2a | 53/53 standalone differential tests; 1,250/1,250 direct classifier cases; supervisor decision 33/33; MC/DC 15/29 |
 | P3.2b–d | Native model integrated with supervisory commands and coordinated valve map; 6/9 P3.2d screens passed; three boundary scenarios flagged |
+| P5 | Structural coverage and fault characterization campaign prepared: 165 coverage cases and seven native fault-interface runs; host execution pending. |
 | P4 | 59/59 requirement-tagged Simulink Test cases, 177/177 custom criteria, expected checker failure, 1,250/1,250 direct classifier cases. Independent audit of 220,765 trace rows and internal Test Manager result XML passed. |
 | P3.3 | Outer capacity and condenser water outlet temperature control implemented; 8/8 standalone assertions; corrected native campaign 6/6 complete, 5/5 acceptance tests plus one reference; all preregistered screens passed |
  
@@ -41,11 +42,11 @@ The model is hot-running; commissioning bypass and restricted derate are not cer
 Clone or download the repository. Open MATLAB R2024b with required products, close previously saved models, and run from the project root:
  
 ```matlab
-cd('P4')
-run('RUN_P4.m')
+cd('P5')
+run('RUN_P5.m')
 ```
  
-The P4 runner generates Test Manager files, models, traces, results, reports and a ZIP. See [P4 runner README](P4/README.md). The frozen, independently audited P3.3 result can be reproduced separately using [P3.3 runner README](P3/3.3/README.md). To repeat the executed supervisory and boundary campaigns, use `P3/3.2a/RUN_P32A.m` and `P3/3.2d/RUN_P32D.m` after changing into the corresponding folder. Each phase retains its own reference files and source, rather than a silently modified shared model.
+The [P5 runner](P5/README.md) generates structural coverage reports, fault characterization traces, and a ZIP. The frozen P4 runner (separate) generates Test Manager files, models, traces, results, reports and a ZIP. See [P4 runner README](P4/README.md). The frozen, independently audited P3.3 result can be reproduced separately using [P3.3 runner README](P3/3.3/README.md). To repeat the executed supervisory and boundary campaigns, use `P3/3.2a/RUN_P32A.m` and `P3/3.2d/RUN_P32D.m` after changing into the corresponding folder. Each phase retains its own reference files and source, rather than a silently modified shared model.
  
 MATLAB execution was on the author’s R2024b host. A Python evidence audit (not a simulator) can be run at repository root:
  
@@ -61,6 +62,7 @@ python tools/audit_p3.py
 - `P2/`: staged thermodynamic/component/plant work, selected source and evidence.
 - `P3/`: inner-loop, supervisor, coordination and outer-loop source.
 - `P4/`: automated Simulink Test test generation, requirements mapping and assessments (host executed and independently audited).
+- `P5/`: structural coverage, transition priority, sensor fault and native interface characterization (host pending).
 - `evidence/host/`: selected original host results, including unsuccessful cases and archive hashes.
 - `docs/`: milestone status, open risks and planned tests.
  

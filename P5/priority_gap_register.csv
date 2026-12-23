@@ -1,0 +1,15 @@
+transition_id,source,destination,condition_index,predicate,preempting_transition,reason
+2,Standby,Precheck,1,safe,1,critical fault first
+4,Precheck,Standby,1,safe,3,critical fault first
+5,Precheck,Heating,1,safe,3,critical fault first
+5,Precheck,Heating,2,demand,4,cancellation first
+6,Precheck,FaultLatched,1,safe,3,critical fault first
+6,Precheck,FaultLatched,2,demand,4,cancellation first
+6,Precheck,FaultLatched,4,not flow_ok,5,healthy flow transition first when timer true
+8,Heating,FaultLatched,1,safe,7,critical fault first
+9,Heating,FaultLatched,1,safe,7,critical fault first
+9,Heating,FaultLatched,2,flow_ok,8,flow failure first
+10,Heating,Postrun,1,safe,7,critical fault first
+10,Heating,Postrun,2,flow_ok,8,flow failure first
+10,Heating,Postrun,3,sh_ok,9,low superheat first
+12,Postrun,Standby,1,safe,11,critical fault first
