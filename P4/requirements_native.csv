@@ -1,0 +1,8 @@
+requirement,case_id,acceptance
+A01,capacity_nominal,MAE <=75 W in both P3 hold windows plus digital and physical screens
+A02,temperature_nominal,MAE <=0.05 K in both P3 hold windows plus digital and physical screens
+A03,warm_sink_open_loop,Reference only: finite errors and physical/digital screens
+A03,warm_sink_feedback,MAE <=75 W in both windows and >=50 percent mean error reduction relative to comparator
+A04,capacity_unreachable,Expected shortfall >75 W with speed at 2700 rpm and integrator magnitude <=250 rpm
+A05,capacity_refined,Nominal tracking plus nominal/refined minimum SH difference <=0.2 K and final capacity difference <=20 W
+N01,wrong_permit,Intentional test failure on exactly one output row at 150 s with correct input and no warning
