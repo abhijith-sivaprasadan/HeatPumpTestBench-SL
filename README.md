@@ -36,6 +36,10 @@ Explore the [complete atlas](docs/RESULTS_GALLERY.md) for numerical convergence,
 
 ![P6 native nominal speed comparison](evidence/host/P6/derived_figures/nominal_speed.png)
 
+## P7 — Initialization and valve-area diagnostics (execution pending)
+
+[Prepared experiment](P7/README.md): 24 factorial conditions plus two tighter repeats to diagnose the early physical crossings from P6. It preserves the same plant and locked P6 screens; new host results are pending.
+
 ## Architecture
  
 ```mermaid
