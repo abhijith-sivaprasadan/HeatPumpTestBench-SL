@@ -3,7 +3,7 @@
  
 Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MATLAB R2024b Update 9, Simulink, Stateflow and Simscape Fluids to explore a synthetic nominal ~8 kW water-to-water vapor-compression heat pump. It is not a Bosch model, certified safety controller, experimental dataset, or production-ready appliance. AI-assisted implementation and documentation; host simulations executed on the author's MATLAB installation.
  
-## Portfolio snapshot — P1–P5 closed within tested simulation scope
+## Portfolio snapshot — P1–P6 closed within tested simulation scope
 
 [Visual results atlas — 15 figures](docs/RESULTS_GALLERY.md) · [Technical closeout](docs/TECHNICAL_REPORT.md) · [Recruiter overview](docs/PORTFOLIO.md) · [Traceability matrix](docs/TRACEABILITY.csv) · [Release audit](docs/RELEASE_AUDIT.md)
  
@@ -28,9 +28,13 @@ See [P5 closeout](docs/P5_CLOSEOUT.md), [P4 executed results](evidence/host/P4/R
 
 Explore the [complete atlas](docs/RESULTS_GALLERY.md) for numerical convergence, component comparisons, feedback, boundary failures and structural coverage.
 
-## P6 — Native operating-envelope characterization (execution pending)
+## P6 — Native operating-envelope characterization (executed and audited)
 
-[Experiment plan and runner](P6/README.md): 35 primary operating conditions plus seven numerical/hold repeats. Automated temperature/speed and water-flow maps, explicit feasibility screens, independently audited host traces. P6 is prepared, not yet executed; the P1–P5 closeout is unchanged.
+[Experiment plan and runner](P6/README.md) · [P6 results and audit](evidence/host/P6/README.md). All 42 runs completed: 24 PASS, 18 FLAGGED, zero errors; 927,810 trace rows audited and seven repeatability comparisons passed. Of 35 unique primary conditions, 18 passed. All flagged cases crossed a physical screen within the first 2.5 seconds, before the speed sweep. Scope is the sampled hot-running model, not an appliance-certified envelope.
+
+![P6 native feasibility map](evidence/host/P6/derived_figures/feasibility.png)
+
+![P6 native nominal speed comparison](evidence/host/P6/derived_figures/nominal_speed.png)
 
 ## Architecture
  

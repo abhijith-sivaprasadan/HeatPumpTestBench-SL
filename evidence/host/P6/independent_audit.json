@@ -1,0 +1,100 @@
+{
+  "pilot": false,
+  "expected": 42,
+  "attempted": 42,
+  "counts": {
+    "PASS": 24,
+    "FLAGGED": 18
+  },
+  "trace_rows": 927810,
+  "nominal_anchor_ok": true,
+  "pairs": [
+    {
+      "case_id": "T_3000_z_z_tight",
+      "parent": "T_3000_z_z",
+      "status": "PASS",
+      "parent_status": "PASS",
+      "classification_match": true,
+      "delta_Q_W": 7.670678314752877e-09,
+      "delta_COP": 4.9897863618753036e-12,
+      "delta_hold_SH_K": 0.0,
+      "delta_min_SH_K": 0.0,
+      "repeatability_screen": true
+    },
+    {
+      "case_id": "T_2700_z_z_tight",
+      "parent": "T_2700_z_z",
+      "status": "PASS",
+      "parent_status": "PASS",
+      "classification_match": true,
+      "delta_Q_W": 2.839442458935082e-09,
+      "delta_COP": 1.9202417433916708e-12,
+      "delta_hold_SH_K": 3.3928415632544784e-13,
+      "delta_min_SH_K": 0.00019896584801948336,
+      "repeatability_screen": true
+    },
+    {
+      "case_id": "T_2850_z_z_tight",
+      "parent": "T_2850_z_z",
+      "status": "PASS",
+      "parent_status": "PASS",
+      "classification_match": true,
+      "delta_Q_W": 4.1000021155923605e-09,
+      "delta_COP": 2.8199664825478976e-12,
+      "delta_hold_SH_K": 1.5010215292932116e-13,
+      "delta_min_SH_K": 0.0,
+      "repeatability_screen": true
+    },
+    {
+      "case_id": "T_2850_p2_z_tight",
+      "parent": "T_2850_p2_z",
+      "status": "PASS",
+      "parent_status": "PASS",
+      "classification_match": true,
+      "delta_Q_W": 5.169567884877324e-09,
+      "delta_COP": 3.530509218307998e-12,
+      "delta_hold_SH_K": 3.9968028886505635e-14,
+      "delta_min_SH_K": 3.166471283000405e-05,
+      "repeatability_screen": true
+    },
+    {
+      "case_id": "T_2850_z_m2_tight",
+      "parent": "T_2850_z_m2",
+      "status": "FLAGGED",
+      "parent_status": "FLAGGED",
+      "classification_match": true,
+      "delta_Q_W": 9.210452844854444e-09,
+      "delta_COP": 6.10000938650046e-12,
+      "delta_hold_SH_K": 3.7501252103666616e-14,
+      "delta_min_SH_K": 1.5765238000481352e-08,
+      "repeatability_screen": true
+    },
+    {
+      "case_id": "T_3000_z_z_long",
+      "parent": "T_3000_z_z",
+      "status": "PASS",
+      "parent_status": "PASS",
+      "classification_match": true,
+      "delta_Q_W": 0.0,
+      "delta_COP": 0.0,
+      "delta_hold_SH_K": 2.042810365310288e-14,
+      "delta_min_SH_K": 0.0,
+      "repeatability_screen": true
+    },
+    {
+      "case_id": "T_2850_p2_z_long",
+      "parent": "T_2850_p2_z",
+      "status": "PASS",
+      "parent_status": "PASS",
+      "classification_match": true,
+      "delta_Q_W": 0.0,
+      "delta_COP": 9.769962616701378e-15,
+      "delta_hold_SH_K": 0.0,
+      "delta_min_SH_K": 0.0,
+      "repeatability_screen": true
+    }
+  ],
+  "all_pairs_repeatable": true,
+  "full_matrix_executed": true,
+  "scope": "CSV arithmetic/trace audit; review original warnings and native traces before scoped claims; no hardware validity"
+}

@@ -1,0 +1,12 @@
+{
+  "build_ok": true,
+  "pilot_only": false,
+  "expected": 42,
+  "attempted": 42,
+  "pass": 24,
+  "flagged": 18,
+  "errors": 0,
+  "complete_campaign": true,
+  "qualification_pending_independent_audit": true,
+  "scope": "Fixed-boundary hot-running native plant with existing predictor and inner loop; no hardware, charge, safety, steady-storage validation"
+}

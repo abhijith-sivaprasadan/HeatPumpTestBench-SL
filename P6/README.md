@@ -1,6 +1,6 @@
 # P6 — Native operating-envelope characterization
 
-**Implementation prepared; host execution pending.** No new P6 plant results yet. P1–P5 evidence is unchanged. P6 is an exploratory, verification-led map of the same synthetic R134a water-to-water native plant. This is not a product operating envelope, physical appliance qualification, Bosch data, or safe operating recommendations.
+**Executed and independently audited: 42/42 completed, 24 PASS, 18 FLAGGED, seven repeatability comparisons passed.** See [executed P6 evidence](../evidence/host/P6/README.md). P1–P5 evidence is unchanged. P6 is an exploratory, verification-led map of the same synthetic R134a water-to-water native plant. This is not a product operating envelope, physical appliance qualification, Bosch data, or safe operating recommendations.
 
 ## Run on MATLAB R2024b Update 9
 
@@ -60,4 +60,4 @@ Independent audit recalculates traces, screens, repeat comparisons and nominal a
 
 ## Preparation checks
 
-Plan schema and factorial/repeat construction passed in Python; inherited SLX hash and key logged signal/block strings checked. Independent arithmetic was exercised on the archived P3.3 unreachable-capacity trace (27,016 unique exported timestamps after last-row deduplication of the older 15-digit export; capacity 7369.5266 W, normalized mean residual 4.72e-6, screens coherent). This is a software preflight on an existing **P3.3** result, not a P6 result. No MATLAB installation available in this preparation environment; configuration and plots require the host pilot.
+Plan schema and factorial/repeat construction passed in Python; inherited SLX hash and key logged signal/block strings checked. Independent arithmetic was exercised on the archived P3.3 unreachable-capacity trace (27,016 unique exported timestamps after last-row deduplication of the older 15-digit export; capacity 7369.5266 W, normalized mean residual 4.72e-6, screens coherent). This is a software preflight on an existing **P3.3** result, not a P6 result. No MATLAB installation available in this preparation environment; configuration and plots were subsequently executed in the full author-host campaign.

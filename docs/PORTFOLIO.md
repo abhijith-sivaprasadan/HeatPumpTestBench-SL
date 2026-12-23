@@ -26,3 +26,7 @@ Independent virtual appliance test bench, synthetic nominal ~8 kW water-to-water
 Four stuck-normal blind spots, one-tick precheck exposure, cold-source wet inlet and physical startup/shutdown are explicitly open. Native fault tests used sensor-signal injection and positive-speed derating, not hardware failure. Next steps: supervised lab measurements, calibration and uncertainty, validation on independent data, actuator dynamics and hardware-in-the-loop. This project demonstrates virtual test development, not appliance certification or hands-on heat pump commissioning.
 
 Full [technical report](TECHNICAL_REPORT.md), [traceability](TRACEABILITY.csv), [P5 closeout](P5_CLOSEOUT.md), and [limitations](LIMITATIONS.md).
+
+## P6 update — native operating-envelope characterization
+
+[Preregistered full campaign completed and independently audited](../evidence/host/P6/README.md): 42/42 completed, 24 PASS, 18 FLAGGED, zero errors. 18 of 35 unique primary conditions passed; seven repeat pairs met numerical criteria. 927,810 exported trace rows checked. Passing conditions delivered 7.252–8.316 kW and model shaft COP 5.027–5.680. All flagged cases began crossing a physical screen before the speed sweep, exposing limitations of inherited initialization and controls under fixed changed boundaries. No new hardware validation.

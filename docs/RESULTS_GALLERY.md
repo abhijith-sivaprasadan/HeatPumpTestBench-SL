@@ -98,3 +98,15 @@ python tools/audit_release.py
 ```
 
 All figures use checked-in data, not generated demonstration trajectories. Three additional public derivative tables preserve selected columns of the original host evidence; their archive/member hashes and selection rules are documented in [plot derivations](../evidence/derived/plot_derivations.json). The two P5 1-second traces are last-logged-sample selections, not interpolated values; use full host archives for event timing assertions. Full independent qualification evidence and limitations are in the [technical closeout](TECHNICAL_REPORT.md) and [release audit](RELEASE_AUDIT.md). Figure regeneration does not rerun MATLAB.
+
+## P6 — Executed native operating envelope
+
+[Complete P6 results, diagnostics and all 15 additional figures](../evidence/host/P6/README.md). 42 completed runs, 24 PASS and 18 FLAGGED; all 927,810 trace rows independently audited.
+
+![Discrete feasibility map](../evidence/host/P6/derived_figures/feasibility.png)
+
+![Nominal speed sweep](../evidence/host/P6/derived_figures/nominal_speed.png)
+
+![Initial physical-screen crossings](../evidence/host/P6/derived_figures/initialization.png)
+
+All early crossings precede speed sweep; no continuous envelope or hardware qualification claim. The 12 original host figures are kept separately.

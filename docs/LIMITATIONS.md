@@ -7,3 +7,5 @@
 - Coverage: supervisor MC/DC 15/29; P5 reconciled 14 priority-masked objectives without exclusions. Four stuck-normal blind spots and one sample of low-superheat permit at precheck expiry remain open design limitations. No claim of safety certification or comprehensive Simulink Design Verifier.
 - COP: shaft-only ratio where stated; no motor/auxiliary/system efficiency claim.
 - No Bosch data, specifications or affiliation. Experimental lab campaign still required with appropriate supervision and safety procedures.
+
+- P6: 17 of 35 primary conditions flagged. All initial physical crossings occurred within 2.5 s, before the commanded speed sweep; eight flagged runs recovered endpoint physical screens, ten did not (including one tight repeat). Distinguish inherited initialization exposure from steady operating feasibility; alternative initialization and dynamic startup remain open. Negative terminal approach proxies need a resolved HX-model diagnostic, not interpretation as measured pinch.

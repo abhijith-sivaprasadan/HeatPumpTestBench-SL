@@ -26,6 +26,11 @@ def main():
     assert len(s)==165 and all(x['status']=='PASS' and int(x['mismatch_rows'])==0 and int(x['warnings'])==0 for x in s)
     assert len(n)==7 and all(x['interface_ok']==x['physical_ok']=='1' for x in n)
     assert p5['p5_scoped_gate'] and p5['trace_rows']==213103 and p5['raw_supervisor_mcdc']=='15/29'
+    p6=summary('evidence/host/P6/independent_audit.json');p6r=rows('evidence/host/P6/cases.csv')
+    assert len(p6r)==42 and p6['trace_rows']==927810 and p6['all_pairs_repeatable'] and p6['nominal_anchor_ok'] and p6['full_matrix_executed']
+    assert p6['counts']=={'PASS':24,'FLAGGED':18}
+    assert sum(x['status']=='PASS' for x in p6r)==24
+    for d in summary('evidence/host/P6/public_hashes.json'):assert sha(R/'evidence/host/P6'/d['path'])==d['sha256'],d['path']
     refs=rows('docs/TRACEABILITY.csv')
     assert len(refs)==len({(x['phase'],x['case_id']) for x in refs})
     for x in refs:assert (R/x['evidence']).is_file(),x

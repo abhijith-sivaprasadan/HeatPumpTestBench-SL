@@ -1,0 +1,110 @@
+[
+  {
+    "path": "archive_members.json",
+    "sha256": "98a4262c3d6386ae606e27cbba2257172c505392258f6288d8c7f77f49d51525"
+  },
+  {
+    "path": "cases.csv",
+    "sha256": "8b876adf4f607393c7c9e3fbb273b67f335926543dbd2cf84ab08f75b75cdd99"
+  },
+  {
+    "path": "derived/F_90_90_initial_12s.csv",
+    "sha256": "9baf5911e32e5fc8716326b3a244a28762ddc058201296aa8a5b6825f121bdeb"
+  },
+  {
+    "path": "derived/T_2850_m2_m2_initial_12s.csv",
+    "sha256": "8cb716122055d9d3d38876b96db3d3c99f02bac261268ddcec161b0aa291d3d0"
+  },
+  {
+    "path": "derived/T_2850_m2_p2_initial_12s.csv",
+    "sha256": "3af1ee12611489039bef4b1bab0819e19070f9d9cf21f65dfaa959dc97f0229a"
+  },
+  {
+    "path": "derived/T_2850_z_m2_initial_12s.csv",
+    "sha256": "f8c8b31479c47165e4ec99e585d60c7c7651f9add6cedda4a037f00b2bb7eecf"
+  },
+  {
+    "path": "derived/T_2850_z_z_initial_12s.csv",
+    "sha256": "896250a9a8c3cef3b4b1d32a3cb7070cfb4fa2b546e25607eb9e74b5602e23a0"
+  },
+  {
+    "path": "derived/diagnostics.csv",
+    "sha256": "e831d62487effcfc0389a08da6ae3830a1ad9ba7ce6dec188dcfbf20c0acb800"
+  },
+  {
+    "path": "derived_figures/feasibility.png",
+    "sha256": "778247de7d0b9cac6e7347eb20692a23c8137ea1e166414b40d6de75c1016237"
+  },
+  {
+    "path": "derived_figures/initialization.png",
+    "sha256": "8ed061136a5a12009bfc77591292027ad322a6eeb5f0361b3a9cd1556a9a355d"
+  },
+  {
+    "path": "derived_figures/nominal_speed.png",
+    "sha256": "39188d8ec0e5827b0255e74ca80c852b490584ede1f98603a13b69da8075f631"
+  },
+  {
+    "path": "figures/native_transients.png",
+    "sha256": "0f0915cf427efa22cb0f3c253d12eb18799b36c8f215aaf85dc470cde362462d"
+  },
+  {
+    "path": "figures/repeatability.png",
+    "sha256": "c8dc320bfa6c684eb34e7e117a2f1ae62cdf08cd92ae7c3ba7b2ee68233129a8"
+  },
+  {
+    "path": "figures/screen_breakdown.png",
+    "sha256": "a4f27b0d21a860a56265afbee3f4779b930cd4360934e3ef4246ac799c42fc61"
+  },
+  {
+    "path": "figures/temperature_01_shaft_COP.png",
+    "sha256": "98d236d934b0c96536b6384ba3161bb943564af8a9d176edfe363beb2892b087"
+  },
+  {
+    "path": "figures/temperature_02_mean_Qc_W.png",
+    "sha256": "d51576245a77d37c8830a81b872cce3cb3e3d10de7bdf925ba92f75f3d4be7cd"
+  },
+  {
+    "path": "figures/temperature_03_mean_pressure_ratio.png",
+    "sha256": "6fb94e636ee748dabdef7eb6ab20101cf58a38a4e2d3f3165ceae471f5b2f994"
+  },
+  {
+    "path": "figures/temperature_04_mean_SH_K.png",
+    "sha256": "b10fa4f76318d965754bf586db12db5ebd00d3346f2aeca447fe4f47dd75327f"
+  },
+  {
+    "path": "figures/temperature_05_mean_SC_K.png",
+    "sha256": "75d1fd484dfdea6d1e74700030ce039568442aea8e680ba96e1d381b7b12f238"
+  },
+  {
+    "path": "figures/temperature_06_mean_discharge_K.png",
+    "sha256": "b48ce6f8ff6c7660c614861366dcd8e2bd860fc61b37bfd518cc0035725e4c2d"
+  },
+  {
+    "path": "figures/temperature_07_mean_area_m2.png",
+    "sha256": "f2f3528b8247bbd01a62985fe4380896158d8d7d0e257e9c7b5cee2a48464d95"
+  },
+  {
+    "path": "figures/temperature_08_min_SH_K.png",
+    "sha256": "b5f2f21afbbd9db91a6c41c5d2bab67517cfbedbd3c395813db86d2e810af1c0"
+  },
+  {
+    "path": "figures/water_flow_maps.png",
+    "sha256": "b7c47ac52f0257ef1017baa6c0fb539523ec315948b2d47d4a70be92a813a2a6"
+  },
+  {
+    "path": "independent_audit.json",
+    "sha256": "a2d5064b058e68c3cda1fc9294b9dc4eca3cb28123b1d56ba413c2b9f09d29bf"
+  },
+  {
+    "path": "original_archive.sha256",
+    "sha256": "d06309e7d5b6906ddb1339a48740238dbb4ddc435639cf964d43c8847e01931d"
+  },
+  {
+    "path": "plan.csv",
+    "sha256": "1efd045da678a957dc18afb0afde6703d1924c566d935a0358c11f3a856b8028"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "8e9249b2d3d22164655be70ad27b6d82fc261ba74b153cd50dfdb48aa58a4dd0"
+  }
+]
