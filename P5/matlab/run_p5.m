@@ -1,4 +1,5 @@
-function run_p5(root)
+function run_p5(root,structuralOnly)
+if nargin<2,structuralOnly=false;end
 repo=fileparts(root);old=path;oldfolder=pwd;restore=onCleanup(@()restore_env(old,oldfolder)); %#ok<NASGU>
 id=strrep(char(java.util.UUID.randomUUID),'-','_');folder=fullfile(root,'results',['run_' id]);mkdir(folder);cd(folder);
 diary(fullfile(folder,'console.txt'));clean=onCleanup(@()diary('off')); %#ok<NASGU>
@@ -39,6 +40,7 @@ try
   end
   R=[R;table(case_id,group,status,message,mismatch_rows,first_mismatch_s,warnings)];writetable(R,'cases.csv');
   fprintf('%03d/%03d %s %s\n',j,numel(cases),case_id,status);
+  if j==1&&status=="ERROR",error('First coverage simulation failed: %s',char(message));end
   if j==53&&~isempty(baseCov),cvhtml('baseline_coverage.html',baseCov,'-sRT=0');cvsave('baseline_coverage.cvt',baseCov);end
  end
  S.baseline_pass=nnz(R.status=="PASS" & R.group=="baseline");S.extended_pass=nnz(R.status=="PASS" & R.group~="baseline");
@@ -61,14 +63,18 @@ try
 catch e
  fprintf(2,'Structural campaign error: %s\n',e.message);write_text('structural_error.txt',getReport(e,'extended','hyperlinks','off'));
 end
+S.structural_gate=S.baseline_pass==53 && S.extended_pass==112 && S.baseline_coverage_ok && S.augmented_coverage_ok && S.unexplained_mcdc_gap==0;
+S.structural_only=structuralOnly;
 % Native fault campaign separate; physical screens may flag and remain visible.
+if ~structuralOnly
 try
  N=p5_native(repo,folder,id);
  S.native_attempted=height(N);S.native_completed=nnz(N.completed);S.native_interface_pass=nnz(N.interface_ok);S.native_physical_pass=nnz(N.physical_ok);S.native_nominal_physical_ok=height(N)==7&&N.physical_ok(1);
 catch e
  fprintf(2,'Native campaign error: %s\n',e.message);write_text('native_error.txt',getReport(e,'extended','hyperlinks','off'));
 end
-S.candidate_P5_gate=S.baseline_pass==53 && S.extended_pass==112 && S.baseline_coverage_ok && S.augmented_coverage_ok && S.unexplained_mcdc_gap==0 && S.native_attempted==7 && S.native_completed==7 && S.native_interface_pass==7 && S.native_nominal_physical_ok;
+end
+S.candidate_P5_gate=S.structural_gate && S.native_attempted==7 && S.native_completed==7 && S.native_interface_pass==7 && S.native_nominal_physical_ok;
 write_text('summary.json',jsonencode(S,'PrettyPrint',true));disp(S);diary off;cd(root);zip([folder '.zip'],folder);fprintf('Upload evidence: %s.zip\n',folder);
 end
 function write_text(file,s),fid=fopen(file,'w');assert(fid>=0);c=onCleanup(@()fclose(fid));fprintf(fid,'%s',char(s));end %#ok<NASGU>

@@ -15,7 +15,10 @@ spec={
 'Heating','Postrun','(critical==0) && flow_ok==1 && sh_ok==1 && demand==0',[1 4 5 -2];
 'Postrun','FaultLatched','critical~=0',-1;
 'Postrun','Standby','(critical==0) && now_s-enter_t>=20',[1 3]};
-rt=sfroot;c=rt.find('-isa','Stateflow.Chart','Path',[m '/Supervisor']);assert(numel(c)==1);assert(c.UserSpecifiedStateTransitionExecutionOrder,'Explicit priority is required for this audit');
+rt=sfroot;c=rt.find('-isa','Stateflow.Chart','Path',[m '/Supervisor']);assert(numel(c)==1);
+% This legacy property applies only to C-action charts (MathWorks Chart API).
+% MATLAB-action charts use explicit transition ordering. Check each order below.
+assert(strcmp(c.ActionLanguage,'MATLAB'),'Expected frozen MATLAB-action chart');
 tr=c.find('-isa','Stateflow.Transition');order=zeros(size(spec,1),1);
 for j=1:size(spec,1)
  found=[];
@@ -30,7 +33,7 @@ for j=1:size(spec,1)
 end
 G=table();T=table();
 for state=["Standby","Precheck","Heating","Postrun"]
- ix=find(strcmp(spec(:,1),state));assert(issorted(order(ix))&&numel(unique(order(ix)))==numel(ix),'Actual transition priority differs from hypothesis');
+ ix=find(strcmp(spec(:,1),state));assert(isequal(order(ix),(1:numel(ix))'),'Actual transition priority differs from hypothesis');
  B=dec2bin(0:31,5)-'0';entered=true(32,1);winner=zeros(32,1);
  for j=ix'
   pred=spec{j,4};P=B(:,abs(pred));P(:,pred<0)=1-P(:,pred<0);

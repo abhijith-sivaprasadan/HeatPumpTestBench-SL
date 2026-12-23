@@ -1,5 +1,5 @@
 # P5 — Structural coverage, priority and fault analysis
-Implementation prepared; host verification pending. P4 remains frozen. Target MATLAB R2024b Update 9, Simulink, Stateflow, Simulink Coverage, Simscape Fluids and Simscape.
+Native campaign independently audited; structural campaign blocked on first attempt by a MATLAB-action chart API property. The corrected structural-only runner is ready for host verification. P4 remains frozen. Target MATLAB R2024b Update 9, Simulink, Stateflow, Simulink Coverage, Simscape Fluids and Simscape.
 
 ## Run
 From repository root, after saving unrelated models:
@@ -8,7 +8,7 @@ bdclose('all')
 cd('P5')
 run('RUN_P5.m')
 ```
-Return the entire ZIP printed by MATLAB, even if a gate fails. No new toolbox other than the previously installed products. Native campaign may take several minutes; no interactive steps.
+For the December 23 recovery, run **RUN_P5_STRUCTURAL.m** instead: it skips the seven already-audited native runs. The resulting ZIP has a separate structural_gate; candidate_P5_gate remains false because this invocation does not run native simulations. Use tools/audit_p5.py with --structural-only, and the original archive with --native-only. Return the entire ZIP printed by MATLAB, even if a gate fails. No new toolbox other than the previously installed products. Native campaign may take several minutes; no interactive steps.
 
 ## Structural experiment
 The original P3.2a host coverage report explicitly reported supervisor decision 33/33, condition 44/58, MC/DC 15/29; classifier 7/7, 10/10, 5/5. All 14 supervisor gaps have a source-level explanation: a preceding higher-priority transition wins before the redundant condition can evaluate false. See priority_gap_register.csv. Do not waive, filter, delete conditions, or divide by a reduced denominator. The 15/29 is still the actual raw MC/DC count, not a 100% claim.

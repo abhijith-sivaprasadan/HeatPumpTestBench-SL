@@ -1,0 +1,15 @@
+Unrecognized method, property, or field 'UserSpecifiedStateTransitionExecutionOrder'
+for class 'Stateflow.Chart'.
+
+Error in p5_guard_audit (line 18)
+rt=sfroot;c=rt.find('-isa','Stateflow.Chart','Path',[m '/Supervisor']);assert(numel(c)==1);assert(c.UserSpecifiedStateTransitionExecutionOrder,'Explicit priority is required for this audit');
+                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_p5 (line 13)
+ [G,T]=p5_guard_audit(m);writetable(G,'guard_objectives.csv');writetable(T,'guard_truth_table.csv');S.priority_masked_conditions=nnz(G.false_masked);
+       ^^^^^^^^^^^^^^^^^
+Error in RUN_P5 (line 3)
+run_p5(root);
+^^^^^^^^^^^^
+Error in run (line 112)
+evalin('caller', strcat(scriptStem, ';'));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

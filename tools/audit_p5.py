@@ -4,55 +4,60 @@ import argparse, io, json, zipfile, re, html
 import numpy as np
 import pandas as pd
 ROOT=Path(__file__).resolve().parents[1]
-def audit(path):
+def audit(path, structural_only=False, native_only=False):
     with zipfile.ZipFile(path) as z:
         prefix=next(n[:-len('summary.json')] for n in z.namelist() if n.endswith('/summary.json') or n=='summary.json')
         def read(n):return z.read(prefix+n)
         def df(n):return pd.read_csv(io.BytesIO(read(n)))
-        S=json.loads(read('summary.json'));R=df('cases.csv');plan=df('extended_plan.csv')
-        baseline=pd.read_csv(ROOT/'P3/3.2a/requirements.csv')
-        assert len(R)==165 and len(plan)==112 and list(R.case_id[:53])==list(baseline.case)
-        assert list(R.case_id[53:])==list(plan.case_id) and R.case_id.nunique()==165
-        assert (R.status=='PASS').all() and (R.mismatch_rows==0).all() and (R.warnings==0).all()
-        guard=df('guard_objectives.csv');reg=pd.read_csv(ROOT/'P5/priority_gap_register.csv')
-        masked=guard[guard.false_masked.astype(bool)]
-        # Recompute reachability from guard expressions represented by signed predicate indices.
-        for state, group in guard.groupby('source',sort=False):
-            B=np.array([[int(v) for v in f'{i:05b}'] for i in range(32)])
-            entered=np.ones(32,dtype=bool)
-            seen=[]
-            for tid, g in group.groupby('transition_id',sort=False):
-                assert len(set(g.execution_order))==1;seen.append(g.execution_order.iloc[0])
-                p=g.predicate.to_numpy();P=B[:,abs(p)-1].copy();P[:,p<0]=1-P[:,p<0]
-                for k,r in enumerate(g.itertuples(index=False)):
-                    test=entered & P[:,:k].all(axis=1)
-                    assert int(r.reachable_true)==np.sum(test & (P[:,k]==1))
-                    assert int(r.reachable_false)==np.sum(test & (P[:,k]==0))
-                entered &= ~P.all(axis=1)
-            assert seen==sorted(set(seen))
-        assert set(zip(masked.transition_id,masked.condition_index))==set(zip(reg.transition_id,reg.condition_index)) and len(masked)==14
-        C=df('coverage_counts.csv')
-        target=np.array([[33,33,44,58,15,29],[7,7,10,10,5,5]]*2)
-        assert np.array_equal(C.iloc[:,2:].to_numpy(),target)
-        for stage in ['baseline','augmented']:
-            text=re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>',' ',read(stage+'_coverage.html').decode(errors='replace'))))
-            assert '(15/29)' in text and '(44/58)' in text and '(33/33)' in text and '(5/5)' in text
-            assert read(stage+'_coverage.cvt')
-        trace_rows=0
-        for n in R.case_id:
-            t=df(n+'_trace.csv');trace_rows+=len(t)
-            assert np.array_equal(t.t,np.arange(401))
-            assert np.array_equal(t[['mode','permit','pump','fault']].to_numpy(),t[['expect_mode','expect_permit','expect_pump','expect_fault']].to_numpy())
-            assert np.array_equal(t.permit,t['mode']==2) and np.array_equal(t.pump,t['mode'].isin([1,2,4]))
-            if n.startswith('collision_'):
-                m=re.fullmatch(r'collision_(standby|precheck|heating|postrun)_f(1|2|5)_d([01])_lf([01])_ls([01])',n);assert m
-                state,f,d,lf,ls=m.groups();evt={'standby':120,'precheck':150,'heating':180,'postrun':220}[state]
-                assert t.loc[evt,'demand']==int(d) and (t.loc[evt,'flow']<.30)==bool(int(lf)) and (t.loc[evt,'SH']<3)==bool(int(ls))
-                assert (t.loc[evt:,'mode']==3).all() and (t.loc[evt:,'fault']==int(f)).all()
-                assert t.loc[evt-1,'fault']==0
-            elif n.startswith('stuck_normal_'):assert (t.loc[180:,'permit']==1).all()
-            elif n.startswith('stuck_flagged_'):assert (t.loc[180:189,'permit']==1).all() and (t.loc[190:,'fault']==1).all() and (t.loc[190:,'permit']==0).all()
-            elif n=='precheck_low_SH_entry':assert t.loc[150,'permit']==1 and t.loc[151,'fault']==6 and t.loc[151,'permit']==0
+        S=json.loads(read('summary.json'));trace_rows=0
+        if not native_only:
+            R=df('cases.csv');plan=df('extended_plan.csv')
+            baseline=pd.read_csv(ROOT/'P3/3.2a/requirements.csv')
+            assert len(R)==165 and len(plan)==112 and list(R.case_id[:53])==list(baseline.case)
+            assert list(R.case_id[53:])==list(plan.case_id) and R.case_id.nunique()==165
+            assert (R.status=='PASS').all() and (R.mismatch_rows==0).all() and (R.warnings==0).all()
+            guard=df('guard_objectives.csv');reg=pd.read_csv(ROOT/'P5/priority_gap_register.csv')
+            masked=guard[guard.false_masked.astype(bool)]
+            # Recompute reachability from guard expressions represented by signed predicate indices.
+            for state, group in guard.groupby('source',sort=False):
+                B=np.array([[int(v) for v in f'{i:05b}'] for i in range(32)])
+                entered=np.ones(32,dtype=bool)
+                seen=[]
+                for tid, g in group.groupby('transition_id',sort=False):
+                    assert len(set(g.execution_order))==1;seen.append(g.execution_order.iloc[0])
+                    p=g.predicate.to_numpy();P=B[:,abs(p)-1].copy();P[:,p<0]=1-P[:,p<0]
+                    for k,r in enumerate(g.itertuples(index=False)):
+                        test=entered & P[:,:k].all(axis=1)
+                        assert int(r.reachable_true)==np.sum(test & (P[:,k]==1))
+                        assert int(r.reachable_false)==np.sum(test & (P[:,k]==0))
+                    entered &= ~P.all(axis=1)
+                assert seen==sorted(set(seen))
+            assert set(zip(masked.transition_id,masked.condition_index))==set(zip(reg.transition_id,reg.condition_index)) and len(masked)==14
+            C=df('coverage_counts.csv')
+            target=np.array([[33,33,44,58,15,29],[7,7,10,10,5,5]]*2)
+            assert np.array_equal(C.iloc[:,2:].to_numpy(),target)
+            for stage in ['baseline','augmented']:
+                text=re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>',' ',read(stage+'_coverage.html').decode(errors='replace'))))
+                assert '(15/29)' in text and '(44/58)' in text and '(33/33)' in text and '(5/5)' in text
+                assert read(stage+'_coverage.cvt')
+            trace_rows=0
+            for n in R.case_id:
+                t=df(n+'_trace.csv');trace_rows+=len(t)
+                assert np.array_equal(t.t,np.arange(401))
+                assert np.array_equal(t[['mode','permit','pump','fault']].to_numpy(),t[['expect_mode','expect_permit','expect_pump','expect_fault']].to_numpy())
+                assert np.array_equal(t.permit,t['mode']==2) and np.array_equal(t.pump,t['mode'].isin([1,2,4]))
+                if n.startswith('collision_'):
+                    m=re.fullmatch(r'collision_(standby|precheck|heating|postrun)_f(1|2|5)_d([01])_lf([01])_ls([01])',n);assert m
+                    state,f,d,lf,ls=m.groups();evt={'standby':120,'precheck':150,'heating':180,'postrun':220}[state]
+                    assert t.loc[evt,'demand']==int(d) and (t.loc[evt,'flow']<.30)==bool(int(lf)) and (t.loc[evt,'SH']<3)==bool(int(ls))
+                    assert (t.loc[evt:,'mode']==3).all() and (t.loc[evt:,'fault']==int(f)).all()
+                    assert t.loc[evt-1,'fault']==0
+                elif n.startswith('stuck_normal_'):assert (t.loc[180:,'permit']==1).all()
+                elif n.startswith('stuck_flagged_'):assert (t.loc[180:189,'permit']==1).all() and (t.loc[190:,'fault']==1).all() and (t.loc[190:,'permit']==0).all()
+                elif n=='precheck_low_SH_entry':assert t.loc[150,'permit']==1 and t.loc[151,'fault']==6 and t.loc[151,'permit']==0
+            if structural_only:
+                assert S['structural_gate']
+                return dict(baseline=53,expanded=112,raw_supervisor_mcdc='15/29',priority_masked=14,trace_rows=trace_rows)
         N=df('native_cases.csv');P=df('native_plan.csv');assert len(N)==7 and list(N.case_id)==list(P.case_id)
         sat=pd.read_csv(ROOT/'P3/3.3/reference/saturation.csv');physical=[]
         for d,r in zip(P.itertuples(index=False),N.itertuples(index=False)):
@@ -79,7 +84,10 @@ def audit(path):
             assert ok==bool(r.physical_ok)
             if in_table:assert np.allclose([sh.min(),sc.min(),pc.min(),pe.min(),mf],[r.min_SH_K,r.min_SC_K,r.min_pinchC_K,r.min_pinchE_K,r.min_flow],rtol=1e-7,atol=1e-7)
             physical.append(ok)
-        assert physical[0] and S['candidate_P5_gate']
+        assert physical[0]
+        if native_only:
+            return dict(native_interface=7,native_physical_pass=sum(physical),trace_rows=trace_rows,scope='MIL only; synthetic signals; no physical shutdown')
+        assert S['candidate_P5_gate']
         return dict(baseline=53,expanded=112,raw_supervisor_mcdc='15/29',priority_masked=14,known_blind_spots=4,known_one_tick_exposure=1,native_interface=7,native_physical_pass=sum(physical),trace_rows=trace_rows,scope='MIL only; inspect any physical flags and diagnostics before closure.')
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('archive',type=Path);print(json.dumps(audit(p.parse_args().archive),indent=2))
+    p=argparse.ArgumentParser();p.add_argument('archive',type=Path);p.add_argument('--native-only',action='store_true');p.add_argument('--structural-only',action='store_true');a=p.parse_args();assert not (a.native_only and a.structural_only);print(json.dumps(audit(a.archive,a.structural_only,a.native_only),indent=2))

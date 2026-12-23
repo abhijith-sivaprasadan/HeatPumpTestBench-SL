@@ -1,0 +1,8 @@
+case_id,inject,drop,expected_fault
+nominal_reference,0,0,0
+invalid_flag,1,0,1
+low_flow_signal,2,0,3
+overtemperature_signal,3,0,2
+low_SH_signal,4,0,6
+overpressure_signal,5,0,5
+demand_withdrawal,0,1,0
