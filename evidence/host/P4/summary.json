@@ -1,0 +1,19 @@
+{
+  "expected_manager_cases": 59,
+  "manager_pass": 59,
+  "manager_attempted": 59,
+  "classifier_expected": 1250,
+  "classifier_pass": 1250,
+  "negative_control_ok": true,
+  "raw_trace_count": 59,
+  "native_comparison_ok": true,
+  "native_refinement_ok": true,
+  "test_files_saved": true,
+  "results_exported": true,
+  "reports_exported": true,
+  "candidate_P4_gate": true,
+  "scope": "Standalone and hot-running MIL regression; no hardware or physical shutdown qualification",
+  "warm_sink_error_reduction": 0.97896873828348185,
+  "refinement_SH_K": 9.84925373002099E-5,
+  "refinement_capacity_W": 0.00011083371009590337
+}

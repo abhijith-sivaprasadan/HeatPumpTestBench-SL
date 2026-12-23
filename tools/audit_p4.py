@@ -1,11 +1,38 @@
 """Independent audit of P4 returned host ZIP. No MATLAB execution or model validation."""
-import argparse, io, json, zipfile
+import argparse, io, json, zipfile, re, xml.etree.ElementTree as ET
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
 ROOT=Path(__file__).resolve().parents[1]
-def audit(archive):
+def audit_manager_xml(read, expected):
+    """Check R2024b internal result XML against the external outcome table."""
+    entries=[]
+    for label, names, outcome in [('Regression',expected,'2'),('CheckerNegative',['N01__wrong_permit'],'3')]:
+        with zipfile.ZipFile(io.BytesIO(read('P4_'+label+'_results.mldatx'))) as z:
+            seen=[]
+            for n in z.namelist():
+                if not re.search(r'/TestCaseResult_\d+\.xml$',n): continue
+                x=ET.fromstring(z.read(n)); m=x.find('model'); name=m.findtext('Name')
+                seen.append(name)
+                assert m.findtext('Outcome')==outcome and m.findtext('ExecutionCompleted')=='true'
+                assert x.findtext('messages/hasErrorMessages')=='false' and x.findtext('messages/hasLogMessages')=='false'
+                prefix=n.rsplit('/',1)[0]+'/'
+                criteria=[k for k in z.namelist() if k.startswith(prefix) and re.search(r'/CustomCriteriaResult_\d+\.xml$',k)]
+                assert len(criteria)==1
+                c=ET.fromstring(z.read(criteria[0])); assert c.findtext('model/Outcome')==outcome
+                events=[v.text for v in c.findall('.//DiagnosticRecord/model/Event')]
+                assert events==(['VerificationPassed']*3 if outcome=='2' else ['VerificationPassed','VerificationPassed','VerificationFailed'])
+                if outcome=='3':
+                    assert m.findtext('CauseOfFailure')=='Failed criteria: Custom'
+                    failure=c.findall('.//QualificationDiagnosticRecord')[-1]
+                    assert '(151,2)' in failure.findtext('model/NameTooltip')
+                entries.append(dict(test_name=name,outcome='Passed' if outcome=='2' else 'Expected failure',criteria_pass=events.count('VerificationPassed'),criteria_fail=events.count('VerificationFailed'),duration_s=float(m.findtext('Duration')),start_time=float(m.findtext('StartTime')),end_time=float(m.findtext('EndTime')),simulation_error_messages=0,simulation_log_messages=0))
+            assert sorted(seen)==sorted(names)
+    reg=[x for x in entries if x['outcome']=='Passed']
+    return entries, max(x['end_time'] for x in reg)-min(x['start_time'] for x in reg)
+
+def audit(archive, output=None):
     req=pd.read_csv(ROOT/'P3/3.2a/requirements.csv')
     plan=pd.read_csv(ROOT/'evidence/host/P3.3/attempt_02/plan.csv')
     native=pd.read_csv(ROOT/'P4/requirements_native.csv')
@@ -24,6 +51,7 @@ def audit(archive):
                     data=read('P4_'+case+suffix)
                     assert zipfile.is_zipfile(io.BytesIO(data)), (case,suffix)
         check_files()
+        diagnostic_rows, elapsed=audit_manager_xml(read,expected)
         summary=json.loads(read('summary.json'))
         assert summary['candidate_P4_gate']
         out=df('manager_outcomes.csv')
@@ -85,8 +113,13 @@ def audit(archive):
         a=np.array(records);reduction=1-a[3,:2].mean()/a[2,:2].mean();dq=abs(a[5,2]-a[0,2]);ds=abs(a[5,3]-a[0,3])
         assert reduction>=.5 and dq<=20 and ds<=.2
         assert np.allclose([reduction,dq,ds],[summary['warm_sink_error_reduction'],summary['refinement_capacity_W'],summary['refinement_SH_K']],rtol=1e-7,atol=1e-7)
-        return {'manager_pass':59,'intentional_failures':1,'classifier_pass':1250,'trace_rows':rows,'warm_sink_reduction':float(reduction),'refinement_capacity_W':float(dq),'refinement_SH_K':float(ds),'scope':'Numerical evidence audit; review embedded Test Manager diagnostics separately.'}
+        if output:
+            output.mkdir(parents=True,exist_ok=True)
+            pd.DataFrame(diagnostic_rows).drop(columns=['start_time','end_time']).to_csv(output/'manager_xml_audit.csv',index=False)
+        return {'manager_criteria_pass':177,'negative_criteria_pass':2,'negative_criteria_fail':1,'manager_regression_elapsed_s':elapsed,'manager_pass':59,'intentional_failures':1,'classifier_pass':1250,'trace_rows':rows,'warm_sink_reduction':float(reduction),'refinement_capacity_W':float(dq),'refinement_SH_K':float(ds),'scope':'Numerical trace and R2024b Test Manager result XML audit; not independent simulation or hardware validation.'}
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('archive',type=Path);args=p.parse_args()
-    print(json.dumps(audit(args.archive),indent=2))
+    p=argparse.ArgumentParser();p.add_argument('archive',type=Path);p.add_argument('--output',type=Path);args=p.parse_args()
+    result=audit(args.archive,args.output)
+    if args.output: (args.output/'independent_audit.json').write_text(json.dumps(result,indent=2)+'\n')
+    print(json.dumps(result,indent=2))

@@ -1,5 +1,5 @@
 # P4 — Requirements-linked automated Simulink Test campaign
-Status: implementation prepared; host execution and independent archive audit pending. P3 remains frozen.
+Status: host executed and independently audited; milestone closed within the defined MIL scope. See [results](../evidence/host/P4/README.md). P3 remains frozen.
 
 ## Run on your MATLAB R2024b host
 
@@ -36,7 +36,7 @@ Native sequence: capacity nominal, outlet temperature nominal, +2 K sink open-lo
 
 ## Gate
 
-59/59 test-specific Test Manager passes with exact case names, all 59 trace/metrics pairs, 1,250/1,250 classifier checks, intentional negative fails for the expected reason, native comparative/refinement checks, both definition files, results exports and reports. Summary is a *candidate* gate until the exported trace and diagnostics are independently reviewed. A build/assessment/export error is not silently converted to pass. No MATLAB execution was available during implementation.
+59/59 test-specific Test Manager passes with exact case names, all 59 trace/metrics pairs, 1,250/1,250 classifier checks, intentional negative fails for the expected reason, native comparative/refinement checks, both definition files, results exports and reports. Summary is a *candidate* gate until the exported trace and diagnostics are independently reviewed. A build/assessment/export error is not silently converted to pass. Execution on the author’s MATLAB host completed successfully; the full returned evidence was independently audited outside MATLAB.
 
 P5 will use the same test fixtures for structural coverage objectives, exclusions and targeted missing decision/MC/DC combinations, not simply increase a percentage.
 

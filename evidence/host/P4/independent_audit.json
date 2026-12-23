@@ -1,0 +1,14 @@
+{
+  "manager_criteria_pass": 177,
+  "negative_criteria_pass": 2,
+  "negative_criteria_fail": 1,
+  "manager_regression_elapsed_s": 604.5019998550415,
+  "manager_pass": 59,
+  "intentional_failures": 1,
+  "classifier_pass": 1250,
+  "trace_rows": 220765,
+  "warm_sink_reduction": 0.9789687382834901,
+  "refinement_capacity_W": 0.00011083371464337688,
+  "refinement_SH_K": 9.849253694937943e-05,
+  "scope": "Numerical trace and R2024b Test Manager result XML audit; not independent simulation or hardware validation."
+}
