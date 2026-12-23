@@ -1,0 +1,26 @@
+[
+  {
+    "path": "evidence/derived/compressor_sensitivity.csv",
+    "original_archive_sha256": "d0ef8b8e6b37808ca3aa740647940d240d3c0fd585b5745ff9f74f034fdd6ae5",
+    "member": "run_70e7a395_a1bd_49f2_9275_aa77416e3416/sensitivity.csv",
+    "member_sha256": "f0a138d78967c0f7fae29df10ca27d76b6f541ec027706539b6ce3c0a5684f1f",
+    "derivation": "all 57 exported rows; selected columns",
+    "sha256": "33cf539c5855397c42b8c22724700e3f385a4c9cab81dfde28fc5500e05e2c2a"
+  },
+  {
+    "path": "evidence/derived/nominal_reference_native_sampled_1s.csv",
+    "original_archive_sha256": "2e45e37bb3b526f4e148e4f48136cd9422d59cb22259ea4eccb29f4ea54d3431",
+    "member": "run_e4e13740_4005_48fc_8c88_6975b263a3d4/nominal_reference_native_trace.csv",
+    "member_sha256": "755fab7ea57c8ee028f63ac1ef36c97304aac2afb6e026c1a48cd8e83244201b",
+    "derivation": "last logged row at or before each integer second 0..240; selected columns; no interpolation",
+    "sha256": "5089a2f55f24e07150e0e4b68d16e03d6dd7b7557533dcde15ebb444e0a9e5a7"
+  },
+  {
+    "path": "evidence/derived/low_flow_signal_native_sampled_1s.csv",
+    "original_archive_sha256": "2e45e37bb3b526f4e148e4f48136cd9422d59cb22259ea4eccb29f4ea54d3431",
+    "member": "run_e4e13740_4005_48fc_8c88_6975b263a3d4/low_flow_signal_native_trace.csv",
+    "member_sha256": "3181370884e1a62952acd023665592ad935a36fc62d9e3aabd8643b32aaf97a4",
+    "derivation": "last logged row at or before each integer second 0..240; selected columns; no interpolation",
+    "sha256": "44fc2e93cbfa9aca6844cac7762667cd9ad2e1bef03037064c25e64f8dd3555f"
+  }
+]

@@ -5,7 +5,7 @@ Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MAT
  
 ## Portfolio snapshot — P1–P5 closed within tested simulation scope
 
-[Technical closeout](docs/TECHNICAL_REPORT.md) · [Recruiter overview](docs/PORTFOLIO.md) · [Traceability matrix](docs/TRACEABILITY.csv) · [Release audit](docs/RELEASE_AUDIT.md)
+[Visual results atlas — 15 figures](docs/RESULTS_GALLERY.md) · [Technical closeout](docs/TECHNICAL_REPORT.md) · [Recruiter overview](docs/PORTFOLIO.md) · [Traceability matrix](docs/TRACEABILITY.csv) · [Release audit](docs/RELEASE_AUDIT.md)
  
 | Phase | Evidence-backed outcome |
 |---|---|
@@ -20,6 +20,14 @@ Independent engineering portfolio by Abhijith Sivaprasadan. The project uses MAT
  
 See [P5 closeout](docs/P5_CLOSEOUT.md), [P4 executed results](evidence/host/P4/README.md), [P3.3 executed results](evidence/host/P3.3/attempt_02/README.md), [P3 qualification record](docs/P3_CLOSEOUT.md), [limitations](docs/LIMITATIONS.md), [evidence index](evidence/README.md), and [P4 test plan](docs/P4_PLAN.md).
  
+## Selected results
+
+![Idealized COP sensitivity](docs/figures/04_p2_cop_envelope.png)
+
+![Native fault and positive-speed derate](docs/figures/13_p5_native_fault_response.png)
+
+Explore the [complete atlas](docs/RESULTS_GALLERY.md) for numerical convergence, component comparisons, feedback, boundary failures and structural coverage.
+
 ## Architecture
  
 ```mermaid

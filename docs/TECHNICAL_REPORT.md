@@ -1,6 +1,8 @@
 # HeatPumpTestBench-SL | Technical closeout
 **Abhijith Sivaprasadan — 23 December 2026 — P1–P5 simulation portfolio snapshot (v1.0.0 candidate)**
 
+[Visual results atlas: 15 reproducible figures](RESULTS_GALLERY.md)
+
 ## Abstract
 A staged virtual test bench for a synthetic nominal 8 kW heat pump, developed to study requirements-based appliance tests, reproducible thermodynamic calculations, supervisory control and fault characterization. The project progressed from a discrete thermal model to a native two-phase refrigerant/water network, then verified hot-running control, test automation and structural coverage. MATLAB R2024b Update 9 host simulations were independently checked with Python. No Bosch model, manufacturer data, physical appliance calibration, certified safety function, hardware-in-the-loop experiment or production readiness is claimed. AI-assisted implementation and documentation; host execution by the author.
 

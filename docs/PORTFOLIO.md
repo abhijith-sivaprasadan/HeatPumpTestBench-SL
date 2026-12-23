@@ -3,6 +3,8 @@
 
 Independent virtual appliance test bench, synthetic nominal ~8 kW water-to-water heat pump. Developed using MATLAB R2024b, Simulink, Simscape Fluids, Stateflow, Simulink Test and Simulink Coverage. Python used for independent exported-data checks. AI-assisted implementation and documentation; host execution by the author. No Bosch model or affiliation.
 
+[Visual results atlas: 15 reproducible figures](RESULTS_GALLERY.md)
+
 ## Engineering contribution
 - Staged steady and dynamic modelling: refrigerant circuit, hydraulic boundaries, thermodynamic state checks, compressor and expansion restriction experiments.
 - Requirements-based tests for normal operation, sensor validity, boundary values, fault precedence, restart and capacity control.

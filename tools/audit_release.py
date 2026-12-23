@@ -10,6 +10,7 @@ def main():
     a=argparse.ArgumentParser();a.add_argument('--archives',type=Path);args=a.parse_args()
     for f in ('evidence/redactions.json','evidence/inventory_derivatives.json'):
         for d in summary(f):assert sha(R/d['path'])==d['public_sha256'],d['path']
+    for d in summary('evidence/derived/plot_derivations.json'):assert sha(R/d['path'])==d['sha256'],d['path']
     models=list(R.rglob('*.slx'))
     for p in models:
         with zipfile.ZipFile(p) as z:assert z.testzip() is None and '[Content_Types].xml' in z.namelist(),p
@@ -34,5 +35,5 @@ def main():
             h,n=f.read_text().strip().split(maxsplit=1);p=args.archives/n
             if p.is_file():assert sha(p)==h,n;checked+=1
             else:missing.append(n)
-    print(json.dumps(dict(status='PASS',scope='Public packaging and recorded evidence only; not MATLAB rerun',model_zip_integrity=len(models),redaction_and_inventory_hashes=len(summary('evidence/redactions.json'))+len(summary('evidence/inventory_derivatives.json')),traceability_rows=len(refs),raw_archive_hashes_checked=checked,missing_archives=missing),indent=2))
+    print(json.dumps(dict(status='PASS',scope='Public packaging and recorded evidence only; not MATLAB rerun',model_zip_integrity=len(models),redaction_and_inventory_hashes=len(summary('evidence/redactions.json'))+len(summary('evidence/inventory_derivatives.json')),plot_derivative_hashes=len(summary('evidence/derived/plot_derivations.json')),traceability_rows=len(refs),raw_archive_hashes_checked=checked,missing_archives=missing),indent=2))
 if __name__=='__main__':main()
