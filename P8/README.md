@@ -59,3 +59,7 @@ Cold/approach recovery under a ramp would distinguish path-dependent initializat
 ## Provenance and preparation
 
 Frozen P3.3 source SHA-256 dcec1976eb7f487ef9fa2ad1fc7e207429d70ac4d3165439d328fa46cccd1aa8. Original P7 reference cases copied from audited full archive. Prior R2024b block inventory in P2/2.3b/reference/inventory.json; P2.6b nominal log inventory verified all 52 requested logging paths and units. See preparation_checks.json. P7 nominal seed window has 1,774 samples and capacity span 0.000727 W; this supports choice of the 210–240 s window, not new host results. Eight arithmetic/negative fixture tests and locked design check passed in Python; MATLAB unavailable in this environment. No claim that an SLX generated on the host will compile until the pilot runs. APIs consulted: MathWorks [Save final operating point](https://www.mathworks.com/help/simulink/gui/savefinaloperatingpoint.html), [initial state](https://www.mathworks.com/help/simulink/gui/initialstate.html); native R2024b actual inventory takes precedence over current documentation for block identities.
+
+## Native mass diagnostic
+
+[Read-only extraction and event-aware audit](native_mass/README.md) prepared. The alternative quadrature result leaves all liquid-side failures intact. Do not execute full continuation.

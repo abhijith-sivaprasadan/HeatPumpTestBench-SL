@@ -1,0 +1,22 @@
+[
+  {
+    "path": "cases.csv",
+    "sha256": "9e218918b02b3119bc2777389052fa7a33f74ecc61e8ad454f4a00cf1d528f16"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "0cfeef18ff4fbcc3894e1aef973a06653e57ac6eb299bac1d1a28206efae093e"
+  },
+  {
+    "path": "nominal_both_tight/raw.mat",
+    "sha256": "66f4c9141310bb85ccd92e9468efa981183a301172a030de86c10245dc210d4c"
+  },
+  {
+    "path": "nominal_step_tight/raw.mat",
+    "sha256": "d4bb979b8f8c2b7f4fcda2ddf80e5812b9331c91ea14a349400f4d3fdb2d9055"
+  },
+  {
+    "path": "nominal_tol_tight/raw.mat",
+    "sha256": "fe3430c293b5c9616938416d5b005ad4039765123227d50f5519da3a3543f468"
+  }
+]
