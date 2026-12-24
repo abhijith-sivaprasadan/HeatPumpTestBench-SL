@@ -61,6 +61,15 @@ def main():
     assert c8['original_gate_audit']['counts']=={'FLAGGED':3} and c8['original_gate_audit']['trace_rows']==139693
     assert all(r['physical_equivalence'] for r in c8['comparisons'])
     for d in summary(tl8+'public_hashes.json'):assert sha(R/tl8/d['path'])==d['sha256'],d['path']
+    iso8='evidence/host/P8/tl_isolation_01/'
+    i8=summary(iso8+'isolation_audit.json')
+    assert i8['complete'] and not i8['full_p8_qualified'] and len(i8['results'])==4
+    for r in i8['results']:
+        passed=r['case_id'].startswith('reference')
+        assert r['status']=='COMPLETED' and r['warnings']==0 and r['native_pass']==r['sensor_pass']==passed
+        assert abs(r['native_peak_mg']-r['sensor_peak_mg'])<1e-8
+        assert (r['native_peak_mg']<=1)==passed
+    for d in summary(iso8+'public_hashes.json'):assert sha(R/iso8/d['path'])==d['sha256'],d['path']
     refs=rows('docs/TRACEABILITY.csv')
     assert len(refs)==len({(x['phase'],x['case_id']) for x in refs})
     for x in refs:assert (R/x['evidence']).is_file(),x

@@ -142,3 +142,9 @@ All early crossings precede speed sweep; no continuous envelope or hardware qual
 ![Candidate versus original](../evidence/host/P8/tl_candidate_01/candidate_comparison.png)
 
 [Audit and limitations](../evidence/host/P8/tl_candidate_01/README.md).
+
+## P8 isolated evaporator — formulation sensitivity
+
+![Mass residual and stored mass response](../evidence/host/P8/tl_isolation_01/isolation_diagnostic.png)
+
+[Audit and limitations](../evidence/host/P8/tl_isolation_01/README.md).

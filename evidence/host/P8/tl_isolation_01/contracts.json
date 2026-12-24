@@ -1,0 +1,42 @@
+{
+  "default_base": {
+    "mode": "foundation.enum.rho_parameterization_2D.rho_beta_alpha",
+    "water_inlet_K": 284.15,
+    "nominal_water_T": "285.15",
+    "ref_density": "998.21",
+    "ref_T": "293.16",
+    "ref_p": "0.101325",
+    "beta": "2.1791",
+    "alpha": "2.0691e-4"
+  },
+  "default_tight": {
+    "mode": "foundation.enum.rho_parameterization_2D.rho_beta_alpha",
+    "water_inlet_K": 284.15,
+    "nominal_water_T": "285.15",
+    "ref_density": "998.21",
+    "ref_T": "293.16",
+    "ref_p": "0.101325",
+    "beta": "2.1791",
+    "alpha": "2.0691e-4"
+  },
+  "reference_base": {
+    "mode": "foundation.enum.rho_parameterization_2D.rho_reference",
+    "water_inlet_K": 284.15,
+    "nominal_water_T": "285.15",
+    "ref_density": "998.21",
+    "ref_T": "293.16",
+    "ref_p": "0.101325",
+    "beta": "2.1791",
+    "alpha": "2.0691e-4"
+  },
+  "reference_tight": {
+    "mode": "foundation.enum.rho_parameterization_2D.rho_reference",
+    "water_inlet_K": 284.15,
+    "nominal_water_T": "285.15",
+    "ref_density": "998.21",
+    "ref_T": "293.16",
+    "ref_p": "0.101325",
+    "beta": "2.1791",
+    "alpha": "2.0691e-4"
+  }
+}

@@ -419,3 +419,7 @@ P8-native01,P8,nominal_both_tight,FLAGGED,evidence/host/P8/native_mass_01/native
 P8-tl-candidate01,P8,nominal_tol_tight,FLAGGED,evidence/host/P8/tl_candidate_01/candidate_audit.json,"Density-table-only candidate; physical equivalence passes, water conservation fails"
 P8-tl-candidate01,P8,nominal_step_tight,FLAGGED,evidence/host/P8/tl_candidate_01/candidate_audit.json,"Density-table-only candidate; physical equivalence passes, water conservation fails"
 P8-tl-candidate01,P8,nominal_both_tight,FLAGGED,evidence/host/P8/tl_candidate_01/candidate_audit.json,"Density-table-only candidate; physical equivalence passes, water conservation fails"
+P8-isolation01,P8,default_base,FLAGGED,evidence/host/P8/tl_isolation_01/isolation_audit.json,Isolated component mass gate only; analytical reference control not physical model promotion
+P8-isolation01,P8,default_tight,FLAGGED,evidence/host/P8/tl_isolation_01/isolation_audit.json,Isolated component mass gate only; analytical reference control not physical model promotion
+P8-isolation01,P8,reference_base,PASS,evidence/host/P8/tl_isolation_01/isolation_audit.json,Isolated component mass gate only; analytical reference control not physical model promotion
+P8-isolation01,P8,reference_tight,PASS,evidence/host/P8/tl_isolation_01/isolation_audit.json,Isolated component mass gate only; analytical reference control not physical model promotion

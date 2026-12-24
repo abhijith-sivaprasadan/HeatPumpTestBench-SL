@@ -11,3 +11,7 @@ Scope: public package, original exported evidence and recorded outcome consisten
 - Use `python tools/audit_release.py` from repository root with NumPy and pandas available. Optional `--archives PATH` matches the original archives. This checks package integrity, not model validity.
 
 P7 extension: both host archives independently replayed, 26 full and four pilot runs; four shared traces reproduced exactly after CSV parsing, all baseline and tight comparisons met frozen gates. P7 public evidence manifests included in release audit.
+
+## P8 diagnostic closeout
+
+[Final investigation](P8_CLOSEOUT.md): all four isolated evaporator runs completed without warnings. Original water tables failed local mass conservation; analytical reference-density control passed both settings but had a different stored mass response. Full coupled continuation unqualified, not attempted beyond nominal anchor. No threshold relaxation or physical model promotion.

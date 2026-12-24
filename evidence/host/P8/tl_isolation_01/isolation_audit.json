@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "case_id": "default_base",
+      "status": "COMPLETED",
+      "native_peak_mg": 9.242413674544713,
+      "sensor_peak_mg": 9.242413674544713,
+      "native_end_mg": -9.242403723288955,
+      "sensor_end_mg": -9.242403723288955,
+      "native_pass": false,
+      "sensor_pass": false,
+      "inlet_final_K": 284.15,
+      "outlet_change_K": -0.4567215709951711,
+      "warnings": 0
+    },
+    {
+      "case_id": "default_tight",
+      "status": "COMPLETED",
+      "native_peak_mg": 9.238802435439661,
+      "sensor_peak_mg": 9.238802435439661,
+      "native_end_mg": -9.238792487643043,
+      "sensor_end_mg": -9.238792487643043,
+      "native_pass": false,
+      "sensor_pass": false,
+      "inlet_final_K": 284.15,
+      "outlet_change_K": -0.45672157099630795,
+      "warnings": 0
+    },
+    {
+      "case_id": "reference_base",
+      "status": "COMPLETED",
+      "native_peak_mg": 0.020197064735613147,
+      "sensor_peak_mg": 0.020197064735613147,
+      "native_end_mg": 0.020193906020461727,
+      "sensor_end_mg": 0.020193906020461727,
+      "native_pass": true,
+      "sensor_pass": true,
+      "inlet_final_K": 284.15,
+      "outlet_change_K": -0.4566270254952087,
+      "warnings": 0
+    },
+    {
+      "case_id": "reference_tight",
+      "status": "COMPLETED",
+      "native_peak_mg": 0.022856538822935625,
+      "sensor_peak_mg": 0.022856538822935625,
+      "native_end_mg": 0.022856504417053617,
+      "sensor_end_mg": 0.022856504417053617,
+      "native_pass": true,
+      "sensor_pass": true,
+      "inlet_final_K": 284.15,
+      "outlet_change_K": -0.4566270254963456,
+      "warnings": 0
+    }
+  ],
+  "complete": true,
+  "full_p8_qualified": false
+}

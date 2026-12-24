@@ -1,0 +1,5 @@
+case_id,property_mode,enum_suffix,RelTol,MaxStep_s
+default_base,default,rho_beta_alpha,1e-06,0.05
+default_tight,default,rho_beta_alpha,1e-08,0.01
+reference_base,reference,rho_reference,1e-06,0.05
+reference_tight,reference,rho_reference,1e-08,0.01

@@ -1,0 +1,8 @@
+{
+  "source_sha256": "4d6f2f11d03d476615decf29bbc5d917401fd644b9a2cf8294fe400c9dcedeb5",
+  "expected": 4,
+  "attempted": 4,
+  "completed": 4,
+  "qualified": false,
+  "scope": "Isolated evaporator diagnostic; reference-density case is not a correction"
+}

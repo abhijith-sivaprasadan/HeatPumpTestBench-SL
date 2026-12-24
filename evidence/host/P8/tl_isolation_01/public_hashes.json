@@ -1,0 +1,46 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "9ae314e184cd216c48f407a21274f6fb4ddf8df82a0e4465a2b45e5b849ba1d2"
+  },
+  {
+    "path": "archive_members.json",
+    "sha256": "08f7f7c7b5f1cf96b6f86c2f661879332b14c1eb20dd91e6b4e713982384ce5c"
+  },
+  {
+    "path": "cases.csv",
+    "sha256": "28da9629d53c3b97b48c7d120b97156e0de29200ef74da51c60f2e39bfd41e67"
+  },
+  {
+    "path": "comparison.csv",
+    "sha256": "903bcf7bc1df294b05ae47e66f8b17820cb65a5217a9efbec96c7d5862d83cf3"
+  },
+  {
+    "path": "contracts.json",
+    "sha256": "cee9dcd21f813357ec2edbfaf172e1cc9eb7920d4d4e4a51fc5229e75e019d66"
+  },
+  {
+    "path": "diagnostic_1s.csv",
+    "sha256": "de5e533df3f151cdea3c302e9e2fd6dcb398f8b10325282946c08b924bb9391a"
+  },
+  {
+    "path": "isolation_audit.json",
+    "sha256": "157fbe8a4db65747ddbd74f72296b0ba9374dc17217bee694fa573a73b4dec5c"
+  },
+  {
+    "path": "isolation_diagnostic.png",
+    "sha256": "d04bb88b2ba75959ae7908f9a5fb6defd74ec764ac5017ebef9d5f08a3e08f6c"
+  },
+  {
+    "path": "original_archive.sha256",
+    "sha256": "a58cd239aabbdd57e0a34e047d43716a8c82b5b078fa85d4ebde5c66463b3a90"
+  },
+  {
+    "path": "plan.csv",
+    "sha256": "06ef0e8d541aa128252a375ad38bc400c6a70e0152e12d3e8925fb665a7f153b"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "f98f856a5a158ff50b0cbcd27e48e23dcf78b34a84a5774729970659eec1ea6b"
+  }
+]
