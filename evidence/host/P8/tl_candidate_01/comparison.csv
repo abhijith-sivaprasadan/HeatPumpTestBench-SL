@@ -1,0 +1,13 @@
+case_id,volume,original_mg,candidate_mg
+nominal_tol_tight,c_ref,0.0484553336047,0.0484703549152
+nominal_tol_tight,c_water,1.21931460992,1.44917336847
+nominal_tol_tight,e_ref,0.0484553312281,0.0484703557999
+nominal_tol_tight,e_water,4.54640037791,5.68929433996
+nominal_step_tight,c_ref,0.238019930812,0.249878421511
+nominal_step_tight,c_water,1.20519900743,1.43530396549
+nominal_step_tight,e_ref,0.238019929018,0.24987841919
+nominal_step_tight,e_water,4.55052048677,5.69379539098
+nominal_both_tight,c_ref,0.0294162318419,0.0273305434937
+nominal_both_tight,c_water,1.22019555585,1.44992905808
+nominal_both_tight,e_ref,0.0294162285771,0.0273305421649
+nominal_both_tight,e_water,4.54618987424,5.68910689178

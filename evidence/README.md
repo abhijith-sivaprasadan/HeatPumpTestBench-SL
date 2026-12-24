@@ -16,3 +16,5 @@ P8: [pilot 01 nominal gate failure](host/P8/pilot_01/README.md), 23,040 rows ind
 P8: [refinement 01](host/P8/refinement_01/README.md), 139,850 rows across three tighter solver settings, all FLAGGED by unchanged local mass gate; no full campaign.
 
 P8: [native mass diagnostic 01](host/P8/native_mass_01/README.md), 12 balances independently reconstructed, six water checks FLAGGED; alternative property parameterization pending host.
+
+P8: [TL derivative candidate 01](host/P8/tl_candidate_01/README.md), 139,693 trace rows, three physically equivalent but FLAGGED.

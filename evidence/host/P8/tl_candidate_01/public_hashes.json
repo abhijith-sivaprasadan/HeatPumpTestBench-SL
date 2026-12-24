@@ -1,0 +1,38 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "1f23bf5bd2a609093e21b57e4be879aa2c7a450a1a591543fc4a7f2a7932d73f"
+  },
+  {
+    "path": "archive_members.json",
+    "sha256": "6d1916fed1181dd13b55c480c5ae9e2d821ded1e97fdc3563b62d0f8aa5bd831"
+  },
+  {
+    "path": "candidate_audit.json",
+    "sha256": "209c67d830d2e8713df175d1203b60154297d4491afc3c7ac17e3031ed3af449"
+  },
+  {
+    "path": "candidate_comparison.png",
+    "sha256": "da7099d48fd8ffdbf38f3b91c00dad10a931089f5797dcfd9da229f8e6f032a4"
+  },
+  {
+    "path": "cases.csv",
+    "sha256": "9f8df3afd9306507beb063ee898cef1bb25e7ee0c2942b4a645b8f39e8228be0"
+  },
+  {
+    "path": "comparison.csv",
+    "sha256": "c7d1393bec570ece7618c83dd20fd4610d22274ca6ad1721eb507ed10139ab4e"
+  },
+  {
+    "path": "original_archive.sha256",
+    "sha256": "87d8d1c7fcc0092510c16044231b94bfa9c165e80e5a007ef206387262a9bb44"
+  },
+  {
+    "path": "property_contract.json",
+    "sha256": "35ca6c60f5879148d6a71f142ce424e7e5695dfb744abfa1301cb79ce3c09258"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "75735ce1311227385cbe6ae15e69c8e3891a66ef1a91303435cab8af78801d4e"
+  }
+]

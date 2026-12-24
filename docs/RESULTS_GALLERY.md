@@ -136,3 +136,9 @@ All early crossings precede speed sweep; no continuous envelope or hardware qual
 ![Native mass balance and density-slope proxy](../evidence/host/P8/native_mass_01/native_mass_diagnostic.png)
 
 [Audit and limitations](../evidence/host/P8/native_mass_01/README.md).
+
+## P8 derivative candidate
+
+![Candidate versus original](../evidence/host/P8/tl_candidate_01/candidate_comparison.png)
+
+[Audit and limitations](../evidence/host/P8/tl_candidate_01/README.md).

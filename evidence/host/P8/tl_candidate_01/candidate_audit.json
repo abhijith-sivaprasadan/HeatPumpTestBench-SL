@@ -1,0 +1,142 @@
+{
+  "nominal_candidate_qualified": false,
+  "full_p8_qualified": false,
+  "comparisons": [
+    {
+      "case_id": "nominal_tol_tight",
+      "status": "FLAGGED",
+      "delta_Qc_W": 7.003109203651547e-11,
+      "delta_min_SH_K": 0.0,
+      "delta_min_SC_K": 1.6139978242790676e-11,
+      "delta_mean_Tout_K": 0.0,
+      "delta_shaft_W": 0.0,
+      "physical_equivalence": true
+    },
+    {
+      "case_id": "nominal_step_tight",
+      "status": "FLAGGED",
+      "delta_Qc_W": 2.000888343900442e-11,
+      "delta_min_SH_K": 0.0,
+      "delta_min_SC_K": 1.539657290550167e-12,
+      "delta_mean_Tout_K": 0.0,
+      "delta_shaft_W": 0.0,
+      "physical_equivalence": true
+    },
+    {
+      "case_id": "nominal_both_tight",
+      "status": "FLAGGED",
+      "delta_Qc_W": 0.0,
+      "delta_min_SH_K": 0.0,
+      "delta_min_SC_K": 1.2034817586936697e-13,
+      "delta_mean_Tout_K": 0.0,
+      "delta_shaft_W": 1.000444171950221e-11,
+      "physical_equivalence": true
+    }
+  ],
+  "original_gate_audit": {
+    "refinement_only": true,
+    "pre_ramp_comparisons": {},
+    "pilot": true,
+    "expected": 3,
+    "attempted": 3,
+    "counts": {
+      "FLAGGED": 3
+    },
+    "trace_rows": 139693,
+    "nominal_equivalence": null,
+    "checkpoint": null,
+    "repeat_pairs": [],
+    "diagnostics": [
+      {
+        "local_mass_details": {
+          "c_ref": {
+            "max_abs_residual_kg": 4.847035491522362e-08,
+            "peak_time_s": 170.05,
+            "final_signed_residual_kg": 2.573476501712725e-08
+          },
+          "c_water": {
+            "max_abs_residual_kg": 1.4491733684720095e-06,
+            "peak_time_s": 228.18666413010595,
+            "final_signed_residual_kg": 1.449173354509925e-06
+          },
+          "e_ref": {
+            "max_abs_residual_kg": 4.8470355799932596e-08,
+            "peak_time_s": 170.05,
+            "final_signed_residual_kg": -2.5734765776936133e-08
+          },
+          "e_water": {
+            "max_abs_residual_kg": 5.6892943399587225e-06,
+            "peak_time_s": 229.2,
+            "final_signed_residual_kg": 5.689294319138114e-06
+          }
+        },
+        "case_id": "nominal_tol_tight",
+        "status": "FLAGGED",
+        "first_sampled_cross_s": null,
+        "end_fault": 0,
+        "trace_sha256": "acd7830df585c29b067fc43239f82c5f0ed4e5da6280f6d83bf79746981e0e67"
+      },
+      {
+        "local_mass_details": {
+          "c_ref": {
+            "max_abs_residual_kg": 2.4987842151062397e-07,
+            "peak_time_s": 177.4098647539233,
+            "final_signed_residual_kg": 2.3116682527994084e-07
+          },
+          "c_water": {
+            "max_abs_residual_kg": 1.4353039654903062e-06,
+            "peak_time_s": 420.0,
+            "final_signed_residual_kg": 1.4353039654903062e-06
+          },
+          "e_ref": {
+            "max_abs_residual_kg": 2.4987841918956396e-07,
+            "peak_time_s": 177.4098647539233,
+            "final_signed_residual_kg": -2.3116681983637857e-07
+          },
+          "e_water": {
+            "max_abs_residual_kg": 5.693795390979338e-06,
+            "peak_time_s": 230.0193132788533,
+            "final_signed_residual_kg": 5.693795366820837e-06
+          }
+        },
+        "case_id": "nominal_step_tight",
+        "status": "FLAGGED",
+        "first_sampled_cross_s": null,
+        "end_fault": 0,
+        "trace_sha256": "927604198aaf621a944bf8769a8965b65a99b70c8c93b89117317185a828fdd1"
+      },
+      {
+        "local_mass_details": {
+          "c_ref": {
+            "max_abs_residual_kg": 2.73305434937178e-08,
+            "peak_time_s": 170.05,
+            "final_signed_residual_kg": 1.8917685762733297e-08
+          },
+          "c_water": {
+            "max_abs_residual_kg": 1.4499290580820864e-06,
+            "peak_time_s": 420.0,
+            "final_signed_residual_kg": 1.4499290580820864e-06
+          },
+          "e_ref": {
+            "max_abs_residual_kg": 2.733054216491962e-08,
+            "peak_time_s": 170.05,
+            "final_signed_residual_kg": -1.891768188736105e-08
+          },
+          "e_water": {
+            "max_abs_residual_kg": 5.689106891780228e-06,
+            "peak_time_s": 230.05749454650237,
+            "final_signed_residual_kg": 5.689106868251953e-06
+          }
+        },
+        "case_id": "nominal_both_tight",
+        "status": "FLAGGED",
+        "first_sampled_cross_s": null,
+        "end_fault": 0,
+        "trace_sha256": "8afa9c884359f04a7739476d29b0d3d84c6a93917f5d95b3a34fa4163b67ddf5"
+      }
+    ],
+    "complete": true,
+    "stored_energy_qualified": false,
+    "scope": "Exported CSV arithmetic, coupled hot-running quasi-steady continuation; not independent stored-energy reconstruction or physical validation"
+  }
+}

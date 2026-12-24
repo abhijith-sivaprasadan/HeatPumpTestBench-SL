@@ -416,3 +416,6 @@ P8-refinement01,P8,nominal_both_tight,FLAGGED,evidence/host/P8/refinement_01/cas
 P8-native01,P8,nominal_tol_tight,FLAGGED,evidence/host/P8/native_mass_01/native_independent_audit.json,Native event-aware mass audit; both water-side checks fail
 P8-native01,P8,nominal_step_tight,FLAGGED,evidence/host/P8/native_mass_01/native_independent_audit.json,Native event-aware mass audit; both water-side checks fail
 P8-native01,P8,nominal_both_tight,FLAGGED,evidence/host/P8/native_mass_01/native_independent_audit.json,Native event-aware mass audit; both water-side checks fail
+P8-tl-candidate01,P8,nominal_tol_tight,FLAGGED,evidence/host/P8/tl_candidate_01/candidate_audit.json,"Density-table-only candidate; physical equivalence passes, water conservation fails"
+P8-tl-candidate01,P8,nominal_step_tight,FLAGGED,evidence/host/P8/tl_candidate_01/candidate_audit.json,"Density-table-only candidate; physical equivalence passes, water conservation fails"
+P8-tl-candidate01,P8,nominal_both_tight,FLAGGED,evidence/host/P8/tl_candidate_01/candidate_audit.json,"Density-table-only candidate; physical equivalence passes, water conservation fails"

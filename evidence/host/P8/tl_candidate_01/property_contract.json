@@ -1,0 +1,18 @@
+{
+  "candidate": "rho_table_same_density",
+  "source_sha256": "dcec1976eb7f487ef9fa2ad1fc7e207429d70ac4d3165439d328fa46cccd1aa8",
+  "CWater": {
+    "before": "foundation.enum.rho_parameterization_2D.rho_beta_alpha",
+    "after": "foundation.enum.rho_parameterization_2D.rho_table",
+    "density_identical": true,
+    "other_properties_unchanged": true,
+    "previous_inactive_table_equal": false
+  },
+  "EWater": {
+    "before": "foundation.enum.rho_parameterization_2D.rho_beta_alpha",
+    "after": "foundation.enum.rho_parameterization_2D.rho_table",
+    "density_identical": true,
+    "other_properties_unchanged": true,
+    "previous_inactive_table_equal": false
+  }
+}

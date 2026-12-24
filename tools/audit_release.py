@@ -55,6 +55,12 @@ def main():
     assert len(n8['results'])==12 and all(r['legacy_end_matches'] and r['duplicates']==[0,0,0] for r in n8['results'])
     assert sum(r['event_candidate_pass'] for r in n8['results'])==6
     for d in summary(nat8+'public_hashes.json'):assert sha(R/nat8/d['path'])==d['sha256'],d['path']
+    tl8='evidence/host/P8/tl_candidate_01/'
+    c8=summary(tl8+'candidate_audit.json')
+    assert not c8['nominal_candidate_qualified'] and not c8['full_p8_qualified']
+    assert c8['original_gate_audit']['counts']=={'FLAGGED':3} and c8['original_gate_audit']['trace_rows']==139693
+    assert all(r['physical_equivalence'] for r in c8['comparisons'])
+    for d in summary(tl8+'public_hashes.json'):assert sha(R/tl8/d['path'])==d['sha256'],d['path']
     refs=rows('docs/TRACEABILITY.csv')
     assert len(refs)==len({(x['phase'],x['case_id']) for x in refs})
     for x in refs:assert (R/x['evidence']).is_file(),x
