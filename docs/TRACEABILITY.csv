@@ -413,3 +413,6 @@ P8-pilot01,P8,nominal_fixed,FLAGGED,evidence/host/P8/pilot_01/cases.csv,New loca
 P8-refinement01,P8,nominal_tol_tight,FLAGGED,evidence/host/P8/refinement_01/cases.csv,Fixed nominal solver sensitivity; unchanged local mass gate failed
 P8-refinement01,P8,nominal_step_tight,FLAGGED,evidence/host/P8/refinement_01/cases.csv,Fixed nominal solver sensitivity; unchanged local mass gate failed
 P8-refinement01,P8,nominal_both_tight,FLAGGED,evidence/host/P8/refinement_01/cases.csv,Fixed nominal solver sensitivity; unchanged local mass gate failed
+P8-native01,P8,nominal_tol_tight,FLAGGED,evidence/host/P8/native_mass_01/native_independent_audit.json,Native event-aware mass audit; both water-side checks fail
+P8-native01,P8,nominal_step_tight,FLAGGED,evidence/host/P8/native_mass_01/native_independent_audit.json,Native event-aware mass audit; both water-side checks fail
+P8-native01,P8,nominal_both_tight,FLAGGED,evidence/host/P8/native_mass_01/native_independent_audit.json,Native event-aware mass audit; both water-side checks fail

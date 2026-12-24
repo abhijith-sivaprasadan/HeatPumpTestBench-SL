@@ -130,3 +130,9 @@ All early crossings precede speed sweep; no continuous envelope or hardware qual
 ![Mass residual comparison](../evidence/host/P8/refinement_01/mass_refinement.png)
 
 [Audit and limitations](../evidence/host/P8/refinement_01/README.md). All three refinements FLAGGED; full continuation blocked.
+
+## P8 native mass diagnostic
+
+![Native mass balance and density-slope proxy](../evidence/host/P8/native_mass_01/native_mass_diagnostic.png)
+
+[Audit and limitations](../evidence/host/P8/native_mass_01/README.md).

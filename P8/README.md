@@ -63,3 +63,5 @@ Frozen P3.3 source SHA-256 dcec1976eb7f487ef9fa2ad1fc7e207429d70ac4d3165439d328f
 ## Native mass diagnostic
 
 [Read-only extraction and event-aware audit](native_mass/README.md) prepared. The alternative quadrature result leaves all liquid-side failures intact. Do not execute full continuation.
+
+[Native extraction result](../evidence/host/P8/native_mass_01/README.md): all 12 balances reproduced; no duplicate-time correction, water sides still fail. [Controlled TL derivative candidate](tl_candidate/README.md) prepared; no full continuation until qualified.

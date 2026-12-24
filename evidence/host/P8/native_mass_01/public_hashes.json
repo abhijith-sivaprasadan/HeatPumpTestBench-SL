@@ -1,0 +1,42 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "8b4be23a7a6b8f95f0994f63010392198b09ee5ef95667c0551bdebc49d4024d"
+  },
+  {
+    "path": "archive_members.json",
+    "sha256": "ac4a5326711e96d040c3a26df467a2c7451d23fa248774017d67469d4bb9eb32"
+  },
+  {
+    "path": "input_manifest.json",
+    "sha256": "3c30232b1b97b113fffaa791fbf0264f1940944e72aeccee90694ab097eba136"
+  },
+  {
+    "path": "native_independent_audit.json",
+    "sha256": "d4d848df4a61409bef184ff832e4734fa6f1be3d3bcfaeaffaec7351d542f42c"
+  },
+  {
+    "path": "native_inventory.csv",
+    "sha256": "73a4a7f3e86082d9e54f5b8e08db5672aa958657dcf71e10f28ffc59a2a15891"
+  },
+  {
+    "path": "native_mass_diagnostic.png",
+    "sha256": "e44ddc8edb454d040d369d3bdf7a069336308635b0cb87637a4020d00de3cbe2"
+  },
+  {
+    "path": "original_archive.sha256",
+    "sha256": "5e3eb9f399478a07bef5636a6399791ab45d8ce5c00eb1df227cbaf8f658d040"
+  },
+  {
+    "path": "property_slope.csv",
+    "sha256": "2009f9a44263533425a50af52d8f29cf53f36bf37befd20905e7433f5e3145b3"
+  },
+  {
+    "path": "residual_5s.csv",
+    "sha256": "6fb796499c8d086831700b55b765098eb57a2a9c2029cd5ed0f12b95c89c4ff5"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "01714e6853b8957bc448db9e688dd3c6bb647fab1566dd937f01846ab7837ae9"
+  }
+]

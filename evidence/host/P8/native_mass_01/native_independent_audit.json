@@ -1,0 +1,212 @@
+{
+  "input_reconstruction_consistent": true,
+  "event_handling_candidate": false,
+  "locked_limit_kg": 1e-06,
+  "qualification_promoted": false,
+  "results": [
+    {
+      "legacy_end_kg": 2.592797059409839e-08,
+      "legacy_peak_sampled_kg": 4.845533363028072e-08,
+      "event_peak_kg": 5.063138798694229e-08,
+      "event_end_kg": 2.592797059409839e-08,
+      "event_candidate_pass": true,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_tol_tight",
+      "volume": "c_ref",
+      "recorded_legacy_end_kg": 2.592797059350208e-08,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": 1.2193145983397662e-06,
+      "legacy_peak_sampled_kg": 1.2193146099222032e-06,
+      "event_peak_kg": 1.2193146099222032e-06,
+      "event_end_kg": 1.2193145983397662e-06,
+      "event_candidate_pass": false,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_tol_tight",
+      "volume": "c_water",
+      "recorded_legacy_end_kg": 1.2193145984526181e-06,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": -2.5927967266898763e-08,
+      "legacy_peak_sampled_kg": 4.845533122595398e-08,
+      "event_peak_kg": 5.06313856140192e-08,
+      "event_end_kg": -2.5927967266898763e-08,
+      "event_candidate_pass": true,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_tol_tight",
+      "volume": "e_ref",
+      "recorded_legacy_end_kg": -2.5927967266302452e-08,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": 4.546400355894271e-06,
+      "legacy_peak_sampled_kg": 4.546400377909318e-06,
+      "event_peak_kg": 4.546400377909318e-06,
+      "event_end_kg": 4.546400355894271e-06,
+      "event_candidate_pass": false,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_tol_tight",
+      "volume": "e_water",
+      "recorded_legacy_end_kg": 4.5464003558901985e-06,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": 2.2147959796226576e-07,
+      "legacy_peak_sampled_kg": 2.380199308114569e-07,
+      "event_peak_kg": 2.380199308114569e-07,
+      "event_end_kg": 2.2147959796226576e-07,
+      "event_candidate_pass": true,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_step_tight",
+      "volume": "c_ref",
+      "recorded_legacy_end_kg": 2.214795979619947e-07,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": 1.2051990074252235e-06,
+      "legacy_peak_sampled_kg": 1.2051990074252235e-06,
+      "event_peak_kg": 1.2051990074252235e-06,
+      "event_end_kg": 1.2051990074252235e-06,
+      "event_candidate_pass": false,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_step_tight",
+      "volume": "c_water",
+      "recorded_legacy_end_kg": 1.2051990074340326e-06,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": -2.214795946697606e-07,
+      "legacy_peak_sampled_kg": 2.3801992901775282e-07,
+      "event_peak_kg": 2.3801992901775282e-07,
+      "event_end_kg": -2.214795946697606e-07,
+      "event_candidate_pass": true,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_step_tight",
+      "volume": "e_ref",
+      "recorded_legacy_end_kg": -2.2147959466948955e-07,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": 4.550520461798731e-06,
+      "legacy_peak_sampled_kg": 4.550520486704196e-06,
+      "event_peak_kg": 4.550520486704196e-06,
+      "event_end_kg": 4.550520461798731e-06,
+      "event_candidate_pass": false,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_step_tight",
+      "volume": "e_water",
+      "recorded_legacy_end_kg": 4.550520461796785e-06,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": 2.13161000929378e-08,
+      "legacy_peak_sampled_kg": 2.9416231840792215e-08,
+      "event_peak_kg": 2.9502494640059335e-08,
+      "event_end_kg": 2.13161000929378e-08,
+      "event_candidate_pass": true,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_both_tight",
+      "volume": "c_ref",
+      "recorded_legacy_end_kg": 2.1316100095214625e-08,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": 1.2201955558513908e-06,
+      "legacy_peak_sampled_kg": 1.2201955558513908e-06,
+      "event_peak_kg": 1.2201955558513908e-06,
+      "event_end_kg": 1.2201955558513908e-06,
+      "event_candidate_pass": false,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_both_tight",
+      "volume": "c_water",
+      "recorded_legacy_end_kg": 1.2201955558472166e-06,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": -2.131609281056865e-08,
+      "legacy_peak_sampled_kg": 2.9416228576042633e-08,
+      "event_peak_kg": 2.9502491375309753e-08,
+      "event_end_kg": -2.131609281056865e-08,
+      "event_candidate_pass": true,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_both_tight",
+      "volume": "e_ref",
+      "recorded_legacy_end_kg": -2.1316092812845473e-08,
+      "legacy_end_matches": true
+    },
+    {
+      "legacy_end_kg": 4.546189849929091e-06,
+      "legacy_peak_sampled_kg": 4.546189874241627e-06,
+      "event_peak_kg": 4.546189874241627e-06,
+      "event_end_kg": 4.546189849929091e-06,
+      "event_candidate_pass": false,
+      "duplicates": [
+        0,
+        0,
+        0
+      ],
+      "initial_mass_jump_kg": 0.0,
+      "case": "nominal_both_tight",
+      "volume": "e_water",
+      "recorded_legacy_end_kg": 4.546189849925625e-06,
+      "legacy_end_matches": true
+    }
+  ]
+}

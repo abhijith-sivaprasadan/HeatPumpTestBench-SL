@@ -49,6 +49,12 @@ def main():
     assert r8['complete'] and r8['refinement_only'] and r8['counts']=={'FLAGGED':3} and r8['trace_rows']==139850
     assert len(c8)==3 and all(c['p6_status']=='PASS' and c['local_mass_ok']=='0' and float(c['local_mass_residual_kg'])>1e-6 for c in c8)
     for d in summary(ref8+'public_hashes.json'):assert sha(R/ref8/d['path'])==d['sha256'],d['path']
+    nat8='evidence/host/P8/native_mass_01/'
+    n8=summary(nat8+'native_independent_audit.json')
+    assert n8['input_reconstruction_consistent'] and not n8['event_handling_candidate'] and not n8['qualification_promoted']
+    assert len(n8['results'])==12 and all(r['legacy_end_matches'] and r['duplicates']==[0,0,0] for r in n8['results'])
+    assert sum(r['event_candidate_pass'] for r in n8['results'])==6
+    for d in summary(nat8+'public_hashes.json'):assert sha(R/nat8/d['path'])==d['sha256'],d['path']
     refs=rows('docs/TRACEABILITY.csv')
     assert len(refs)==len({(x['phase'],x['case_id']) for x in refs})
     for x in refs:assert (R/x['evidence']).is_file(),x

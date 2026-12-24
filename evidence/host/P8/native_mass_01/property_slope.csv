@@ -1,0 +1,3 @@
+volume,mean_endpoint_temperature_K,mean_internal_pressure_MPa,observed_port_density_secant_kg_m3_K,linear_alpha_proxy_1_K,alpha_implied_slope_proxy_kg_m3_K,ratio
+c_water,308.051831884,0.199950000879,-0.343458133113,0.000343716545963,-0.341657677411,1.00526976509
+e_water,280.261902008,0.19994999996,-0.0145241337858,4.32560599288e-05,-0.0432469981029,0.335841432306
