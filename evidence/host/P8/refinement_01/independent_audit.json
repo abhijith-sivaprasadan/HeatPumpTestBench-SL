@@ -1,0 +1,106 @@
+{
+  "refinement_only": true,
+  "pre_ramp_comparisons": {},
+  "pilot": true,
+  "expected": 3,
+  "attempted": 3,
+  "counts": {
+    "FLAGGED": 3
+  },
+  "trace_rows": 139850,
+  "nominal_equivalence": null,
+  "checkpoint": null,
+  "repeat_pairs": [],
+  "diagnostics": [
+    {
+      "local_mass_details": {
+        "c_ref": {
+          "max_abs_residual_kg": 4.845533360469355e-08,
+          "peak_time_s": 170.05,
+          "final_signed_residual_kg": 2.592797059350208e-08
+        },
+        "c_water": {
+          "max_abs_residual_kg": 1.2193146099176292e-06,
+          "peak_time_s": 227.97559723285852,
+          "final_signed_residual_kg": 1.2193145984526181e-06
+        },
+        "e_ref": {
+          "max_abs_residual_kg": 4.8455331228122386e-08,
+          "peak_time_s": 170.05,
+          "final_signed_residual_kg": -2.5927967266302452e-08
+        },
+        "e_water": {
+          "max_abs_residual_kg": 4.546400377909317e-06,
+          "peak_time_s": 228.61948966151203,
+          "final_signed_residual_kg": 4.5464003558901985e-06
+        }
+      },
+      "case_id": "nominal_tol_tight",
+      "status": "FLAGGED",
+      "first_sampled_cross_s": null,
+      "end_fault": 0,
+      "trace_sha256": "eb494113eaa6d5759b1affcd77be5129077981b13808a6ee1ebef195d0bea1cb"
+    },
+    {
+      "local_mass_details": {
+        "c_ref": {
+          "max_abs_residual_kg": 2.3801993081156532e-07,
+          "peak_time_s": 178.00942600107894,
+          "final_signed_residual_kg": 2.214795979619947e-07
+        },
+        "c_water": {
+          "max_abs_residual_kg": 1.2051990074340326e-06,
+          "peak_time_s": 420.0,
+          "final_signed_residual_kg": 1.2051990074340326e-06
+        },
+        "e_ref": {
+          "max_abs_residual_kg": 2.3801992901786124e-07,
+          "peak_time_s": 178.00942600107894,
+          "final_signed_residual_kg": -2.2147959466948955e-07
+        },
+        "e_water": {
+          "max_abs_residual_kg": 4.550520486766692e-06,
+          "peak_time_s": 229.85,
+          "final_signed_residual_kg": 4.550520461796785e-06
+        }
+      },
+      "case_id": "nominal_step_tight",
+      "status": "FLAGGED",
+      "first_sampled_cross_s": null,
+      "end_fault": 0,
+      "trace_sha256": "3c6a905bfe5f271df2d80319c20458f25c645b5c1d67c26afd69a46d76f6a469"
+    },
+    {
+      "local_mass_details": {
+        "c_ref": {
+          "max_abs_residual_kg": 2.9416231841876417e-08,
+          "peak_time_s": 170.05,
+          "final_signed_residual_kg": 2.1316100095214625e-08
+        },
+        "c_water": {
+          "max_abs_residual_kg": 1.2201955558472166e-06,
+          "peak_time_s": 420.0,
+          "final_signed_residual_kg": 1.2201955558472166e-06
+        },
+        "e_ref": {
+          "max_abs_residual_kg": 2.9416228577126835e-08,
+          "peak_time_s": 170.05,
+          "final_signed_residual_kg": -2.1316092812845473e-08
+        },
+        "e_water": {
+          "max_abs_residual_kg": 4.546189874238438e-06,
+          "peak_time_s": 229.6090532310149,
+          "final_signed_residual_kg": 4.546189849925625e-06
+        }
+      },
+      "case_id": "nominal_both_tight",
+      "status": "FLAGGED",
+      "first_sampled_cross_s": null,
+      "end_fault": 0,
+      "trace_sha256": "7b31fe411a3e5e0f45407e1f17ae363d71a1f0c93bf53e45adde259a3ff1b68d"
+    }
+  ],
+  "complete": true,
+  "stored_energy_qualified": false,
+  "scope": "Exported CSV arithmetic, coupled hot-running quasi-steady continuation; not independent stored-energy reconstruction or physical validation"
+}

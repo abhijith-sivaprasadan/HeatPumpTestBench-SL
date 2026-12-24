@@ -124,3 +124,9 @@ All early crossings precede speed sweep; no continuous envelope or hardware qual
 ![Signed local mass residual](../evidence/host/P8/pilot_01/local_mass_residual.png)
 
 [Audit and limitations](../evidence/host/P8/pilot_01/README.md).
+
+## P8 refinement — local mass residual sensitivity
+
+![Mass residual comparison](../evidence/host/P8/refinement_01/mass_refinement.png)
+
+[Audit and limitations](../evidence/host/P8/refinement_01/README.md). All three refinements FLAGGED; full continuation blocked.

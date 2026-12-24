@@ -44,6 +44,11 @@ def main():
     p8=summary('evidence/host/P8/pilot_01/independent_audit.json')
     assert p8['attempted']==1 and p8['counts']=={'FLAGGED':1} and p8['trace_rows']==23040 and not p8['complete']
     for d in summary('evidence/host/P8/pilot_01/public_hashes.json'):assert sha(R/'evidence/host/P8/pilot_01'/d['path'])==d['sha256'],d['path']
+    ref8='evidence/host/P8/refinement_01/'
+    r8=summary(ref8+'independent_audit.json'); c8=rows(ref8+'cases.csv')
+    assert r8['complete'] and r8['refinement_only'] and r8['counts']=={'FLAGGED':3} and r8['trace_rows']==139850
+    assert len(c8)==3 and all(c['p6_status']=='PASS' and c['local_mass_ok']=='0' and float(c['local_mass_residual_kg'])>1e-6 for c in c8)
+    for d in summary(ref8+'public_hashes.json'):assert sha(R/ref8/d['path'])==d['sha256'],d['path']
     refs=rows('docs/TRACEABILITY.csv')
     assert len(refs)==len({(x['phase'],x['case_id']) for x in refs})
     for x in refs:assert (R/x['evidence']).is_file(),x

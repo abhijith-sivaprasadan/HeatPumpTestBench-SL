@@ -12,3 +12,5 @@ P6: [native operating-envelope campaign](host/P6/README.md), 42 completed, 24 PA
 P7: [diagnostic campaign](host/P7/README.md), 26 completed (3 PASS, 23 FLAGGED), 564,226 independently audited full-campaign rows, four pilot traces reproduced. Full and pilot hashes, case evidence and full host figures retained.
 
 P8: [pilot 01 nominal gate failure](host/P8/pilot_01/README.md), 23,040 rows independently audited; original physical criteria passed, local mass residual failed; no controlled-boundary tests attempted.
+
+P8: [refinement 01](host/P8/refinement_01/README.md), 139,850 rows across three tighter solver settings, all FLAGGED by unchanged local mass gate; no full campaign.

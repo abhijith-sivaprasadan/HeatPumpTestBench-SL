@@ -1,0 +1,42 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "e87a39c925f6d4bce7863191a12de1b971b14cc53420148de9102038c693b3e8"
+  },
+  {
+    "path": "archive_members.json",
+    "sha256": "c6884d12a64a5e008201941325c8c34478a0fbfeb570c077f1c9c66d092a7b88"
+  },
+  {
+    "path": "cases.csv",
+    "sha256": "9e218918b02b3119bc2777389052fa7a33f74ecc61e8ad454f4a00cf1d528f16"
+  },
+  {
+    "path": "independent_audit.json",
+    "sha256": "6f3d3afd4e81ae2fdba0a56a14ee653d5d3700d4d823722b7ab0321182a004e9"
+  },
+  {
+    "path": "mass_diagnostic_1s.csv",
+    "sha256": "1764f886b2bcdb26884199c2a8512ec6d86ab62f5459b876af0091ba2c9284ce"
+  },
+  {
+    "path": "mass_refinement.png",
+    "sha256": "31301b32fdd5416d18bb6dad6e85b4ed64787f5d1f4aeefa0ae2c3cf5f1d731b"
+  },
+  {
+    "path": "original_archive.sha256",
+    "sha256": "69e5134184716e47c31d72281185b98a46d4fc0b232e131bc431ab0dd514b8c1"
+  },
+  {
+    "path": "plan.csv",
+    "sha256": "853e6562edcfa22f83a9b906114418f49d44abc43471d8461a590df7772f6a62"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "0cfeef18ff4fbcc3894e1aef973a06653e57ac6eb299bac1d1a28206efae093e"
+  },
+  {
+    "path": "volume_summary.csv",
+    "sha256": "6531f9eeb375718da5158b0f5f61f183ba065741a822ba2c02b2b237cc454731"
+  }
+]
